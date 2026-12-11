@@ -1,6 +1,6 @@
 {
-  "version": 52,
-  "updatedAt": "2026-12-11",
+  "version": 53,
+  "updatedAt": "2026-12-12",
   "providers": [
     {
       "id": "prov-alipay",
@@ -1821,6 +1821,67 @@
       "category": "pay",
       "domain": "macaupass.com",
       "logo": "logos/prov-mpay.png"
+    },
+    {
+      "id": "prov-fubon-sec",
+      "name": "富邦證券 Fubon Securities",
+      "aliases": [
+        "fubon",
+        "富邦證券",
+        "台灣"
+      ],
+      "category": "broker",
+      "domain": "fubon.com"
+    },
+    {
+      "id": "prov-sinotrade",
+      "name": "永豐金證券 SinoPac Securities",
+      "aliases": [
+        "sinopac",
+        "sinotrade",
+        "永豐金證券",
+        "大戶投",
+        "台灣"
+      ],
+      "category": "broker",
+      "domain": "sinotrade.com.tw"
+    },
+    {
+      "id": "prov-ctbc-sec",
+      "name": "中國信託證券 CTBC Securities",
+      "aliases": [
+        "ctbc",
+        "中信證券",
+        "中國信託證券",
+        "台灣"
+      ],
+      "category": "broker",
+      "domain": "win168.com.tw"
+    },
+    {
+      "id": "prov-taishin-sec",
+      "name": "台新證券 Taishin Securities",
+      "aliases": [
+        "taishin",
+        "台新證券",
+        "台灣"
+      ],
+      "category": "broker",
+      "domain": "tssco.com.tw"
+    },
+    {
+      "id": "prov-htsc-hk",
+      "name": "華泰國際 (漲樂全球通)",
+      "aliases": [
+        "htsc",
+        "huatai",
+        "華泰國際",
+        "漲樂全球通",
+        "香港"
+      ],
+      "category": "broker",
+      "domain": "htsc.com.hk",
+      "logo": "logos/prov-htsc-hk.png"
     }
   ],
   "assets": [
@@ -9265,6 +9326,484 @@
         "#063b3f",
         "#0d9488",
         "#032224"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-elios",
+      "name": "Elios Card",
+      "aliases": [
+        "elios",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Elios",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "indigo",
+      "colors": [
+        "#1e1b4b",
+        "#4338ca",
+        "#0f0d29"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-etherfi-luxe",
+      "name": "Ether.fi Cash Luxe",
+      "aliases": [
+        "etherfi",
+        "ether.fi",
+        "luxe",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Ether.fi",
+      "network": "visa",
+      "cardSubtype": "credit",
+      "region": "CRYPTO",
+      "theme": "platinum",
+      "colors": [
+        "#bfc6d1",
+        "#e5e9f0",
+        "#959eab"
+      ],
+      "finish": "metallic",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-etherfi-pinnacle",
+      "name": "Ether.fi Cash Pinnacle",
+      "aliases": [
+        "etherfi",
+        "ether.fi",
+        "pinnacle",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Ether.fi",
+      "network": "visa",
+      "cardSubtype": "credit",
+      "region": "CRYPTO",
+      "theme": "obsidian",
+      "colors": [
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-etherfi-vip",
+      "name": "Ether.fi Cash VIP",
+      "aliases": [
+        "etherfi",
+        "ether.fi",
+        "vip",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Ether.fi",
+      "network": "visa",
+      "cardSubtype": "credit",
+      "region": "CRYPTO",
+      "theme": "gold",
+      "colors": [
+        "#423009",
+        "#a17922",
+        "#261b04"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-starryblu",
+      "name": "StarryBlu Card",
+      "aliases": [
+        "starryblu",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "StarryBlu",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "navy",
+      "colors": [
+        "#071426",
+        "#163a6b",
+        "#040b16"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-backpack",
+      "name": "Backpack Card",
+      "aliases": [
+        "backpack",
+        "solana",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Backpack",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "crimson",
+      "colors": [
+        "#680c15",
+        "#b91c1c",
+        "#2d060a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-uuwallet",
+      "name": "UU Wallet Card",
+      "aliases": [
+        "uuwallet",
+        "uu",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "UU Wallet",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "sapphire",
+      "colors": [
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-biyapay",
+      "name": "BiyaPay Card",
+      "aliases": [
+        "biyapay",
+        "biya",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "BiyaPay",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "teal",
+      "colors": [
+        "#063b3f",
+        "#0d9488",
+        "#032224"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-cypher",
+      "name": "Cypher Card",
+      "aliases": [
+        "cypher",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Cypher",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "obsidian",
+      "colors": [
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-1inch",
+      "name": "1inch Card",
+      "aliases": [
+        "1inch",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "1inch",
+      "network": "mastercard",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "crimson",
+      "colors": [
+        "#680c15",
+        "#b91c1c",
+        "#2d060a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-solayer",
+      "name": "Solayer Emerald Card",
+      "aliases": [
+        "solayer",
+        "emerald",
+        "solana",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Solayer",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "jade",
+      "colors": [
+        "#054a36",
+        "#10b981",
+        "#022b1f"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-safepal",
+      "name": "SafePal Card",
+      "aliases": [
+        "safepal",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "SafePal",
+      "network": "mastercard",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "indigo",
+      "colors": [
+        "#1e1b4b",
+        "#4338ca",
+        "#0f0d29"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-coca",
+      "name": "COCA Card",
+      "aliases": [
+        "coca",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "COCA",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "coral",
+      "colors": [
+        "#7c1d32",
+        "#f43f5e",
+        "#4a0e1b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-kolo",
+      "name": "Kolo Card",
+      "aliases": [
+        "kolo",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Kolo",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "graphite",
+      "colors": [
+        "#1f2937",
+        "#4b5563",
+        "#111827"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-krak",
+      "name": "Krak Card",
+      "aliases": [
+        "krak",
+        "kraken",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Krak",
+      "network": "mastercard",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "violet",
+      "colors": [
+        "#240b4c",
+        "#6d28d9",
+        "#15072e"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-pionex",
+      "name": "Pionex Card",
+      "aliases": [
+        "pionex",
+        "派網",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Pionex",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "amber",
+      "colors": [
+        "#6b3105",
+        "#ea580c",
+        "#3d1b02"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-mexc-etherfi",
+      "name": "MEXC × Ether.fi Card",
+      "aliases": [
+        "mexc",
+        "etherfi",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "MEXC",
+      "network": "visa",
+      "cardSubtype": "credit",
+      "region": "CRYPTO",
+      "theme": "emerald",
+      "colors": [
+        "#022c22",
+        "#047857",
+        "#031e16"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-solcard",
+      "name": "SolCard",
+      "aliases": [
+        "solcard",
+        "solana",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "SolCard",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "aurora",
+      "colors": [
+        "#0f172a",
+        "#0d9488",
+        "#312e81"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-tuyo",
+      "name": "Tuyo Card",
+      "aliases": [
+        "tuyo",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Tuyo",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "sapphire",
+      "colors": [
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-spritz",
+      "name": "Spritz Card",
+      "aliases": [
+        "spritz",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Spritz",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "teal",
+      "colors": [
+        "#063b3f",
+        "#0d9488",
+        "#032224"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-avici",
+      "name": "Avici Card",
+      "aliases": [
+        "avici",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Avici",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "obsidian",
+      "colors": [
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bitstore",
+      "name": "Bit.Store Card",
+      "aliases": [
+        "bitstore",
+        "bit.store",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Bit.Store",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "navy",
+      "colors": [
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
       "finish": "gloss",
       "textColor": "light"
