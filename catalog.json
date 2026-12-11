@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "updatedAt": "2026-12-11",
   "providers": [
     {
@@ -8726,6 +8726,347 @@
       ],
       "finish": "gloss",
       "textColor": "light"
+    },
+    {
+      "id": "card-costco-member",
+      "name": "Costco 好市多會員卡",
+      "aliases": [
+        "costco",
+        "好市多",
+        "會員卡",
+        "member"
+      ],
+      "issuer": "Costco",
+      "network": "other",
+      "cardSubtype": "member",
+      "region": "US",
+      "theme": "crimson",
+      "colors": [
+        "#680c15",
+        "#b91c1c",
+        "#2d060a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-yuu-member",
+      "name": "yuu 獎賞會員卡",
+      "aliases": [
+        "yuu",
+        "惠康",
+        "萬寧",
+        "7-11",
+        "會員卡",
+        "香港"
+      ],
+      "issuer": "yuu",
+      "network": "other",
+      "cardSubtype": "member",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-moneyback-member",
+      "name": "MoneyBack 易賞錢會員卡",
+      "aliases": [
+        "moneyback",
+        "易賞錢",
+        "百佳",
+        "屈臣氏",
+        "會員卡",
+        "香港"
+      ],
+      "issuer": "MoneyBack",
+      "network": "other",
+      "cardSubtype": "member",
+      "region": "HK",
+      "theme": "teal",
+      "colors": [
+        "#063b3f",
+        "#0d9488",
+        "#032224"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-cathay-member",
+      "name": "國泰航空 Cathay 會員卡",
+      "aliases": [
+        "cathay",
+        "asia miles",
+        "國泰",
+        "亞洲萬里通",
+        "會員卡",
+        "香港"
+      ],
+      "issuer": "Cathay Pacific",
+      "network": "other",
+      "cardSubtype": "member",
+      "region": "HK",
+      "theme": "jade",
+      "colors": [
+        "#054a36",
+        "#10b981",
+        "#022b1f"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-starbucks-card",
+      "name": "Starbucks 星巴克會員 / 隨行卡",
+      "aliases": [
+        "starbucks",
+        "星巴克",
+        "會員卡",
+        "隨行卡"
+      ],
+      "issuer": "Starbucks",
+      "network": "other",
+      "cardSubtype": "member",
+      "region": "US",
+      "theme": "emerald",
+      "colors": [
+        "#022c22",
+        "#047857",
+        "#031e16"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-priority-pass",
+      "name": "Priority Pass 機場貴賓室卡",
+      "aliases": [
+        "priority pass",
+        "pp",
+        "lounge",
+        "貴賓室",
+        "會員卡"
+      ],
+      "issuer": "Priority Pass",
+      "network": "other",
+      "cardSubtype": "member",
+      "region": "UK/EU",
+      "theme": "obsidian",
+      "colors": [
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-loungekey",
+      "name": "LoungeKey 貴賓室會籍",
+      "aliases": [
+        "loungekey",
+        "lounge",
+        "貴賓室",
+        "會員卡"
+      ],
+      "issuer": "LoungeKey",
+      "network": "other",
+      "cardSubtype": "member",
+      "region": "UK/EU",
+      "theme": "graphite",
+      "colors": [
+        "#1f2937",
+        "#4b5563",
+        "#111827"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-pure-fitness",
+      "name": "PURE Fitness / Yoga 會籍卡",
+      "aliases": [
+        "pure",
+        "fitness",
+        "yoga",
+        "健身",
+        "會員卡",
+        "香港"
+      ],
+      "issuer": "PURE",
+      "network": "other",
+      "cardSubtype": "member",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-247-fitness",
+      "name": "24/7 Fitness 會員卡",
+      "aliases": [
+        "24/7",
+        "247",
+        "fitness",
+        "健身",
+        "會員卡",
+        "香港"
+      ],
+      "issuer": "24/7 Fitness",
+      "network": "other",
+      "cardSubtype": "member",
+      "region": "HK",
+      "theme": "amber",
+      "colors": [
+        "#6b3105",
+        "#ea580c",
+        "#3d1b02"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ikea-family",
+      "name": "IKEA Family 宜家會員卡",
+      "aliases": [
+        "ikea",
+        "宜家",
+        "會員卡"
+      ],
+      "issuer": "IKEA",
+      "network": "other",
+      "cardSubtype": "member",
+      "region": "UK/EU",
+      "theme": "navy",
+      "colors": [
+        "#071426",
+        "#163a6b",
+        "#040b16"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-apple-gift",
+      "name": "Apple Gift Card 禮品卡",
+      "aliases": [
+        "apple",
+        "gift card",
+        "itunes",
+        "禮品卡"
+      ],
+      "issuer": "Apple",
+      "network": "other",
+      "cardSubtype": "other",
+      "region": "US",
+      "theme": "silver",
+      "colors": [
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
+      ],
+      "finish": "pearl",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-amazon-gift",
+      "name": "Amazon Gift Card 禮品卡",
+      "aliases": [
+        "amazon",
+        "gift card",
+        "禮品卡"
+      ],
+      "issuer": "Amazon",
+      "network": "other",
+      "cardSubtype": "other",
+      "region": "US",
+      "theme": "amber",
+      "colors": [
+        "#6b3105",
+        "#ea580c",
+        "#3d1b02"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-steam-gift",
+      "name": "Steam 儲值卡",
+      "aliases": [
+        "steam",
+        "valve",
+        "gift card",
+        "儲值卡"
+      ],
+      "issuer": "Valve",
+      "network": "other",
+      "cardSubtype": "other",
+      "region": "US",
+      "theme": "navy",
+      "colors": [
+        "#071426",
+        "#163a6b",
+        "#040b16"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-staff-access",
+      "name": "公司職員證 / 門禁卡",
+      "aliases": [
+        "staff",
+        "access",
+        "id",
+        "職員證",
+        "門禁卡"
+      ],
+      "issuer": "Access Pass",
+      "network": "other",
+      "cardSubtype": "other",
+      "region": "HK",
+      "theme": "graphite",
+      "colors": [
+        "#1f2937",
+        "#4b5563",
+        "#111827"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-resident-pass",
+      "name": "屋苑住戶證 / 拍門卡",
+      "aliases": [
+        "resident",
+        "estate",
+        "住戶證",
+        "門禁卡",
+        "香港"
+      ],
+      "issuer": "Estate Pass",
+      "network": "other",
+      "cardSubtype": "other",
+      "region": "HK",
+      "theme": "champagne",
+      "colors": [
+        "#b89b6a",
+        "#e6d2aa",
+        "#8c7144"
+      ],
+      "finish": "pearl",
+      "textColor": "dark"
     }
   ],
   "bills": [
