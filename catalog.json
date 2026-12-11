@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "updatedAt": "2026-12-12",
   "providers": [
     {
@@ -9822,9 +9822,9 @@
       "region": "CRYPTO",
       "theme": "indigo",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#716bb0",
+        "#657cbd",
+        "#7764ad"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -9843,9 +9843,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#06060f",
+        "#041636",
+        "#01020c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -9861,11 +9861,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "UK/EU",
-      "theme": "teal",
+      "theme": "navy",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#04558c",
+        "#767a7a",
+        "#03487c"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -9884,9 +9884,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0f100f",
+        "#424342",
+        "#080808"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -9903,11 +9903,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "champagne",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#9599a6",
+        "#9b9ea7",
+        "#626262"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -9924,11 +9924,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "rose",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#973a4f",
+        "#04df7c",
+        "#1d1e22"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -9947,9 +9947,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0d0e0d",
+        "#111111",
+        "#0c0c0c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -9968,9 +9968,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#686868",
+        "#7f7f7f",
+        "#555555"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -9988,9 +9988,9 @@
       "region": "UK/EU",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#262626",
+        "#373737",
+        "#1b1b1a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10007,11 +10007,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#313131",
+        "#919191",
+        "#222222"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10030,9 +10030,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#121215",
+        "#18181a",
+        "#0e0d10"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10051,9 +10051,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#141412",
+        "#1b1b18",
+        "#0e0e0c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10071,9 +10071,9 @@
       "region": "UK/EU",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#ffffff",
+        "#ffffff",
+        "#ffffff"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -10092,9 +10092,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#121215",
+        "#18181a",
+        "#0e0d10"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10113,9 +10113,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1a4035",
+        "#1a453b",
+        "#183a31"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10134,9 +10134,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#0047a5",
+        "#0054b1",
+        "#013a9f"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -10155,9 +10155,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b2b2b2",
+        "#c5c5c5",
+        "#a0a0a0"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -10176,9 +10176,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#adadad",
+        "#c3c3c3",
+        "#a4a4a4"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -10197,9 +10197,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#ffffff",
+        "#ffffff",
+        "#ffffff"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -10218,9 +10218,9 @@
       "region": "CRYPTO",
       "theme": "indigo",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#6e67c8",
+        "#6c6fd4",
+        "#725dbb"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -10239,9 +10239,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#8f7356",
+        "#c09e78",
+        "#624a38"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -10260,9 +10260,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#2b2b2b",
+        "#303030",
+        "#292929"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10281,9 +10281,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#292a16",
+        "#3a3d2c",
+        "#18191d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10302,9 +10302,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#2f3571",
+        "#323875",
+        "#2d3370"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -10323,9 +10323,9 @@
       "region": "CRYPTO",
       "theme": "emerald",
       "colors": [
-        "#022c22",
-        "#047857",
-        "#031e16"
+        "#02676f",
+        "#02787a",
+        "#025d69"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10344,9 +10344,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#111111",
+        "#2a2a2a",
+        "#0a0b0b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10365,9 +10365,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#cbd0d9",
+        "#dddcdb",
+        "#afc3d4"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -10386,9 +10386,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0b0b0b",
+        "#292928",
+        "#070808"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10407,9 +10407,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0b3b49",
+        "#194949",
+        "#1d212c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10426,11 +10426,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "teal",
+      "theme": "navy",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#043e86",
+        "#1ea7d7",
+        "#01265b"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -10449,9 +10449,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1e1e1e",
+        "#2f2f2f",
+        "#0f0f0f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10470,9 +10470,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0f0f0f",
+        "#151515",
+        "#0c0c0c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10491,9 +10491,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#201f31",
+        "#533681",
+        "#1a1317"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10512,9 +10512,9 @@
       "region": "CRYPTO",
       "theme": "violet",
       "colors": [
-        "#240b4c",
-        "#6d28d9",
-        "#15072e"
+        "#8367fe",
+        "#927afc",
+        "#7353ff"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -10533,9 +10533,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#070903",
+        "#2a2642",
+        "#010101"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10554,9 +10554,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#292a16",
+        "#3a3d2c",
+        "#18191d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10575,12 +10575,12 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#ffff02",
+        "#ffff02",
+        "#bfbf09"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-avvio",
@@ -10596,12 +10596,12 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#8ee715",
+        "#8ee813",
+        "#8ee713"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-xplace",
@@ -10617,9 +10617,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#bbc2d2",
+        "#d6dfed",
+        "#86899d"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -10638,9 +10638,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#8b8584",
+        "#a8a1a1",
+        "#807c7b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10659,12 +10659,12 @@
       "region": "CRYPTO",
       "theme": "jade",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#6ce159",
+        "#75e863",
+        "#63da51"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-veil",
@@ -10680,9 +10680,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#916a17",
+        "#aa9362",
+        "#715528"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -10701,9 +10701,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#292a16",
+        "#3a3d2c",
+        "#18191d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10720,11 +10720,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "navy",
+      "theme": "obsidian",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#060606",
+        "#3489e1",
+        "#030401"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -10743,9 +10743,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b9b09d",
+        "#c4b39d",
+        "#b4ac98"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -10764,9 +10764,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#8eb501",
+        "#93b801",
+        "#8eb501"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -10783,11 +10783,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#103d23",
+        "#1a5030",
+        "#0b301d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10806,9 +10806,9 @@
       "region": "CRYPTO",
       "theme": "violet",
       "colors": [
-        "#240b4c",
-        "#6d28d9",
-        "#15072e"
+        "#6a5ff4",
+        "#7469f5",
+        "#6257f3"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -10827,9 +10827,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#111111",
+        "#3f3e3e",
+        "#0b0b0b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10848,9 +10848,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#0035ae",
+        "#0d3eb0",
+        "#0035ae"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -10869,9 +10869,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#110e0f",
+        "#110e0f",
+        "#110e0f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10888,11 +10888,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#383734",
+        "#7d7d7a",
+        "#151410"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10911,9 +10911,9 @@
       "region": "CRYPTO",
       "theme": "coral",
       "colors": [
-        "#7c1d32",
-        "#f43f5e",
-        "#4a0e1b"
+        "#ed6aa4",
+        "#ed87b2",
+        "#e94790"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -10930,11 +10930,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "emerald",
+      "theme": "graphite",
       "colors": [
-        "#022c22",
-        "#047857",
-        "#031e16"
+        "#626263",
+        "#21e443",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10953,9 +10953,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#181224",
+        "#39393a",
+        "#101010"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -10974,9 +10974,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#c8b6a0",
+        "#d2bda8",
+        "#c2ae9a"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -10995,9 +10995,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#f6cfcf",
+        "#f6cfcf",
+        "#f6cfcf"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -11014,14 +11014,14 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "champagne",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#d6a667",
+        "#e4bd7e",
+        "#996231"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-morse",
@@ -11037,9 +11037,9 @@
       "region": "CRYPTO",
       "theme": "amber",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#ee4b0b",
+        "#f15719",
+        "#eb410a"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -11058,9 +11058,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#3b424b",
+        "#c7bff0",
+        "#0a0a0a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11079,9 +11079,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#9ad49f",
+        "#a3d98f",
+        "#8dccb3"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -11100,9 +11100,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1e2021",
+        "#212424",
+        "#1d1d1c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11119,11 +11119,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "jade",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#21d9f0",
+        "#eeeeef",
+        "#0ccffa"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -11142,9 +11142,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1e233c",
+        "#1e233c",
+        "#1e233c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11163,12 +11163,12 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#afdd08",
+        "#b2de08",
+        "#b1db07"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-revolut-crypto",
@@ -11184,9 +11184,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1f1f1f",
+        "#a90f16",
+        "#171716"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11205,9 +11205,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d2d2d2",
+        "#eaeaea",
+        "#b8b8b8"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -11224,11 +11224,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "platinum",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#ebeeec",
+        "#eff2f0",
+        "#f1d39f"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -11245,11 +11245,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#242424",
+        "#2b2b2b",
+        "#1c1c1c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11268,9 +11268,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#242130",
+        "#2b2838",
+        "#1c1a29"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11289,9 +11289,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#132333",
+        "#0a3350",
+        "#0e2031"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11310,9 +11310,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#191d23",
+        "#292b31",
+        "#0f1319"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11329,11 +11329,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#313c3d",
+        "#434e4f",
+        "#242d2e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11352,9 +11352,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#292929",
+        "#393939",
+        "#0d0d0d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11373,9 +11373,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#f3f3f3",
+        "#f8f8f8",
+        "#ededed"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -11394,9 +11394,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#131212",
+        "#1c1c1e",
+        "#0a0c0d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11415,9 +11415,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#030303",
+        "#0b0b0b",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11434,11 +11434,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#3d362a",
+        "#665f58",
+        "#2c2722"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11457,9 +11457,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#000000",
+        "#000000",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11478,9 +11478,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#dcc285",
+        "#e5ca8f",
+        "#d2b176"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -11499,12 +11499,12 @@
       "region": "CRYPTO",
       "theme": "jade",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#3bd041",
+        "#87de38",
+        "#0dc645"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-the-bitcoin-company",
@@ -11520,9 +11520,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#343436",
+        "#3e3c3f",
+        "#2b2b2d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11541,9 +11541,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#eed19e",
+        "#f4e2b9",
+        "#e2b29b"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -11562,9 +11562,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#161616",
+        "#24211f",
+        "#111111"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11583,9 +11583,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b0d4a2",
+        "#b5dfcd",
+        "#82c3a1"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -11604,9 +11604,9 @@
       "region": "CRYPTO",
       "theme": "pearl",
       "colors": [
-        "#f8fafc",
-        "#e2e8f0",
-        "#cbd5e1"
+        "#cdefe6",
+        "#d5f5d8",
+        "#e4daf0"
       ],
       "finish": "pearl",
       "textColor": "dark"
@@ -11625,9 +11625,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#102117",
+        "#0c5029",
+        "#151515"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11644,14 +11644,14 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "champagne",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#f5e132",
+        "#f7e536",
+        "#bbb037"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-gemini-credit",
@@ -11667,9 +11667,9 @@
       "region": "CRYPTO",
       "theme": "amber",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#ed3c01",
+        "#d5643f",
+        "#e63900"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -11688,9 +11688,9 @@
       "region": "CRYPTO",
       "theme": "coral",
       "colors": [
-        "#7c1d32",
-        "#f43f5e",
-        "#4a0e1b"
+        "#ff7851",
+        "#fe8a72",
+        "#ff6d4a"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -11709,9 +11709,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#030404",
+        "#691b11",
+        "#020404"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11730,12 +11730,12 @@
       "region": "CRYPTO",
       "theme": "amber",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#fc9e06",
+        "#fdb310",
+        "#fb8f14"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-odix",
@@ -11751,9 +11751,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#b17955",
+        "#bc815e",
+        "#a6704f"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -11772,12 +11772,12 @@
       "region": "CRYPTO",
       "theme": "jade",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#2fff89",
+        "#3dff7f",
+        "#2fff89"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-lemon",
@@ -11791,11 +11791,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#292f33",
+        "#76a335",
+        "#1e2021"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11814,9 +11814,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#060100",
+        "#1e0301",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11835,9 +11835,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#151515",
+        "#1b1b1b",
+        "#0d0d0d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11856,9 +11856,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#111313",
+        "#131514",
+        "#111313"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11877,12 +11877,12 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#989898",
+        "#999999",
+        "#979797"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-blofin",
@@ -11898,9 +11898,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1c1c1c",
+        "#212121",
+        "#181818"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11919,9 +11919,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#242426",
+        "#302e32",
+        "#242426"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -11940,9 +11940,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#00366d",
+        "#06437d",
+        "#012c5f"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -11961,9 +11961,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d1d6e2",
+        "#dfe0e6",
+        "#cbcdda"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -11982,9 +11982,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#ffadcf",
+        "#ffe2ee",
+        "#4e008c"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -12003,9 +12003,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#5788d9",
+        "#5788d9",
+        "#4d79ba"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -12024,12 +12024,12 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#c3e23e",
+        "#cae649",
+        "#b7dd1c"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-fuse",
@@ -12045,9 +12045,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#161616",
+        "#1f1f1f",
+        "#0e0e0e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12064,11 +12064,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#11181e",
+        "#1ed9cd",
+        "#0d1317"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12087,9 +12087,9 @@
       "region": "CRYPTO",
       "theme": "amber",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#d25a2d",
+        "#d66438",
+        "#cd572b"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -12108,9 +12108,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#242424",
+        "#2c2c2c",
+        "#1a1a1a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12129,9 +12129,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#132823",
+        "#185c3e",
+        "#1a1a1c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12150,9 +12150,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#000000",
+        "#1a1518",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12171,9 +12171,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0a0207",
+        "#190d2d",
+        "#010102"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12192,9 +12192,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#427af4",
+        "#4d81f0",
+        "#3a77ef"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -12213,9 +12213,9 @@
       "region": "CRYPTO",
       "theme": "crimson",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#2d060a"
+        "#ee1716",
+        "#e92e2e",
+        "#ef1010"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -12234,9 +12234,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#939390",
+        "#e0e0e0",
+        "#41413e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12255,9 +12255,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#ffffff",
+        "#ffffff",
+        "#ffffff"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -12276,9 +12276,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#f3f3f3",
+        "#f2f6f6",
+        "#f1f1f1"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -12297,9 +12297,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#ac8961",
+        "#b8976a",
+        "#a18059"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -12318,9 +12318,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d5d5d2",
+        "#dadad7",
+        "#d1d0cc"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -12339,12 +12339,12 @@
       "region": "CRYPTO",
       "theme": "jade",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#65ff69",
+        "#65ff69",
+        "#65fe69"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-takenos",
@@ -12358,11 +12358,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "violet",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#703bca",
+        "#ad7e4f",
+        "#6935ce"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12381,9 +12381,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0e0d10",
+        "#192323",
+        "#030504"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12402,9 +12402,9 @@
       "region": "CRYPTO",
       "theme": "indigo",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#5c48b8",
+        "#604bba",
+        "#5b46b7"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -12423,9 +12423,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1e1e1e",
+        "#403b31",
+        "#1b1b1b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12444,9 +12444,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#101010",
+        "#111111",
+        "#0f0f0f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12463,11 +12463,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "silver",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#dfdfe1",
+        "#eae9ea",
+        "#e43b38"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -12484,11 +12484,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#3c1132",
+        "#7b7693",
+        "#1b0c36"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12507,9 +12507,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0a0605",
+        "#76645e",
+        "#090406"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12528,9 +12528,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#181a19",
+        "#202827",
+        "#131413"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12549,12 +12549,12 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#fe84c1",
+        "#fe92cb",
+        "#ff7ab6"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-tonhub",
@@ -12570,9 +12570,9 @@
       "region": "CRYPTO",
       "theme": "violet",
       "colors": [
-        "#240b4c",
-        "#6d28d9",
-        "#15072e"
+        "#6f2bcd",
+        "#7b30dc",
+        "#631bae"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -12591,9 +12591,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#108a71",
+        "#259f83",
+        "#137166"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -12612,9 +12612,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#8fdcfb",
+        "#aae6e9",
+        "#a2d3fb"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -12633,9 +12633,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#2a55d5",
+        "#2f5fd7",
+        "#224ed3"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -12654,9 +12654,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#0f5ba0",
+        "#336cae",
+        "#03559b"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -12675,9 +12675,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#3f2f1e",
+        "#3f2f1e",
+        "#3f2f1e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12696,9 +12696,9 @@
       "region": "CRYPTO",
       "theme": "amber",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#f57009",
+        "#f17211",
+        "#f36f0b"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -12717,9 +12717,9 @@
       "region": "CRYPTO",
       "theme": "emerald",
       "colors": [
-        "#022c22",
-        "#047857",
-        "#031e16"
+        "#1eaa40",
+        "#1abf3e",
+        "#1f2021"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12738,12 +12738,12 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#a9a299",
+        "#b3aca3",
+        "#a0988f"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-coinup",
@@ -12759,9 +12759,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#222222",
+        "#242424",
+        "#1b1b1b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12780,9 +12780,9 @@
       "region": "CRYPTO",
       "theme": "crimson",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#2d060a"
+        "#c20000",
+        "#c30000",
+        "#c00000"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -12801,9 +12801,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1f1f1f",
+        "#282827",
+        "#151515"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12822,9 +12822,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0d1b44",
+        "#1a244d",
+        "#091642"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12843,9 +12843,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#dadad9",
+        "#dbdcdb",
+        "#d8d8d7"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -12864,9 +12864,9 @@
       "region": "CRYPTO",
       "theme": "coral",
       "colors": [
-        "#7c1d32",
-        "#f43f5e",
-        "#4a0e1b"
+        "#ee3340",
+        "#f29ba1",
+        "#e32935"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -12885,9 +12885,9 @@
       "region": "CRYPTO",
       "theme": "violet",
       "colors": [
-        "#240b4c",
-        "#6d28d9",
-        "#15072e"
+        "#ae60d8",
+        "#bc86e7",
+        "#9752e0"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -12906,9 +12906,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#f1f1f1",
+        "#f5f5f5",
+        "#efefee"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -12927,9 +12927,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#4a0a5f",
+        "#5e0b79",
+        "#3f0555"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -12948,9 +12948,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#fdf9d1",
+        "#fefbe4",
+        "#fef4b6"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -12969,9 +12969,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#b28e3d",
+        "#d0ab4d",
+        "#a27d32"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -12988,11 +12988,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "obsidian",
+      "theme": "navy",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#25156c",
+        "#272775",
+        "#161a20"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13011,9 +13011,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#2c4151",
+        "#4e7494",
+        "#091019"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -13032,9 +13032,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#170048",
+        "#220e51",
+        "#130041"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13053,9 +13053,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#161618",
+        "#1a191c",
+        "#141315"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13072,11 +13072,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "pearl",
+      "theme": "platinum",
       "colors": [
-        "#f8fafc",
-        "#e2e8f0",
-        "#cbd5e1"
+        "#ebebeb",
+        "#ececec",
+        "#ebebeb"
       ],
       "finish": "pearl",
       "textColor": "dark"
@@ -13093,14 +13093,14 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "amber",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#f8ca03",
+        "#f6d402",
+        "#f9bd00"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-rizon",
@@ -13116,9 +13116,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#fdf31a",
+        "#fcf419",
+        "#fdf318"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -13137,9 +13137,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#846636",
+        "#9f804a",
+        "#795b31"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -13158,9 +13158,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#182033",
+        "#1b2337",
+        "#161c30"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13179,9 +13179,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#1db8ff",
+        "#35bbff",
+        "#21b1ff"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -13200,9 +13200,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#5fe1f5",
+        "#5ee2f6",
+        "#5fdff4"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -13219,11 +13219,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "indigo",
+      "theme": "sapphire",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#379dd3",
+        "#f670b4",
+        "#0b9fd6"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -13242,9 +13242,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#262b29",
+        "#3a3e3d",
+        "#1c211f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13263,9 +13263,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#97de62",
+        "#abe77f",
+        "#92c66d"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -13284,9 +13284,9 @@
       "region": "CRYPTO",
       "theme": "indigo",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#3b2cd1",
+        "#7e39e4",
+        "#2e1971"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -13305,9 +13305,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#252525",
+        "#2f2f2f",
+        "#212121"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13326,9 +13326,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#272727",
+        "#2f2e2a",
+        "#222222"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13345,11 +13345,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "indigo",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#4f65d4",
+        "#80b4ba",
+        "#4f4587"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13368,9 +13368,9 @@
       "region": "CRYPTO",
       "theme": "jade",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#01bad5",
+        "#5fd4e3",
+        "#01bad5"
       ],
       "finish": "pearl",
       "textColor": "light"
@@ -13389,9 +13389,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#181818",
+        "#1e1e1e",
+        "#111210"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13410,9 +13410,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#000000",
+        "#000000",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13431,9 +13431,9 @@
       "region": "CRYPTO",
       "theme": "indigo",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#4754ef",
+        "#4855f0",
+        "#0c168c"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -13450,11 +13450,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "pearl",
+      "theme": "platinum",
       "colors": [
-        "#f8fafc",
-        "#e2e8f0",
-        "#cbd5e1"
+        "#e4eaea",
+        "#e6ecec",
+        "#e2e8e8"
       ],
       "finish": "pearl",
       "textColor": "dark"
@@ -13473,12 +13473,12 @@
       "region": "CRYPTO",
       "theme": "jade",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#5dd6a3",
+        "#91e0b7",
+        "#3bc791"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-ledger",
@@ -13494,9 +13494,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#11120e",
+        "#434f7c",
+        "#0c0c0c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13515,9 +13515,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#191c8a",
+        "#027cce",
+        "#191c8a"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -13536,12 +13536,12 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#c4da0c",
+        "#c9de27",
+        "#bdd802"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-bitpanda",
@@ -13557,9 +13557,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#464b49",
+        "#565f5c",
+        "#313433"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13578,9 +13578,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1c4a1b",
+        "#285726",
+        "#0f3d0e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13599,9 +13599,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0d0d0d",
+        "#111111",
+        "#0c0c0c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13620,9 +13620,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#30250a",
+        "#55420a",
+        "#13110c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13641,9 +13641,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#08181e",
+        "#092628",
+        "#050b11"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13662,9 +13662,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#070707",
+        "#070707",
+        "#070707"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13681,11 +13681,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "rose",
+      "theme": "coral",
       "colors": [
-        "#4a0d2d",
-        "#be185d",
-        "#260617"
+        "#db3438",
+        "#de393d",
+        "#315450"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -13704,9 +13704,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#272727",
+        "#353535",
+        "#1b1b1b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13725,9 +13725,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#ed97c0",
+        "#d3c1ab",
+        "#e38cb6"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -13746,9 +13746,9 @@
       "region": "CRYPTO",
       "theme": "violet",
       "colors": [
-        "#240b4c",
-        "#6d28d9",
-        "#15072e"
+        "#6a35d7",
+        "#743dd8",
+        "#642fd4"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -13767,9 +13767,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#191918",
+        "#202122",
+        "#131311"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13786,11 +13786,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "pearl",
+      "theme": "platinum",
       "colors": [
-        "#f8fafc",
-        "#e2e8f0",
-        "#cbd5e1"
+        "#e6e8ea",
+        "#e7e9eb",
+        "#d9dcde"
       ],
       "finish": "pearl",
       "textColor": "dark"
@@ -13809,12 +13809,12 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#efef03",
+        "#ffff00",
+        "#dada07"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-kazepay",
@@ -13830,9 +13830,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#2c1f52",
+        "#441e8e",
+        "#20104c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13851,9 +13851,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#21718b",
+        "#387f97",
+        "#065f7d"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -13872,9 +13872,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#c6c6c6",
+        "#d4d4d4",
+        "#c2c2c2"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -13893,9 +13893,9 @@
       "region": "CRYPTO",
       "theme": "indigo",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#3120ee",
+        "#754dd8",
+        "#320ced"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -13914,9 +13914,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#2b989b",
+        "#34a3a9",
+        "#248e8e"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -13935,9 +13935,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#020503",
+        "#07180c",
+        "#020403"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13956,9 +13956,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#0e4295",
+        "#145eb8",
+        "#082d7d"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -13977,9 +13977,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#131313",
+        "#034957",
+        "#101010"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -13998,9 +13998,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#2f2f2e",
+        "#3a3a3a",
+        "#1e1e1e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14019,9 +14019,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#242528",
+        "#27292c",
+        "#1f2124"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14040,9 +14040,9 @@
       "region": "CRYPTO",
       "theme": "amber",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#dc5622",
+        "#e35c27",
+        "#dc511d"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -14061,12 +14061,12 @@
       "region": "CRYPTO",
       "theme": "jade",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#4fc768",
+        "#57ca70",
+        "#49c361"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-onboard",
@@ -14082,9 +14082,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#2e133a",
+        "#9210e2",
+        "#2d133a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14103,9 +14103,9 @@
       "region": "CRYPTO",
       "theme": "violet",
       "colors": [
-        "#240b4c",
-        "#6d28d9",
-        "#15072e"
+        "#5d3af5",
+        "#5d3af5",
+        "#5d3af5"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -14124,9 +14124,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0f0f0f",
+        "#121212",
+        "#0d0d0d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14145,9 +14145,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#1970b8",
+        "#1f74bb",
+        "#126eba"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -14166,9 +14166,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#182a78",
+        "#192f85",
+        "#10215e"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -14187,9 +14187,9 @@
       "region": "CRYPTO",
       "theme": "indigo",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#53199f",
+        "#6220b3",
+        "#451880"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -14206,11 +14206,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "pearl",
+      "theme": "platinum",
       "colors": [
-        "#f8fafc",
-        "#e2e8f0",
-        "#cbd5e1"
+        "#f5f6f4",
+        "#fdfdfc",
+        "#daeaf2"
       ],
       "finish": "pearl",
       "textColor": "dark"
@@ -14229,9 +14229,9 @@
       "region": "CRYPTO",
       "theme": "coral",
       "colors": [
-        "#7c1d32",
-        "#f43f5e",
-        "#4a0e1b"
+        "#e83a67",
+        "#ef4672",
+        "#e43563"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -14250,9 +14250,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#3e506a",
+        "#607896",
+        "#263244"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14271,9 +14271,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#151515",
+        "#202020",
+        "#0b0b0b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14290,11 +14290,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "pearl",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d8f8ea",
+        "#ecfaf3",
+        "#81c6ae"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -14313,9 +14313,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#708267",
+        "#9ea999",
+        "#61655c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14334,9 +14334,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#151515",
+        "#1d1d1d",
+        "#101010"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14355,9 +14355,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#e6e2df",
+        "#ece8e5",
+        "#e1ddda"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -14376,9 +14376,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#e9ac51",
+        "#f2c176",
+        "#ee8342"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -14397,9 +14397,9 @@
       "region": "CRYPTO",
       "theme": "emerald",
       "colors": [
-        "#022c22",
-        "#047857",
-        "#031e16"
+        "#005b4c",
+        "#005b4c",
+        "#004f40"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14418,9 +14418,9 @@
       "region": "CRYPTO",
       "theme": "amber",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#ed4c01",
+        "#ef551c",
+        "#ed3f11"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -14439,9 +14439,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#377082",
+        "#3e8496",
+        "#356170"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14460,9 +14460,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#312a1e",
+        "#3c3a35",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14479,11 +14479,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "crimson",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#bd272b",
+        "#3b5f6d",
+        "#ac1d22"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14502,9 +14502,9 @@
       "region": "CRYPTO",
       "theme": "crimson",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#2d060a"
+        "#aa1c2e",
+        "#c31935",
+        "#a91c2e"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -14523,9 +14523,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#937768",
+        "#c59f8b",
+        "#883a15"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -14544,9 +14544,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#5493cb",
+        "#86b7df",
+        "#2d73bb"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -14565,9 +14565,9 @@
       "region": "CRYPTO",
       "theme": "coral",
       "colors": [
-        "#7c1d32",
-        "#f43f5e",
-        "#4a0e1b"
+        "#fe4e57",
+        "#fe4e57",
+        "#fe4e57"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -14586,9 +14586,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#606775",
+        "#6e7583",
+        "#3c414f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14607,9 +14607,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#cbe3d9",
+        "#cbe3d9",
+        "#cbe3d9"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -14627,9 +14627,9 @@
       "region": "APAC",
       "theme": "amber",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#fe6700",
+        "#fdb70e",
+        "#fe6700"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -14648,9 +14648,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#212023",
+        "#363538",
+        "#211f21"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14689,12 +14689,12 @@
       "region": "CRYPTO",
       "theme": "jade",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#18d3c6",
+        "#18d3c6",
+        "#18d3c6"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-hilton-honors-american-express-card",
@@ -14710,9 +14710,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#fdfcfd",
+        "#fdfdfd",
+        "#fcfcfc"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -14728,14 +14728,14 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "APAC",
-      "theme": "silver",
+      "theme": "sapphire",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#019fe2",
+        "#e4f5fb",
+        "#009fe2"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-world-card",
@@ -14916,9 +14916,9 @@
       "region": "UK/EU",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#000000",
+        "#000000",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -14935,11 +14935,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "pearl",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d8f8ea",
+        "#ecfaf3",
+        "#81c6ae"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -14998,9 +14998,9 @@
       "region": "UK/EU",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#313131",
+        "#3a3a3b",
+        "#2b2b2b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15016,11 +15016,11 @@
       "network": "mastercard",
       "cardSubtype": "debit",
       "region": "UK/EU",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#343131",
+        "#b9aba3",
+        "#231f20"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15038,9 +15038,9 @@
       "region": "UK/EU",
       "theme": "jade",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#48ac98",
+        "#48ac98",
+        "#48ac98"
       ],
       "finish": "pearl",
       "textColor": "light"
@@ -15059,9 +15059,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#267eb7",
+        "#20a579",
+        "#0f5240"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -15080,9 +15080,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#001f44",
+        "#0a274f",
+        "#021a3a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15101,9 +15101,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#705e63",
+        "#7d7d7d",
+        "#7b3944"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15122,9 +15122,9 @@
       "region": "CRYPTO",
       "theme": "crimson",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#2d060a"
+        "#b01824",
+        "#c7202d",
+        "#a41521"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -15143,9 +15143,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#0986c0",
+        "#1bb5dd",
+        "#095a95"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -15162,11 +15162,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "pearl",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d8f8ea",
+        "#ecfaf3",
+        "#81c6ae"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15185,9 +15185,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#6bb5d1",
+        "#7abfda",
+        "#53a2c0"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15206,9 +15206,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#717c8c",
+        "#8b97a3",
+        "#606e79"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15227,9 +15227,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#f0f0f0",
+        "#ffffff",
+        "#dddee1"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15246,14 +15246,14 @@
       "network": "amex",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "champagne",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#c0b16f",
+        "#d4c174",
+        "#9c8e57"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-amex-platinum",
@@ -15269,9 +15269,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#c6c8ca",
+        "#daddde",
+        "#9fa0a2"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15290,9 +15290,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#f1f1f1",
+        "#ffffff",
+        "#dee0e3"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15311,9 +15311,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#18679f",
+        "#acadb2",
+        "#075da5"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -15330,14 +15330,14 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "jade",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#3ec0d8",
+        "#50c6d3",
+        "#4a89ab"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-boc-hk-go-unionpay-platinum",
@@ -15351,11 +15351,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "graphite",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#6c6e70",
+        "#9a9ca0",
+        "#990b13"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -15374,9 +15374,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#b67348",
+        "#c1a45e",
+        "#9e0f13"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -15393,11 +15393,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "platinum",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#f4e1d4",
+        "#f5f3f3",
+        "#e29779"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15416,9 +15416,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#2d5e91",
+        "#3c92c6",
+        "#154783"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15437,9 +15437,9 @@
       "region": "CRYPTO",
       "theme": "crimson",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#2d060a"
+        "#9a2233",
+        "#af5761",
+        "#841c27"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -15458,9 +15458,9 @@
       "region": "CRYPTO",
       "theme": "amber",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#f58933",
+        "#ee8c3b",
+        "#ec8236"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -15479,9 +15479,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#111110",
+        "#3b392c",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15500,9 +15500,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#191919",
+        "#454545",
+        "#060606"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15521,9 +15521,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1d1312",
+        "#434442",
+        "#0c0504"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15542,9 +15542,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#a7b1c5",
+        "#b6cadb",
+        "#7ca5c1"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15561,14 +15561,14 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "coral",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#ee59a0",
+        "#f1bada",
+        "#e2418d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-boc-hk-cardtype-191",
@@ -15584,9 +15584,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#515379",
+        "#7a80aa",
+        "#293072"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15605,9 +15605,9 @@
       "region": "CRYPTO",
       "theme": "crimson",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#2d060a"
+        "#a51e35",
+        "#a65a63",
+        "#8e1529"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -15626,9 +15626,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d1d3d5",
+        "#d4d7d8",
+        "#caccce"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15647,9 +15647,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#2f2423",
+        "#675f5d",
+        "#211616"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15668,9 +15668,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#bfc0bd",
+        "#e5e5e5",
+        "#a0a0a0"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15689,9 +15689,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#5d4f44",
+        "#c99683",
+        "#39302f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15708,11 +15708,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "navy",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#1c457b",
+        "#d5d5d3",
+        "#013477"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15731,9 +15731,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#5a606e",
+        "#acb1bc",
+        "#3b3e4a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15752,9 +15752,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#5f5244",
+        "#ada496",
+        "#3c322a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15771,11 +15771,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "navy",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#234782",
+        "#d3d3d3",
+        "#013477"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15792,11 +15792,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "coral",
+      "theme": "crimson",
       "colors": [
-        "#7c1d32",
-        "#f43f5e",
-        "#4a0e1b"
+        "#de212d",
+        "#cd7a8f",
+        "#ba2646"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -15815,9 +15815,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#bcbcbc",
+        "#cdd0cd",
+        "#a5a5a5"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15836,9 +15836,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#36383b",
+        "#454d53",
+        "#242627"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15855,11 +15855,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "navy",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#004483",
+        "#69615f",
+        "#221716"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15878,9 +15878,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#c0c0c0",
+        "#dddddd",
+        "#b3b3b3"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -15899,9 +15899,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#5a5857",
+        "#8c8a87",
+        "#373433"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15918,11 +15918,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#524123",
+        "#726a5c",
+        "#312012"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -15941,9 +15941,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#006ebc",
+        "#0d82c6",
+        "#0362b1"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -15962,9 +15962,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#0b4f6e",
+        "#13688f",
+        "#0b3952"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -15983,9 +15983,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#0a4e74",
+        "#466277",
+        "#00386a"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -16004,9 +16004,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#6e7796",
+        "#b2bed3",
+        "#2c3565"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16023,11 +16023,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "teal",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#3f91b3",
+        "#9b9b9b",
+        "#707070"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16044,11 +16044,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "platinum",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#e6e5e8",
+        "#f0f0f2",
+        "#66a7d0"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16067,9 +16067,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#050202",
+        "#10131b",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16086,11 +16086,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "navy",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#32327f",
+        "#6f4a83",
+        "#282e70"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16109,9 +16109,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#3c3b34",
+        "#3c3b34",
+        "#3c3b34"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16130,9 +16130,9 @@
       "region": "CRYPTO",
       "theme": "coral",
       "colors": [
-        "#7c1d32",
-        "#f43f5e",
-        "#4a0e1b"
+        "#ec1c3e",
+        "#f7bac5",
+        "#ec1c3e"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -16151,9 +16151,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#a7b0b3",
+        "#b0b4b7",
+        "#a5abb1"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16172,9 +16172,9 @@
       "region": "CRYPTO",
       "theme": "coral",
       "colors": [
-        "#7c1d32",
-        "#f43f5e",
-        "#4a0e1b"
+        "#ec1c3e",
+        "#f8bac4",
+        "#ec1c3e"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -16193,9 +16193,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d9dada",
+        "#feffff",
+        "#b8b9b9"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16214,9 +16214,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#c2bec2",
+        "#ace1ed",
+        "#a194c3"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16233,11 +16233,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "platinum",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#e7e9ec",
+        "#f0f2f4",
+        "#ccc4bc"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16256,9 +16256,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#f7d1d6",
+        "#fdffff",
+        "#b9b9b9"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16277,9 +16277,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#6ab4cf",
+        "#78bed7",
+        "#509fc1"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16298,9 +16298,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#235be3",
+        "#6c8be4",
+        "#235be3"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -16319,9 +16319,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b8b8b8",
+        "#c9c9c9",
+        "#9e9e9e"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16340,9 +16340,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b8b8b8",
+        "#c9c9c9",
+        "#9e9e9e"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16361,9 +16361,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b1b1b1",
+        "#c2c4c3",
+        "#5d5a5b"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16382,9 +16382,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#1467c1",
+        "#1d85e4",
+        "#125ab1"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -16401,11 +16401,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "amber",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#ef892f",
+        "#eebd44",
+        "#ee7832"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -16424,9 +16424,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#2c2c2c",
+        "#343434",
+        "#3a2424"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16445,9 +16445,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#232323",
+        "#323232",
+        "#1a1a1a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16466,9 +16466,9 @@
       "region": "CRYPTO",
       "theme": "crimson",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#2d060a"
+        "#961425",
+        "#982c3d",
+        "#600116"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -16487,9 +16487,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#25272b",
+        "#3b3b3f",
+        "#1b1a1f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16508,9 +16508,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#171415",
+        "#211f1f",
+        "#171415"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16529,9 +16529,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#a3acd3",
+        "#b2d4e0",
+        "#1db2ab"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16548,11 +16548,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#27302e",
+        "#858582",
+        "#202825"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16571,9 +16571,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#678e4f",
+        "#688f4f",
+        "#656d6b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16592,9 +16592,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#bdbdbb",
+        "#e2e3de",
+        "#90918e"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16613,9 +16613,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#41153f",
+        "#71194b",
+        "#230a31"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16634,9 +16634,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#09090a",
+        "#272728",
+        "#010102"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16655,9 +16655,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#7b7d7e",
+        "#8b8d8f",
+        "#6d6f71"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16676,9 +16676,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#acacae",
+        "#bbbdc0",
+        "#959597"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16697,9 +16697,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#280727",
+        "#400e39",
+        "#21052a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16718,9 +16718,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#c7cacb",
+        "#dadcdd",
+        "#9e9fa0"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16739,9 +16739,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#32a7c3",
+        "#59b5c8",
+        "#1c9ebe"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -16760,9 +16760,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#020204",
+        "#063858",
+        "#010103"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16781,9 +16781,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#b2bcc2",
+        "#d4dadd",
+        "#8b999e"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16800,11 +16800,11 @@
       "network": "amex",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "indigo",
+      "theme": "graphite",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#516a9b",
+        "#7083a6",
+        "#415d9a"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -16823,9 +16823,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#263a44",
+        "#3e525e",
+        "#112128"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16842,11 +16842,11 @@
       "network": "amex",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "navy",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#2a3c5d",
+        "#575d6d",
+        "#19233a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -16865,9 +16865,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#b6d9cf",
+        "#c5e6dd",
+        "#98c5b8"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16886,9 +16886,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#c7b98d",
+        "#e1d6a8",
+        "#a9945c"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16907,9 +16907,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#ced0d2",
+        "#d7dde0",
+        "#a2a5a6"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -16926,11 +16926,11 @@
       "network": "mastercard",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "navy",
+      "theme": "obsidian",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#141644",
+        "#004782",
+        "#020f48"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -16947,11 +16947,11 @@
       "network": "mastercard",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "sapphire",
+      "theme": "teal",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#01a6e2",
+        "#00b6d8",
+        "#0487b4"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -16970,9 +16970,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#224372",
+        "#087cb0",
+        "#102544"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -16991,9 +16991,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#01699c",
+        "#0181bf",
+        "#004e74"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -17012,9 +17012,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#9cacb2",
+        "#a4b1b8",
+        "#94a3aa"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -17033,9 +17033,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#0d4387",
+        "#155096",
+        "#0f3e79"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -17054,9 +17054,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#542361",
+        "#572b5b",
+        "#4b2055"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17075,9 +17075,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#25367b",
+        "#253d8c",
+        "#1e2961"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -17096,9 +17096,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#363639",
+        "#3a3c3d",
+        "#303131"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17117,9 +17117,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#edf0ef",
+        "#f0f4f5",
+        "#e2e8eb"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -17138,12 +17138,12 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#8b9aaa",
+        "#98a5b3",
+        "#8092a2"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-chase-southwest-rapid-rewards-priority",
@@ -17159,9 +17159,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#293b76",
+        "#2c4280",
+        "#253162"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -17180,9 +17180,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#828a91",
+        "#8c959b",
+        "#757d83"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17201,9 +17201,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#3281a6",
+        "#419fc5",
+        "#1f597a"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -17220,11 +17220,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "navy",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#2a4567",
+        "#4d5870",
+        "#233d5f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17241,11 +17241,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "gold",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#b04f41",
+        "#e1695b",
+        "#292724"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17262,11 +17262,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#243a4b",
+        "#475769",
+        "#1d3346"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17285,9 +17285,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#425f73",
+        "#5b6d7e",
+        "#364f60"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17306,9 +17306,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#728aa4",
+        "#7a94ad",
+        "#69839d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17327,9 +17327,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#475893",
+        "#6880af",
+        "#3b3f72"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17348,9 +17348,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#787a7b",
+        "#8a8b8d",
+        "#5e5f61"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17369,9 +17369,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b3b4b2",
+        "#c4c3c6",
+        "#a1a1a1"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -17390,9 +17390,9 @@
       "region": "CRYPTO",
       "theme": "crimson",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#2d060a"
+        "#c11c2b",
+        "#ce2130",
+        "#ab1723"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -17409,11 +17409,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#241f21",
+        "#897e3f",
+        "#241f21"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17432,9 +17432,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#98775a",
+        "#a98563",
+        "#957051"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -17453,9 +17453,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#676e73",
+        "#82888d",
+        "#5d636a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17474,9 +17474,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#101d3d",
+        "#1a2f46",
+        "#090f21"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17495,9 +17495,9 @@
       "region": "CRYPTO",
       "theme": "emerald",
       "colors": [
-        "#022c22",
-        "#047857",
-        "#031e16"
+        "#005f6c",
+        "#00606d",
+        "#005b69"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17516,9 +17516,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#41474e",
+        "#63686d",
+        "#2d353c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17537,9 +17537,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d0d0cd",
+        "#d7dbdc",
+        "#bbc3be"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -17558,9 +17558,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0f223b",
+        "#303947",
+        "#091a2f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17579,9 +17579,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#001539",
+        "#233459",
+        "#000c2d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17600,9 +17600,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#00341e",
+        "#0e4f22",
+        "#002f1b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17621,9 +17621,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#c7c7c7",
+        "#cecece",
+        "#b1b2b3"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -17642,9 +17642,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#373737",
+        "#4a4c4d",
+        "#313131"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17663,9 +17663,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#efefef",
+        "#f5f6f7",
+        "#dddfe0"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -17684,9 +17684,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#241f21",
+        "#2e292b",
+        "#241f21"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17703,11 +17703,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#3f3b3c",
+        "#4b4545",
+        "#302d2e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17726,9 +17726,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#4d504f",
+        "#5e5e5e",
+        "#414242"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17747,9 +17747,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#134b71",
+        "#0e5583",
+        "#0d476a"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -17768,9 +17768,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#131313",
+        "#232524",
+        "#040706"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17789,9 +17789,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#000c24",
+        "#272d3d",
+        "#00081c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17810,9 +17810,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#101c3f",
+        "#2e3c58",
+        "#0a1130"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17831,9 +17831,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#545756",
+        "#6a6a6a",
+        "#3e3e3e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17852,9 +17852,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#2e373e",
+        "#485f63",
+        "#283239"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17873,9 +17873,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#155092",
+        "#2b5991",
+        "#1e4275"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -17894,9 +17894,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#828286",
+        "#a3a7aa",
+        "#65666b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17915,9 +17915,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#313131",
+        "#4f5050",
+        "#121212"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17936,9 +17936,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#cbcfd5",
+        "#dfe5ec",
+        "#bec2c7"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -17957,9 +17957,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1a1c1e",
+        "#303030",
+        "#0e0e0e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17978,9 +17978,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#858a8d",
+        "#a2a2a4",
+        "#666767"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -17999,9 +17999,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#68676c",
+        "#78777c",
+        "#57585f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18020,9 +18020,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#038798",
+        "#30909a",
+        "#126972"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -18041,9 +18041,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#748282",
+        "#8fb1c0",
+        "#495e5b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18062,9 +18062,9 @@
       "region": "CRYPTO",
       "theme": "teal",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#1c84be",
+        "#4483b9",
+        "#1a7bb6"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -18081,11 +18081,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "amber",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#e67129",
+        "#e8a272",
+        "#b34b1f"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18104,9 +18104,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#11b1eb",
+        "#61cdf7",
+        "#00aceb"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18125,9 +18125,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#28272a",
+        "#3a3d41",
+        "#121619"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18146,9 +18146,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#017bbe",
+        "#0189ca",
+        "#016fb6"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18167,9 +18167,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#013772",
+        "#103c76",
+        "#013772"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18186,11 +18186,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "copper",
+      "theme": "crimson",
       "colors": [
-        "#431407",
-        "#c2410c",
-        "#230a03"
+        "#994332",
+        "#a84d33",
+        "#983928"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18209,9 +18209,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#6f7d8a",
+        "#8a98a1",
+        "#606e7a"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18228,11 +18228,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "navy",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#1f419a",
+        "#a4968b",
+        "#26316e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18251,9 +18251,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1b0114",
+        "#6c656b",
+        "#0a0006"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18272,9 +18272,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1b2f4f",
+        "#23344f",
+        "#1c2a48"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18293,9 +18293,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#4c4a48",
+        "#777775",
+        "#424241"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18314,9 +18314,9 @@
       "region": "CRYPTO",
       "theme": "rose",
       "colors": [
-        "#4a0d2d",
-        "#be185d",
-        "#260617"
+        "#a44b5a",
+        "#989797",
+        "#861639"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18335,9 +18335,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#252726",
+        "#484a49",
+        "#252726"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18356,9 +18356,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#252726",
+        "#363837",
+        "#252726"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18377,9 +18377,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1e4e3d",
+        "#1e5240",
+        "#13392d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18398,9 +18398,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#252726",
+        "#333535",
+        "#252726"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18419,9 +18419,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#252726",
+        "#434545",
+        "#252726"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18440,9 +18440,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#984b2d",
+        "#d8892e",
+        "#2a0903"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18461,9 +18461,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#512a2c",
+        "#414141",
+        "#2f2f2f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18482,9 +18482,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#826a23",
+        "#999f98",
+        "#231414"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18503,9 +18503,9 @@
       "region": "CRYPTO",
       "theme": "crimson",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#2d060a"
+        "#af1e2a",
+        "#9e292d",
+        "#a01d25"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -18524,9 +18524,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#b59a61",
+        "#c4b187",
+        "#a58750"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18545,9 +18545,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#a6acad",
+        "#babfbf",
+        "#969da0"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -18566,9 +18566,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#3c4a55",
+        "#4d5f6a",
+        "#2f3e47"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18587,9 +18587,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#add3b1",
+        "#bfdac1",
+        "#9ba49c"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -18608,9 +18608,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#22416b",
+        "#23446d",
+        "#1e3e65"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18627,11 +18627,11 @@
       "network": "amex",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "navy",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#2a3d5f",
+        "#575d6d",
+        "#18243d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18648,11 +18648,11 @@
       "network": "amex",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "sapphire",
+      "theme": "teal",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#016aad",
+        "#2c7dba",
+        "#005fa2"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18671,9 +18671,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#b6c9d8",
+        "#c1e1f3",
+        "#a3a3a4"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -18690,14 +18690,14 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "violet",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#8888bc",
+        "#dae4f6",
+        "#4f57a2"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-amex-marriott-bonvoy-brilliant-card",
@@ -18713,9 +18713,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#282828",
+        "#363636",
+        "#111111"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18734,12 +18734,12 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#a09786",
+        "#d3d2ce",
+        "#a76665"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-cmb-cn-8014",
@@ -18755,9 +18755,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#f4c5d2",
+        "#fefff6",
+        "#f285a1"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -18776,9 +18776,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#11345a",
+        "#18365d",
+        "#0b2d53"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18797,9 +18797,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#626260",
+        "#70716f",
+        "#50514e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18818,9 +18818,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#040404",
+        "#3a362a",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18839,9 +18839,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#ecd2d9",
+        "#ffebf4",
+        "#d5b4b3"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -18860,9 +18860,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#403e47",
+        "#aa9798",
+        "#2d2f3d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18881,9 +18881,9 @@
       "region": "CRYPTO",
       "theme": "copper",
       "colors": [
-        "#431407",
-        "#c2410c",
-        "#230a03"
+        "#c8350b",
+        "#ee900d",
+        "#8f080a"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -18902,9 +18902,9 @@
       "region": "CRYPTO",
       "theme": "platinum",
       "colors": [
-        "#bfc6d1",
-        "#e5e9f0",
-        "#959eab"
+        "#efe8ee",
+        "#fcebed",
+        "#f2d0e4"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -18923,9 +18923,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#cac9c7",
+        "#c2dfe7",
+        "#47b1b8"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -18942,11 +18942,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "pearl",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#e0e4f3",
+        "#eee5f2",
+        "#cfd0e9"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -18965,9 +18965,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#62759a",
+        "#9097a8",
+        "#585c7e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -18984,11 +18984,11 @@
       "network": "jcb",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "graphite",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#7a8d8c",
+        "#beb49e",
+        "#ab3f38"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -19005,11 +19005,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "sapphire",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#2f9ddb",
+        "#b2ba97",
+        "#97453d"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -19028,9 +19028,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#b9c1d5",
+        "#f5f2ef",
+        "#4885c0"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -19047,14 +19047,14 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "sapphire",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#2bb4ec",
+        "#a8e1ed",
+        "#2285c4"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-cmb-cn-7387",
@@ -19070,9 +19070,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#a4cce9",
+        "#d6dce3",
+        "#95a5ac"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -19091,9 +19091,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#c9a12e",
+        "#e3c13e",
+        "#b88726"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -19110,11 +19110,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "graphite",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#818281",
+        "#999898",
+        "#b55f34"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -19133,9 +19133,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#aea463",
+        "#b3a965",
+        "#7a7048"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -19154,9 +19154,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#171717",
+        "#504836",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19173,11 +19173,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "silver",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#ded7e4",
+        "#e6e6f3",
+        "#bcbdbb"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -19194,11 +19194,11 @@
       "network": "amex",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "gold",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#826144",
+        "#b0974a",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19215,14 +19215,14 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "champagne",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#d69b78",
+        "#f8eaaa",
+        "#515b59"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-cmb-cn-7569",
@@ -19236,11 +19236,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "champagne",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#bcbcbc",
+        "#f0f0f0",
+        "#4e7fb8"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -19257,14 +19257,14 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "champagne",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#b0a599",
+        "#f4e9dd",
+        "#c83d2b"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-cmb-cn-1160",
@@ -19278,11 +19278,11 @@
       "network": "amex",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "silver",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b0c3b8",
+        "#c0cfc6",
+        "#a0a3a0"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -19299,11 +19299,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#2d3349",
+        "#60645e",
+        "#222a2d"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19322,9 +19322,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#bae2f1",
+        "#d0ebee",
+        "#f0b0cd"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -19343,9 +19343,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#212747",
+        "#2f3650",
+        "#151a31"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19364,9 +19364,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#202647",
+        "#2e354f",
+        "#15192f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19385,9 +19385,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#232849",
+        "#2b3352",
+        "#151b33"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19406,9 +19406,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#b99624",
+        "#caad38",
+        "#b38508"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -19427,9 +19427,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#d68a31",
+        "#f0af44",
+        "#7d3c0f"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -19448,9 +19448,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#232840",
+        "#2e3459",
+        "#141a30"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19469,9 +19469,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#2b2117",
+        "#555453",
+        "#090504"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19490,9 +19490,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1f2748",
+        "#272f50",
+        "#1a1925"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19511,9 +19511,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#232949",
+        "#303751",
+        "#151a31"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19532,9 +19532,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#252945",
+        "#353c58",
+        "#151b31"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19553,9 +19553,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#232840",
+        "#293356",
+        "#141a2e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19574,9 +19574,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#202846",
+        "#292f4c",
+        "#151a30"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19595,9 +19595,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1f2647",
+        "#2b3150",
+        "#141a32"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19616,9 +19616,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#222946",
+        "#2f3450",
+        "#151a30"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19635,11 +19635,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "teal",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#3d8b8a",
+        "#8dad9e",
+        "#04637c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19658,12 +19658,12 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#9e9c9a",
+        "#c8c6c5",
+        "#6f6b6a"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-hsbc-hk-visa-gold",
@@ -19679,9 +19679,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#bab16c",
+        "#c8c57f",
+        "#ac974a"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -19700,9 +19700,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d4dce5",
+        "#ebebeb",
+        "#b7b7b9"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -19721,9 +19721,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#461f24",
+        "#f4142a",
+        "#252022"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19742,9 +19742,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#878582",
+        "#dab7a4",
+        "#52514c"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19763,9 +19763,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#ed8fba",
+        "#ffe99b",
+        "#e2575d"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -19784,9 +19784,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#d68a31",
+        "#f0af44",
+        "#7d3c0f"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -19803,11 +19803,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "gold",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#815924",
+        "#a3abbe",
+        "#333846"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19826,9 +19826,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#a9abaf",
+        "#e4e5e6",
+        "#888a8e"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -19847,9 +19847,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#222644",
+        "#273051",
+        "#141a31"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19868,9 +19868,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1b1312",
+        "#464141",
+        "#0e0805"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19889,9 +19889,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#49484c",
+        "#646468",
+        "#353434"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19910,9 +19910,9 @@
       "region": "CRYPTO",
       "theme": "navy",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#0f5657",
+        "#306b67",
+        "#034448"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -19931,9 +19931,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#606467",
+        "#b0b1b3",
+        "#3c3c3b"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19952,9 +19952,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#5b6770",
+        "#5b6770",
+        "#5b6770"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19973,9 +19973,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#2e312e",
+        "#5a5f5f",
+        "#182120"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -19992,11 +19992,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "rose",
+      "theme": "crimson",
       "colors": [
-        "#4a0d2d",
-        "#be185d",
-        "#260617"
+        "#9a2035",
+        "#b04f51",
+        "#9c1f35"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -20015,9 +20015,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#585589",
+        "#7c8790",
+        "#393474"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20034,14 +20034,14 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "gold",
+      "theme": "champagne",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#ffe622",
+        "#ffe825",
+        "#bcae64"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-boc-cn-t20170531-9823348",
@@ -20057,9 +20057,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#a8a8a8",
+        "#b9baba",
+        "#989898"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20078,9 +20078,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1b1e1d",
+        "#626360",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20099,9 +20099,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1e262a",
+        "#252d31",
+        "#171d1f"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20118,11 +20118,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "silver",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#dac3ca",
+        "#f5e2e9",
+        "#cc8781"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20141,9 +20141,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#b6c1c6",
+        "#cbcdc1",
+        "#b8b7b7"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20160,11 +20160,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "coral",
+      "theme": "gold",
       "colors": [
-        "#7c1d32",
-        "#f43f5e",
-        "#4a0e1b"
+        "#ac6848",
+        "#dcb421",
+        "#ce181e"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -20183,9 +20183,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0d0d0d",
+        "#605e5b",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20204,9 +20204,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#0a0507",
+        "#5e5c5d",
+        "#0a0507"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20225,9 +20225,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#a6a6a6",
+        "#cacaca",
+        "#8b81a4"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20246,9 +20246,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#420306",
+        "#56140f",
+        "#3e0106"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20267,9 +20267,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#9bd6e7",
+        "#e3eaeb",
+        "#a6c83f"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20288,9 +20288,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#f19eb7",
+        "#fce8ee",
+        "#dc1d4d"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20307,11 +20307,11 @@
       "network": "visa",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "silver",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#bcc0c2",
+        "#dddee2",
+        "#848a8a"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20330,9 +20330,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#162a3e",
+        "#283c4e",
+        "#031e36"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20351,9 +20351,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#c1c3b0",
+        "#cfd0d0",
+        "#b3b0b3"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20370,11 +20370,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "obsidian",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#2f3135",
+        "#999498",
+        "#040505"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20393,9 +20393,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#2d9bd9",
+        "#69aedc",
+        "#2a8bc9"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -20414,9 +20414,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#161718",
+        "#606263",
+        "#000000"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20433,11 +20433,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "indigo",
+      "theme": "graphite",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#8f8f93",
+        "#b5d7ea",
+        "#24506b"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -20456,9 +20456,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#d2d2d2",
+        "#e0e6e6",
+        "#a8a6a6"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20477,9 +20477,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#bfc1c3",
+        "#d7d7d8",
+        "#a1a3a4"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20498,9 +20498,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#83b7cf",
+        "#c5d9e8",
+        "#468db2"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20517,11 +20517,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "silver",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b9bdbe",
+        "#dddfdf",
+        "#858789"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20540,9 +20540,9 @@
       "region": "CRYPTO",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#141414",
+        "#666260",
+        "#0b0706"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20561,9 +20561,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#9ee4e7",
+        "#beebef",
+        "#7dd9e0"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20582,12 +20582,12 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#ceab2a",
+        "#fbb921",
+        "#c9821b"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-boc-cn-t20081014-7298",
@@ -20603,9 +20603,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#bcbcbc",
+        "#e7e7e7",
+        "#777777"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20624,9 +20624,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#b9a465",
+        "#dab671",
+        "#a88d5a"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -20643,14 +20643,14 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "graphite",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#625e80",
+        "#e5cfa9",
+        "#373f82"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-boc-cn-t20130922-2490763",
@@ -20664,14 +20664,14 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "gold",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#ce9e58",
+        "#d7c6b8",
+        "#aa733a"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-boc-cn-t20150818-5465869",
@@ -20687,9 +20687,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#cdb367",
+        "#e0d396",
+        "#927843"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20708,12 +20708,12 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#a4a59f",
+        "#b8b7b4",
+        "#6d6d6d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-boc-cn-t20080702-949",
@@ -20729,9 +20729,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#b78b3a",
+        "#ba933d",
+        "#9b7a37"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -20750,9 +20750,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#434343",
+        "#bec3be",
+        "#2e2e2e"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -20771,9 +20771,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#ead289",
+        "#eee5d6",
+        "#d6b061"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20792,9 +20792,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b1a870",
+        "#cbcdcd",
+        "#8b8f90"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20813,9 +20813,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#bd9a34",
+        "#deb430",
+        "#8a7212"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -20834,9 +20834,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#85b4d7",
+        "#c4def0",
+        "#1884b5"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20855,9 +20855,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#cdc8bc",
+        "#e2dcce",
+        "#948c8c"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20874,11 +20874,11 @@
       "network": "unionpay",
       "cardSubtype": "credit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "silver",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#e6cfcd",
+        "#f7ecbd",
+        "#c2adb8"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20897,9 +20897,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#e8b5bf",
+        "#e5e5e5",
+        "#7e8182"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20918,9 +20918,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#89bad6",
+        "#c5dbe8",
+        "#458cae"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20939,12 +20939,12 @@
       "region": "CRYPTO",
       "theme": "amber",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#f6ae06",
+        "#f9c903",
+        "#d23a38"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-boc-cn-t20260922-25693704",
@@ -20960,9 +20960,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#d5cc83",
+        "#f8dd94",
+        "#d0a976"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -20981,9 +20981,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#8e9498",
+        "#c7cbcd",
+        "#586063"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -21000,11 +21000,11 @@
       "network": "mastercard",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "graphite",
+      "theme": "gold",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#917b45",
+        "#b5a466",
+        "#775955"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -21021,11 +21021,11 @@
       "network": "visa",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "pearl",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#dfe4e5",
+        "#f3f4f3",
+        "#c4c5c7"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21044,9 +21044,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#c3cdb1",
+        "#dae2c1",
+        "#afb077"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21063,11 +21063,11 @@
       "network": "unionpay",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "silver",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#b8d3f0",
+        "#e0ebf4",
+        "#958d78"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21086,9 +21086,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#df989c",
+        "#c6c6c6",
+        "#898989"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21107,9 +21107,9 @@
       "region": "CRYPTO",
       "theme": "gold",
       "colors": [
-        "#423009",
-        "#a17922",
-        "#261b04"
+        "#c5a01e",
+        "#cfaa12",
+        "#b38c1a"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -21128,9 +21128,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#f8ea78",
+        "#ffffff",
+        "#f8c019"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21149,9 +21149,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#dfdfdf",
+        "#f0f0f0",
+        "#c1b8ba"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21168,11 +21168,11 @@
       "network": "unionpay",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "pearl",
+      "theme": "platinum",
       "colors": [
-        "#f8fafc",
-        "#e2e8f0",
-        "#cbd5e1"
+        "#e4e8ec",
+        "#f1f8fd",
+        "#cbd0d3"
       ],
       "finish": "pearl",
       "textColor": "dark"
@@ -21191,9 +21191,9 @@
       "region": "CRYPTO",
       "theme": "graphite",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#899388",
+        "#a9c926",
+        "#5f8332"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -21212,9 +21212,9 @@
       "region": "CRYPTO",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#dfe2e1",
+        "#eff4ec",
+        "#b9c2c2"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21233,9 +21233,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#dae394",
+        "#fcf5ec",
+        "#95be55"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21254,12 +21254,12 @@
       "region": "CRYPTO",
       "theme": "jade",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#58bfbf",
+        "#bfca34",
+        "#5f9d95"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-elite-nova-card",
@@ -21274,9 +21274,9 @@
       "region": "APAC",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#16181a",
+        "#191b1d",
+        "#121416"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -21294,12 +21294,12 @@
       "region": "APAC",
       "theme": "silver",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#aa80fd",
+        "#ad91f6",
+        "#ad71fc"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-cf-boc-cn-t20140707-3592983",
@@ -21315,9 +21315,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#e2e1aa",
+        "#edeec6",
+        "#b8be87"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21334,11 +21334,11 @@
       "network": "unionpay",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "champagne",
+      "theme": "silver",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#c8dbe5",
+        "#d0ebfb",
+        "#797a79"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21355,14 +21355,14 @@
       "network": "unionpay",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "amber",
+      "theme": "gold",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#e1a31d",
+        "#f7b91c",
+        "#e87a15"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cf-boc-cn-t20110131-1289713",
@@ -21378,9 +21378,9 @@
       "region": "CRYPTO",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#9bcd69",
+        "#b8dba7",
+        "#64af34"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21398,9 +21398,9 @@
       "region": "APAC",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#060606",
+        "#2c271c",
+        "#030303"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -21418,9 +21418,9 @@
       "region": "APAC",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#1f1f1f",
+        "#232323",
+        "#191919"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -21437,11 +21437,11 @@
       "network": "unionpay",
       "cardSubtype": "debit",
       "region": "CRYPTO",
-      "theme": "silver",
+      "theme": "platinum",
       "colors": [
-        "#8a929e",
-        "#d4d8df",
-        "#5b626d"
+        "#eaeaea",
+        "#ffffff",
+        "#b2aeaf"
       ],
       "finish": "metallic",
       "textColor": "dark"
@@ -21460,9 +21460,9 @@
       "region": "CRYPTO",
       "theme": "sapphire",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#071429"
+        "#0c51ec",
+        "#1c78fb",
+        "#060915"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -21480,9 +21480,9 @@
       "region": "UK/EU",
       "theme": "obsidian",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#090d16"
+        "#030704",
+        "#0e2314",
+        "#010100"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -21500,9 +21500,9 @@
       "region": "HK",
       "theme": "champagne",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#f7d19a",
+        "#cfe7bf",
+        "#edb581"
       ],
       "finish": "metallic",
       "textColor": "dark"
