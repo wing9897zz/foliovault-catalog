@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "updatedAt": "2026-11-24",
+  "version": 45,
+  "updatedAt": "2026-12-11",
   "providers": [
     {
       "id": "prov-alipay",
@@ -1383,6 +1383,410 @@
       "category": "payment",
       "domain": "jal.co.jp",
       "logo": "logos/prov-jal-bank.png"
+    },
+    {
+      "id": "prov-kast",
+      "name": "KAST",
+      "aliases": [
+        "KAST",
+        "KAST Card",
+        "kast.xyz"
+      ],
+      "category": "pay",
+      "domain": "kast.xyz"
+    },
+    {
+      "id": "prov-wirexone",
+      "name": "Wirex One",
+      "aliases": [
+        "Wirex",
+        "Wirex One",
+        "wirexapp.com"
+      ],
+      "category": "pay",
+      "domain": "wirexapp.com"
+    },
+    {
+      "id": "prov-cncbi",
+      "name": "CNCBI 信銀國際",
+      "aliases": [
+        "cncbi",
+        "china citic bank international",
+        "信銀國際",
+        "中信"
+      ],
+      "category": "bank",
+      "domain": "www.cncbinternational.com"
+    },
+    {
+      "id": "prov-bocom-hk",
+      "name": "交通銀行(香港)",
+      "aliases": [
+        "bocom",
+        "bank of communications",
+        "交銀",
+        "交通銀行"
+      ],
+      "category": "bank",
+      "domain": "hk.bankcomm.com"
+    },
+    {
+      "id": "prov-fubon-hk",
+      "name": "富邦銀行(香港)",
+      "aliases": [
+        "fubon hk",
+        "富邦銀行",
+        "富邦香港"
+      ],
+      "category": "bank",
+      "domain": "fubonbank.com.hk"
+    },
+    {
+      "id": "prov-shacom",
+      "name": "上海商業銀行",
+      "aliases": [
+        "shacom",
+        "shanghai commercial bank",
+        "上商"
+      ],
+      "category": "bank",
+      "domain": "shacombank.com.hk"
+    },
+    {
+      "id": "prov-ncb",
+      "name": "南洋商業銀行",
+      "aliases": [
+        "ncb",
+        "nanyang commercial bank",
+        "南商"
+      ],
+      "category": "bank",
+      "domain": "ncb.com.hk"
+    },
+    {
+      "id": "prov-publicbank-hk",
+      "name": "大眾銀行(香港)",
+      "aliases": [
+        "public bank",
+        "大眾銀行"
+      ],
+      "category": "bank",
+      "domain": "publicbank.com.hk"
+    },
+    {
+      "id": "prov-primecredit",
+      "name": "安信信貸 PrimeCredit",
+      "aliases": [
+        "primecredit",
+        "安信",
+        "wewa",
+        "earnmore"
+      ],
+      "category": "bank",
+      "domain": "primecredit.com"
+    },
+    {
+      "id": "prov-aeon-hk",
+      "name": "AEON Credit (HK)",
+      "aliases": [
+        "aeon",
+        "永旺",
+        "aeon credit"
+      ],
+      "category": "bank",
+      "domain": "www.aeon.com.hk"
+    },
+    {
+      "id": "prov-sim",
+      "name": "sim Credit",
+      "aliases": [
+        "sim",
+        "sim credit card"
+      ],
+      "category": "bank",
+      "domain": "thesim.com"
+    },
+    {
+      "id": "prov-tapngo",
+      "name": "Tap & Go 拍住賞",
+      "aliases": [
+        "tap & go",
+        "tapngo",
+        "拍住賞",
+        "hkt"
+      ],
+      "category": "pay",
+      "domain": "tapngo.com.hk"
+    },
+    {
+      "id": "prov-bocpay",
+      "name": "BoC Pay+",
+      "aliases": [
+        "boc pay",
+        "bocpay",
+        "中銀電子錢包"
+      ],
+      "category": "pay",
+      "domain": "bochk.com"
+    },
+    {
+      "id": "prov-alipayhk",
+      "name": "AlipayHK 支付寶香港",
+      "aliases": [
+        "alipayhk",
+        "支付寶香港",
+        "alipay hk"
+      ],
+      "category": "pay",
+      "domain": "alipayhk.com"
+    },
+    {
+      "id": "prov-wechatpay-hk",
+      "name": "WeChat Pay HK",
+      "aliases": [
+        "wechat pay hk",
+        "微信支付香港"
+      ],
+      "category": "pay",
+      "domain": "pay.weixin.qq.com"
+    },
+    {
+      "id": "prov-phillip-hk",
+      "name": "輝立證券 Phillip",
+      "aliases": [
+        "phillip",
+        "poems",
+        "輝立"
+      ],
+      "category": "broker",
+      "domain": "www.poems.com.hk"
+    },
+    {
+      "id": "prov-valuable-capital",
+      "name": "盈立證券 uSMART / Valuable Capital",
+      "aliases": [
+        "valuable capital",
+        "盈立"
+      ],
+      "category": "broker",
+      "domain": "usmart.hk"
+    },
+    {
+      "id": "prov-hsbc-investdirect",
+      "name": "HSBC InvestDirect",
+      "aliases": [
+        "hsbc investdirect",
+        "匯豐投資快線",
+        "滙豐"
+      ],
+      "category": "broker",
+      "domain": "hsbc.com.hk"
+    },
+    {
+      "id": "prov-hangseng-sec",
+      "name": "恒生投資服務",
+      "aliases": [
+        "hang seng securities",
+        "恒生證券"
+      ],
+      "category": "broker",
+      "domain": "hangseng.com"
+    },
+    {
+      "id": "prov-boci-sec",
+      "name": "中銀國際證券",
+      "aliases": [
+        "boci",
+        "中銀國際"
+      ],
+      "category": "broker",
+      "domain": "www.bocionline.com"
+    },
+    {
+      "id": "prov-bowtie",
+      "name": "Bowtie 保泰人壽",
+      "aliases": [
+        "bowtie",
+        "保泰",
+        "虛擬保險"
+      ],
+      "category": "insurance",
+      "domain": "bowtie.com.hk"
+    },
+    {
+      "id": "prov-ftlife",
+      "name": "周大福人壽 CTF Life",
+      "aliases": [
+        "ftlife",
+        "富通保險"
+      ],
+      "category": "insurance",
+      "domain": "ctflife.com.hk"
+    },
+    {
+      "id": "prov-boclife",
+      "name": "中銀人壽",
+      "aliases": [
+        "boc life",
+        "中銀人壽"
+      ],
+      "category": "insurance",
+      "domain": "boclife.com.hk"
+    },
+    {
+      "id": "prov-chinataiping-hk",
+      "name": "中國太平(香港)",
+      "aliases": [
+        "china taiping",
+        "太平人壽",
+        "中國太平"
+      ],
+      "category": "insurance",
+      "domain": "www.cntaiping.com"
+    },
+    {
+      "id": "prov-zurich-hk",
+      "name": "蘇黎世保險(香港)",
+      "aliases": [
+        "zurich",
+        "蘇黎世"
+      ],
+      "category": "insurance",
+      "domain": "zurich.com.hk"
+    },
+    {
+      "id": "prov-chubb-hk",
+      "name": "安達保險 Chubb",
+      "aliases": [
+        "chubb",
+        "安達"
+      ],
+      "category": "insurance",
+      "domain": "chubb.com"
+    },
+    {
+      "id": "prov-bluecross",
+      "name": "藍十字 Blue Cross",
+      "aliases": [
+        "blue cross",
+        "藍十字"
+      ],
+      "category": "insurance",
+      "domain": "bluecross.com.hk"
+    },
+    {
+      "id": "prov-principal-mpf",
+      "name": "信安 MPF",
+      "aliases": [
+        "principal",
+        "信安",
+        "mpf",
+        "強積金"
+      ],
+      "category": "insurance",
+      "domain": "principal.com.hk"
+    },
+    {
+      "id": "prov-bocipru-mpf",
+      "name": "中銀保誠 MPF",
+      "aliases": [
+        "boci-prudential",
+        "中銀保誠",
+        "mpf",
+        "強積金"
+      ],
+      "category": "insurance",
+      "domain": "boci-pru.com.hk"
+    },
+    {
+      "id": "prov-hangseng-mpf",
+      "name": "恒生 MPF",
+      "aliases": [
+        "hang seng mpf",
+        "恒生強積金",
+        "mpf"
+      ],
+      "category": "insurance",
+      "domain": "hangseng.com"
+    },
+    {
+      "id": "prov-empf",
+      "name": "積金易 eMPF",
+      "aliases": [
+        "empf",
+        "積金易",
+        "強積金",
+        "mpfa"
+      ],
+      "category": "insurance",
+      "domain": "empf.org.hk"
+    },
+    {
+      "id": "prov-bocmo",
+      "name": "中國銀行澳門分行",
+      "aliases": [
+        "boc macau",
+        "中銀澳門",
+        "macau"
+      ],
+      "category": "bank",
+      "domain": "bocmacau.com"
+    },
+    {
+      "id": "prov-bnu",
+      "name": "大西洋銀行 BNU",
+      "aliases": [
+        "bnu",
+        "大西洋銀行",
+        "macau"
+      ],
+      "category": "bank",
+      "domain": "bnu.com.mo"
+    },
+    {
+      "id": "prov-taifung",
+      "name": "大豐銀行",
+      "aliases": [
+        "tai fung",
+        "大豐",
+        "macau"
+      ],
+      "category": "bank",
+      "domain": "taifungbank.com"
+    },
+    {
+      "id": "prov-icbcmo",
+      "name": "工銀澳門",
+      "aliases": [
+        "icbc macau",
+        "工銀澳門",
+        "macau"
+      ],
+      "category": "bank",
+      "domain": "icbc.com.cn"
+    },
+    {
+      "id": "prov-luso",
+      "name": "澳門國際銀行",
+      "aliases": [
+        "luso",
+        "澳門國際銀行",
+        "macau"
+      ],
+      "category": "bank",
+      "domain": "www.lusobank.com.mo"
+    },
+    {
+      "id": "prov-mpay",
+      "name": "MPay 澳門錢包",
+      "aliases": [
+        "mpay",
+        "澳門通",
+        "macau pass",
+        "macau"
+      ],
+      "category": "pay",
+      "domain": "macaupass.com"
     }
   ],
   "assets": [
@@ -1565,6 +1969,552 @@
       ],
       "kind": "physical",
       "quoteCurrency": "USD"
+    },
+    {
+      "symbol": "CARTIER-WATCH",
+      "name": "卡地亞名錶 Cartier",
+      "aliases": [
+        "Cartier",
+        "卡地亞",
+        "Santos",
+        "Tank",
+        "Watch"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "cartier.com"
+    },
+    {
+      "symbol": "RICHARD-MILLE",
+      "name": "理查米爾 Richard Mille",
+      "aliases": [
+        "Richard Mille",
+        "RM",
+        "理查米爾",
+        "Watch"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "richardmille.com"
+    },
+    {
+      "symbol": "VACHERON",
+      "name": "江詩丹頓 Vacheron Constantin",
+      "aliases": [
+        "Vacheron",
+        "VC",
+        "江詩丹頓",
+        "Watch"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "vacheron-constantin.com"
+    },
+    {
+      "symbol": "IWC",
+      "name": "萬國錶 IWC",
+      "aliases": [
+        "IWC",
+        "萬國",
+        "Watch"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "iwc.com"
+    },
+    {
+      "symbol": "JLC",
+      "name": "積家 Jaeger-LeCoultre",
+      "aliases": [
+        "JLC",
+        "Jaeger",
+        "積家",
+        "Reverso",
+        "Watch"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "jaeger-lecoultre.com"
+    },
+    {
+      "symbol": "TUDOR",
+      "name": "帝舵 Tudor",
+      "aliases": [
+        "Tudor",
+        "帝舵",
+        "Watch"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "tudorwatch.com"
+    },
+    {
+      "symbol": "PANERAI",
+      "name": "沛納海 Panerai",
+      "aliases": [
+        "Panerai",
+        "沛納海",
+        "Watch"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "panerai.com"
+    },
+    {
+      "symbol": "GRAND-SEIKO",
+      "name": "Grand Seiko",
+      "aliases": [
+        "Grand Seiko",
+        "GS",
+        "精工",
+        "Seiko",
+        "Watch"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "grand-seiko.com"
+    },
+    {
+      "symbol": "G-SHOCK",
+      "name": "卡西歐 G-SHOCK",
+      "aliases": [
+        "G-Shock",
+        "Casio",
+        "卡西歐",
+        "Watch"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "gshock.casio.com"
+    },
+    {
+      "symbol": "APPLE-WATCH",
+      "name": "Apple Watch",
+      "aliases": [
+        "Apple Watch",
+        "蘋果手錶",
+        "Watch"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "apple.com"
+    },
+    {
+      "symbol": "LV-BAG",
+      "name": "路易威登 Louis Vuitton",
+      "aliases": [
+        "Louis Vuitton",
+        "LV",
+        "路易威登",
+        "Bag"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "louisvuitton.com"
+    },
+    {
+      "symbol": "GUCCI",
+      "name": "Gucci 古馳",
+      "aliases": [
+        "Gucci",
+        "古馳",
+        "Bag"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "gucci.com"
+    },
+    {
+      "symbol": "DIOR",
+      "name": "Dior 迪奧",
+      "aliases": [
+        "Dior",
+        "迪奧",
+        "Bag"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "dior.com"
+    },
+    {
+      "symbol": "PRADA",
+      "name": "Prada 普拉達",
+      "aliases": [
+        "Prada",
+        "普拉達",
+        "Bag"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "prada.com"
+    },
+    {
+      "symbol": "TIFFANY",
+      "name": "Tiffany & Co. 蒂芙尼",
+      "aliases": [
+        "Tiffany",
+        "蒂芙尼",
+        "珠寶",
+        "Jewelry"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "tiffany.com"
+    },
+    {
+      "symbol": "VAN-CLEEF",
+      "name": "Van Cleef & Arpels 梵克雅寶",
+      "aliases": [
+        "Van Cleef",
+        "梵克雅寶",
+        "VCA",
+        "珠寶"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "vancleefarpels.com"
+    },
+    {
+      "symbol": "BVLGARI",
+      "name": "Bvlgari 寶格麗",
+      "aliases": [
+        "Bvlgari",
+        "Bulgari",
+        "寶格麗",
+        "珠寶"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "bulgari.com"
+    },
+    {
+      "symbol": "CHOW-TAI-FOOK",
+      "name": "周大福 珠寶",
+      "aliases": [
+        "Chow Tai Fook",
+        "周大福",
+        "珠寶",
+        "黃金"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "chowtaifook.com"
+    },
+    {
+      "symbol": "DIAMOND",
+      "name": "鑽石 / 裸鑽",
+      "aliases": [
+        "Diamond",
+        "鑽石",
+        "裸鑽",
+        "GIA"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "gia.edu"
+    },
+    {
+      "symbol": "PLATINUM",
+      "name": "實體鉑金 / 白金",
+      "aliases": [
+        "Platinum",
+        "鉑金",
+        "白金"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD"
+    },
+    {
+      "symbol": "IPHONE",
+      "name": "iPhone",
+      "aliases": [
+        "iPhone",
+        "蘋果手機",
+        "Phone"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "apple.com"
+    },
+    {
+      "symbol": "MACBOOK",
+      "name": "MacBook",
+      "aliases": [
+        "MacBook",
+        "Mac",
+        "蘋果電腦",
+        "Laptop"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "apple.com"
+    },
+    {
+      "symbol": "IPAD",
+      "name": "iPad",
+      "aliases": [
+        "iPad",
+        "平板"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "apple.com"
+    },
+    {
+      "symbol": "SAMSUNG-PHONE",
+      "name": "Samsung Galaxy",
+      "aliases": [
+        "Samsung",
+        "Galaxy",
+        "三星",
+        "Phone"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "samsung.com"
+    },
+    {
+      "symbol": "SONY-CAMERA",
+      "name": "Sony 相機 / Alpha",
+      "aliases": [
+        "Sony",
+        "Alpha",
+        "索尼",
+        "相機",
+        "Camera"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "sony.com"
+    },
+    {
+      "symbol": "CANON-CAMERA",
+      "name": "Canon 相機",
+      "aliases": [
+        "Canon",
+        "佳能",
+        "相機",
+        "Camera"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "canon.com"
+    },
+    {
+      "symbol": "FUJIFILM",
+      "name": "Fujifilm 富士相機",
+      "aliases": [
+        "Fujifilm",
+        "富士",
+        "相機",
+        "Camera"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "fujifilm.com"
+    },
+    {
+      "symbol": "LEICA",
+      "name": "Leica 徠卡",
+      "aliases": [
+        "Leica",
+        "徠卡",
+        "相機",
+        "Camera"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "leica-camera.com"
+    },
+    {
+      "symbol": "DJI",
+      "name": "DJI 大疆",
+      "aliases": [
+        "DJI",
+        "大疆",
+        "Drone",
+        "無人機"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "dji.com"
+    },
+    {
+      "symbol": "SWITCH",
+      "name": "Nintendo Switch",
+      "aliases": [
+        "Nintendo",
+        "Switch",
+        "任天堂"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "nintendo.com"
+    },
+    {
+      "symbol": "PS5",
+      "name": "PlayStation 5",
+      "aliases": [
+        "PlayStation",
+        "PS5",
+        "索尼",
+        "遊戲機"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "playstation.com"
+    },
+    {
+      "symbol": "PORSCHE",
+      "name": "Porsche 保時捷",
+      "aliases": [
+        "Porsche",
+        "保時捷",
+        "Car"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "porsche.com"
+    },
+    {
+      "symbol": "BMW",
+      "name": "BMW 寶馬",
+      "aliases": [
+        "BMW",
+        "寶馬",
+        "Car"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "bmw.com"
+    },
+    {
+      "symbol": "MERCEDES",
+      "name": "Mercedes-Benz 平治",
+      "aliases": [
+        "Mercedes",
+        "Benz",
+        "平治",
+        "賓士",
+        "Car"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "mercedes-benz.com"
+    },
+    {
+      "symbol": "TOYOTA",
+      "name": "Toyota 豐田",
+      "aliases": [
+        "Toyota",
+        "豐田",
+        "Car"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "toyota.com"
+    },
+    {
+      "symbol": "HONDA",
+      "name": "Honda 本田",
+      "aliases": [
+        "Honda",
+        "本田",
+        "Car",
+        "Motorcycle"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "honda.com"
+    },
+    {
+      "symbol": "PARKING",
+      "name": "車位 / 停車位",
+      "aliases": [
+        "Parking",
+        "車位",
+        "停車位"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD"
+    },
+    {
+      "symbol": "POKEMON-CARD",
+      "name": "Pokémon 卡牌",
+      "aliases": [
+        "Pokemon",
+        "寶可夢",
+        "PSA",
+        "卡牌",
+        "Trading Card"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "pokemon.com"
+    },
+    {
+      "symbol": "BEARBRICK",
+      "name": "BE@RBRICK",
+      "aliases": [
+        "Bearbrick",
+        "Medicom",
+        "積木熊"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "medicomtoy.co.jp"
+    },
+    {
+      "symbol": "POPMART",
+      "name": "Pop Mart 泡泡瑪特",
+      "aliases": [
+        "Pop Mart",
+        "泡泡瑪特",
+        "Labubu",
+        "潮玩"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "popmart.com"
+    },
+    {
+      "symbol": "AJ-SNEAKER",
+      "name": "Air Jordan 波鞋",
+      "aliases": [
+        "Jordan",
+        "AJ",
+        "Nike",
+        "波鞋",
+        "Sneaker"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "nike.com"
+    },
+    {
+      "symbol": "WHISKY-MACALLAN",
+      "name": "Macallan 威士忌",
+      "aliases": [
+        "Macallan",
+        "麥卡倫",
+        "Whisky",
+        "威士忌"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "themacallan.com"
+    },
+    {
+      "symbol": "MOUTAI",
+      "name": "貴州茅台酒",
+      "aliases": [
+        "Moutai",
+        "茅台",
+        "白酒"
+      ],
+      "kind": "physical",
+      "quoteCurrency": "USD",
+      "domain": "moutaichina.com"
     }
   ],
   "cards": [
@@ -1803,7 +2753,7 @@
         "中銀",
         "cheers"
       ],
-      "issuer": "BOCHK",
+      "issuer": "Bank of China (Hong Kong)",
       "network": "visa",
       "region": "HK",
       "theme": "crimson",
@@ -1842,7 +2792,7 @@
         "bea",
         "東亞"
       ],
-      "issuer": "BEA",
+      "issuer": "Bank of East Asia",
       "network": "mastercard",
       "region": "HK",
       "theme": "obsidian",
@@ -3688,7 +4638,7 @@
         "chill",
         "中銀"
       ],
-      "issuer": "BOCHK",
+      "issuer": "Bank of China (Hong Kong)",
       "network": "mastercard",
       "region": "HK",
       "theme": "violet",
@@ -3709,7 +4659,7 @@
         "go",
         "中銀"
       ],
-      "issuer": "BOCHK",
+      "issuer": "Bank of China (Hong Kong)",
       "network": "unionpay",
       "region": "HK",
       "theme": "emerald",
@@ -3730,7 +4680,7 @@
         "中銀",
         "崇光"
       ],
-      "issuer": "BOCHK",
+      "issuer": "Bank of China (Hong Kong)",
       "network": "visa",
       "region": "HK",
       "theme": "crimson",
@@ -3789,7 +4739,7 @@
         "aeon",
         "wakuwaku"
       ],
-      "issuer": "AEON",
+      "issuer": "AEON Credit",
       "network": "visa",
       "region": "HK",
       "theme": "rose",
@@ -3808,7 +4758,7 @@
         "aeon",
         "purple"
       ],
-      "issuer": "AEON",
+      "issuer": "AEON Credit",
       "network": "visa",
       "region": "HK",
       "theme": "violet",
@@ -3888,7 +4838,7 @@
         "motion",
         "信銀"
       ],
-      "issuer": "CNCBI",
+      "issuer": "China CITIC Bank International",
       "network": "mastercard",
       "region": "HK",
       "theme": "crimson",
@@ -3908,7 +4858,7 @@
         "in",
         "富邦"
       ],
-      "issuer": "Fubon Bank HK",
+      "issuer": "Fubon Bank (Hong Kong)",
       "network": "visa",
       "region": "HK",
       "theme": "sapphire",
@@ -4287,7 +5237,7 @@
         "交銀",
         "交通銀行"
       ],
-      "issuer": "BOCOM (HK)",
+      "issuer": "Bank of Communications (HK)",
       "network": "visa",
       "region": "HK",
       "theme": "sapphire",
@@ -4345,7 +5295,7 @@
         "shacom",
         "上海商業"
       ],
-      "issuer": "Shanghai Commercial",
+      "issuer": "Shanghai Commercial Bank",
       "network": "visa",
       "region": "HK",
       "theme": "crimson",
@@ -4421,6 +5371,2809 @@
       "region": "APAC",
       "theme": "crimson",
       "finish": "gloss"
+    },
+    {
+      "id": "card-hsbc-gold-visa",
+      "name": "HSBC Gold Visa",
+      "aliases": [
+        "hsbc",
+        "gold",
+        "匯豐",
+        "滙豐",
+        "金卡"
+      ],
+      "issuer": "HSBC",
+      "network": "visa",
+      "region": "HK",
+      "theme": "gold",
+      "colors": [
+        "#8a6a1f",
+        "#d4af37",
+        "#5c4512"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hsbc-easy",
+      "name": "HSBC easy Card",
+      "aliases": [
+        "hsbc",
+        "easy",
+        "易賞錢",
+        "匯豐",
+        "滙豐",
+        "百佳"
+      ],
+      "issuer": "HSBC",
+      "network": "visa",
+      "region": "HK",
+      "theme": "emerald",
+      "colors": [
+        "#0a5a3c",
+        "#16a36a",
+        "#06331f"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hsbc-student",
+      "name": "滙豐大學生卡 (滙財金卡)",
+      "aliases": [
+        "hsbc",
+        "student",
+        "大學生卡",
+        "滙財金卡",
+        "匯豐",
+        "滙豐",
+        "學費"
+      ],
+      "issuer": "HSBC",
+      "network": "visa",
+      "region": "HK",
+      "theme": "gold",
+      "colors": [
+        "#7a5c14",
+        "#d4a72c",
+        "#4a370b"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-scb-priority",
+      "name": "SCB Priority Visa Infinite",
+      "aliases": [
+        "standard chartered",
+        "priority",
+        "渣打",
+        "優先理財"
+      ],
+      "issuer": "Standard Chartered",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#0b1f33",
+        "#1e3a5f",
+        "#05101c"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-scb-unionpay",
+      "name": "SCB 銀聯雙幣白金卡",
+      "aliases": [
+        "standard chartered",
+        "unionpay",
+        "渣打",
+        "雙幣",
+        "銀聯"
+      ],
+      "issuer": "Standard Chartered",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0a3d7a",
+        "#1f7ae0",
+        "#062449"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-citi-rewards",
+      "name": "Citi Rewards",
+      "aliases": [
+        "citi",
+        "rewards",
+        "花旗",
+        "積分"
+      ],
+      "issuer": "Citibank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#003b70",
+        "#0a6ec2",
+        "#00213f"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-citi-prestige",
+      "name": "Citi Prestige",
+      "aliases": [
+        "citi",
+        "prestige",
+        "花旗",
+        "尊尚"
+      ],
+      "issuer": "Citibank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#111827",
+        "#374151",
+        "#030712"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-citi-club",
+      "name": "Citi The Club",
+      "aliases": [
+        "citi",
+        "the club",
+        "clubcard",
+        "花旗",
+        "csl",
+        "1010"
+      ],
+      "issuer": "Citibank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "violet",
+      "colors": [
+        "#3b0a6b",
+        "#7c3aed",
+        "#200540"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-citi-octopus",
+      "name": "Citi Octopus",
+      "aliases": [
+        "citi",
+        "octopus",
+        "花旗",
+        "八達通"
+      ],
+      "issuer": "Citibank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "copper",
+      "colors": [
+        "#7a3e0c",
+        "#f59e0b",
+        "#4a2405"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hangseng-travelplus",
+      "name": "Hang Seng Travel+ Visa Signature",
+      "aliases": [
+        "hang seng",
+        "travel+",
+        "恒生",
+        "旅遊"
+      ],
+      "issuer": "Hang Seng Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0b3b5c",
+        "#0ea5e9",
+        "#062236"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hangseng-platinum",
+      "name": "Hang Seng Platinum",
+      "aliases": [
+        "hang seng",
+        "platinum",
+        "恒生",
+        "白金卡"
+      ],
+      "issuer": "Hang Seng Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "platinum",
+      "colors": [
+        "#5f6670",
+        "#c4c9d1",
+        "#383d44"
+      ],
+      "finish": "metallic",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-hangseng-unionpay",
+      "name": "恒生人民幣信用卡 (銀聯雙幣)",
+      "aliases": [
+        "hang seng",
+        "恒生",
+        "人民幣信用卡",
+        "雙幣",
+        "銀聯"
+      ],
+      "issuer": "Hang Seng Bank",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "emerald",
+      "colors": [
+        "#004d40",
+        "#00897b",
+        "#002a23"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-gba-youth",
+      "name": "中銀大灣區青年卡",
+      "aliases": [
+        "boc",
+        "gba",
+        "youth",
+        "大灣區",
+        "青年卡",
+        "中銀",
+        "yo place",
+        "灣區"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "aurora",
+      "colors": [
+        "#0f4c81",
+        "#14b8a6",
+        "#7c3aed"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-dual",
+      "name": "中銀銀聯雙幣白金卡",
+      "aliases": [
+        "boc",
+        "unionpay",
+        "中銀",
+        "雙幣",
+        "銀聯",
+        "人民幣"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7f0d16",
+        "#c8102e",
+        "#4a060c"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-visa-infinite",
+      "name": "中銀 Visa Infinite",
+      "aliases": [
+        "boc",
+        "visa infinite",
+        "中銀",
+        "無限卡"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#1a1a1a",
+        "#3d3d3d",
+        "#000000"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-taobao",
+      "name": "中銀淘寶 World Mastercard",
+      "aliases": [
+        "boc",
+        "taobao",
+        "淘寶",
+        "中銀"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "copper",
+      "colors": [
+        "#b33c00",
+        "#ff6a00",
+        "#6b2400"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dbs-eminent",
+      "name": "DBS Eminent Visa Signature",
+      "aliases": [
+        "dbs",
+        "eminent",
+        "星展"
+      ],
+      "issuer": "DBS",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#2a0a0a",
+        "#5c1a1a",
+        "#120404"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dbs-livefresh",
+      "name": "DBS Live Fresh",
+      "aliases": [
+        "dbs",
+        "live fresh",
+        "星展"
+      ],
+      "issuer": "DBS",
+      "network": "visa",
+      "region": "HK",
+      "theme": "aurora",
+      "colors": [
+        "#0f766e",
+        "#22d3ee",
+        "#a3e635"
+      ],
+      "finish": "gloss",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-dbs-compass",
+      "name": "DBS COMPASS VISA",
+      "aliases": [
+        "dbs",
+        "compass",
+        "星展",
+        "百佳"
+      ],
+      "issuer": "DBS",
+      "network": "visa",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#8b0000",
+        "#e11d2a",
+        "#4d0000"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bea-goal",
+      "name": "BEA GOAL",
+      "aliases": [
+        "bea",
+        "goal",
+        "東亞"
+      ],
+      "issuer": "Bank of East Asia",
+      "network": "visa",
+      "region": "HK",
+      "theme": "rose",
+      "colors": [
+        "#7a0f3a",
+        "#ec4899",
+        "#45081f"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bea-unionpay",
+      "name": "BEA 銀聯雙幣白金卡",
+      "aliases": [
+        "bea",
+        "unionpay",
+        "東亞",
+        "雙幣"
+      ],
+      "issuer": "Bank of East Asia",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7f1d1d",
+        "#dc2626",
+        "#450a0a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dahsing-myauto",
+      "name": "Dah Sing MyAuto",
+      "aliases": [
+        "dah sing",
+        "myauto",
+        "大新",
+        "車主卡",
+        "入油"
+      ],
+      "issuer": "Dah Sing Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#111827",
+        "#1f6feb",
+        "#030712"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dahsing-ba",
+      "name": "Dah Sing British Airways Platinum Card",
+      "aliases": [
+        "dah sing",
+        "british airways",
+        "avios",
+        "大新",
+        "英航"
+      ],
+      "issuer": "Dah Sing Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0b1d3f",
+        "#2a4a8a",
+        "#05102a"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dahsing-unionpay",
+      "name": "大新銀聯雙幣信用卡",
+      "aliases": [
+        "dah sing",
+        "unionpay",
+        "大新",
+        "雙幣"
+      ],
+      "issuer": "Dah Sing Bank",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#8b1020",
+        "#d6213a",
+        "#4f0911"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-cncbi-dual",
+      "name": "信銀國際大灣區雙幣信用卡",
+      "aliases": [
+        "cncbi",
+        "信銀國際",
+        "中信",
+        "大灣區",
+        "灣區",
+        "雙幣"
+      ],
+      "issuer": "China CITIC Bank International",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7a0b14",
+        "#c81e2b",
+        "#45060b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icbc-dual",
+      "name": "工銀宇宙星座雙幣信用卡 (銀聯鑽石卡)",
+      "aliases": [
+        "icbc",
+        "工銀",
+        "工銀亞洲",
+        "星座",
+        "雙幣",
+        "銀聯"
+      ],
+      "issuer": "ICBC (Asia)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#8b0a14",
+        "#c7000b",
+        "#4d050b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icbc-visa-signature",
+      "name": "工銀宇宙星座 Visa Signature",
+      "aliases": [
+        "icbc",
+        "工銀",
+        "工銀亞洲",
+        "星座",
+        "visa signature"
+      ],
+      "issuer": "ICBC (Asia)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#1c1c1c",
+        "#4a4a4a",
+        "#050505"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ccb-dual",
+      "name": "建行(亞洲)銀聯雙幣信用卡",
+      "aliases": [
+        "ccb",
+        "ccb asia",
+        "建行",
+        "建設銀行",
+        "雙幣"
+      ],
+      "issuer": "CCB (Asia)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#003a8c",
+        "#1e6fd9",
+        "#002157"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bocom-dual",
+      "name": "交通銀行大灣區銀聯雙幣鑽石卡",
+      "aliases": [
+        "bocom",
+        "交通銀行",
+        "交銀",
+        "大灣區",
+        "灣區",
+        "雙幣",
+        "鑽石卡"
+      ],
+      "issuer": "Bank of Communications (HK)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0a2d6e",
+        "#1c5bc4",
+        "#051a42"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-amex-platinum-hk",
+      "name": "Amex Platinum Card (HK)",
+      "aliases": [
+        "amex",
+        "american express",
+        "platinum",
+        "美國運通",
+        "白金卡"
+      ],
+      "issuer": "American Express",
+      "network": "amex",
+      "region": "HK",
+      "theme": "platinum",
+      "colors": [
+        "#8e9196",
+        "#d9dbde",
+        "#5a5d61"
+      ],
+      "finish": "metallic",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-amex-platinum-credit-hk",
+      "name": "Amex Platinum Credit Card (HK)",
+      "aliases": [
+        "amex",
+        "american express",
+        "platinum credit",
+        "美國運通",
+        "細白"
+      ],
+      "issuer": "American Express",
+      "network": "amex",
+      "region": "HK",
+      "theme": "platinum",
+      "colors": [
+        "#7d8085",
+        "#c5c8cc",
+        "#4e5155"
+      ],
+      "finish": "pearl",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-amex-bluecash-hk",
+      "name": "Amex Blue Cash (HK)",
+      "aliases": [
+        "amex",
+        "american express",
+        "blue cash",
+        "美國運通",
+        "現金回贈"
+      ],
+      "issuer": "American Express",
+      "network": "amex",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0a3a7a",
+        "#2f80ed",
+        "#06224a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-sim-credit",
+      "name": "sim Credit Card",
+      "aliases": [
+        "sim",
+        "sim credit",
+        "sim world mastercard"
+      ],
+      "issuer": "sim",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "violet",
+      "colors": [
+        "#2e1065",
+        "#8b5cf6",
+        "#1a0840"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-mox-credit",
+      "name": "Mox Credit",
+      "aliases": [
+        "mox",
+        "mox credit",
+        "虛擬銀行"
+      ],
+      "issuer": "Mox Bank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#0a0a0a",
+        "#2b2b2b",
+        "#000000"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ocbc-hk",
+      "name": "OCBC VISA 白金卡",
+      "aliases": [
+        "ocbc",
+        "華僑銀行",
+        "華僑永亨",
+        "永亨",
+        "白金卡"
+      ],
+      "issuer": "OCBC Bank (Hong Kong)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#8b0b12",
+        "#e30613",
+        "#4f060a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-fubon-platinum",
+      "name": "富邦(香港) Visa 白金卡",
+      "aliases": [
+        "fubon",
+        "富邦",
+        "白金卡"
+      ],
+      "issuer": "Fubon Bank (Hong Kong)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "emerald",
+      "colors": [
+        "#004f45",
+        "#00a19a",
+        "#002b26"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-shacom-unionpay",
+      "name": "上海商業銀行銀聯雙幣鑽石信用卡",
+      "aliases": [
+        "shacom",
+        "上海商業銀行",
+        "上商",
+        "雙幣"
+      ],
+      "issuer": "Shanghai Commercial Bank",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0a2f6b",
+        "#1a5fc0",
+        "#051b40"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-primecredit-visa",
+      "name": "安信 Visa 白金卡",
+      "aliases": [
+        "primecredit",
+        "安信",
+        "安信信貸"
+      ],
+      "issuer": "PrimeCredit",
+      "network": "visa",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0c2d5a",
+        "#2563eb",
+        "#061a36"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-aeon-unionpay",
+      "name": "AEON 銀聯雙幣卡",
+      "aliases": [
+        "aeon",
+        "永旺",
+        "雙幣",
+        "銀聯"
+      ],
+      "issuer": "AEON Credit",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "violet",
+      "colors": [
+        "#4a0e6b",
+        "#a21caf",
+        "#2a0740"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-citi-unionpay",
+      "name": "Citi Rewards 銀聯信用卡",
+      "aliases": [
+        "citi",
+        "花旗",
+        "rewards",
+        "雙幣",
+        "銀聯"
+      ],
+      "issuer": "Citibank",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#003b70",
+        "#0a6ec2",
+        "#00213f"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bocmo-dual",
+      "name": "中銀澳門全幣種信用卡",
+      "aliases": [
+        "boc macau",
+        "中國銀行澳門",
+        "中銀澳門",
+        "澳門",
+        "macau"
+      ],
+      "issuer": "Bank of China (Macau)",
+      "network": "unionpay",
+      "region": "APAC",
+      "theme": "crimson",
+      "colors": [
+        "#7f0d16",
+        "#c8102e",
+        "#4a060c"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bnu-visa",
+      "name": "BNU 大西洋銀行 Visa",
+      "aliases": [
+        "bnu",
+        "大西洋銀行",
+        "banco nacional ultramarino",
+        "澳門",
+        "macau"
+      ],
+      "issuer": "BNU",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "sapphire",
+      "colors": [
+        "#002b5c",
+        "#0063b1",
+        "#001833"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-taifung",
+      "name": "大豐銀行大灣區銀聯雙幣鑽石卡",
+      "aliases": [
+        "tai fung",
+        "大豐銀行",
+        "大灣區",
+        "雙幣",
+        "澳門",
+        "macau"
+      ],
+      "issuer": "Tai Fung Bank",
+      "network": "unionpay",
+      "region": "APAC",
+      "theme": "crimson",
+      "colors": [
+        "#7a0e14",
+        "#cf2a2a",
+        "#45080b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icbcmo",
+      "name": "工銀澳門宇宙星座萬事達卡",
+      "aliases": [
+        "icbc macau",
+        "工銀澳門",
+        "星座",
+        "澳門",
+        "macau"
+      ],
+      "issuer": "ICBC (Macau)",
+      "network": "mastercard",
+      "region": "APAC",
+      "theme": "crimson",
+      "colors": [
+        "#8b0a14",
+        "#c7000b",
+        "#4d050b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-luso",
+      "name": "澳門國際銀行大灣區白金卡",
+      "aliases": [
+        "luso",
+        "澳門國際銀行",
+        "大灣區",
+        "澳門",
+        "macau"
+      ],
+      "issuer": "Luso International Bank",
+      "network": "unionpay",
+      "region": "APAC",
+      "theme": "gold",
+      "colors": [
+        "#6b4e12",
+        "#c9a227",
+        "#3d2c0a"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-macaupass",
+      "name": "澳門通卡 Macau Pass (儲值卡)",
+      "aliases": [
+        "macau pass",
+        "澳門通",
+        "澳門",
+        "macau"
+      ],
+      "issuer": "Macau Pass",
+      "network": "other",
+      "region": "APAC",
+      "theme": "sapphire",
+      "colors": [
+        "#003e7e",
+        "#0094d9",
+        "#00244a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ocbc-world",
+      "name": "OCBC World Mastercard",
+      "aliases": [
+        "ocbc",
+        "華僑銀行",
+        "world mastercard"
+      ],
+      "issuer": "OCBC Bank (Hong Kong)",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#2a0507",
+        "#8b0b12",
+        "#120203"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ocbc-unionpay",
+      "name": "OCBC 銀聯白金卡",
+      "aliases": [
+        "ocbc",
+        "華僑銀行",
+        "銀聯",
+        "白金卡"
+      ],
+      "issuer": "OCBC Bank (Hong Kong)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#8b0b12",
+        "#e30613",
+        "#4f060a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icbc-jointpublishing",
+      "name": "工銀聯合出版 Visa Signature",
+      "aliases": [
+        "icbc",
+        "工銀",
+        "聯合出版",
+        "三聯",
+        "中華書局",
+        "商務印書館"
+      ],
+      "issuer": "ICBC (Asia)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "emerald",
+      "colors": [
+        "#14532d",
+        "#16a34a",
+        "#052e16"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icbc-wealth",
+      "name": "工銀財富雙幣信用卡 (銀聯鑽石卡)",
+      "aliases": [
+        "icbc",
+        "工銀",
+        "工銀財富",
+        "理財金",
+        "雙幣"
+      ],
+      "issuer": "ICBC (Asia)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "gold",
+      "colors": [
+        "#6b4e12",
+        "#c9a227",
+        "#3d2c0a"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hangseng-unionpay-platinum",
+      "name": "恒生銀聯白金卡",
+      "aliases": [
+        "hang seng",
+        "恒生",
+        "銀聯",
+        "白金卡"
+      ],
+      "issuer": "Hang Seng Bank",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "platinum",
+      "colors": [
+        "#5f6670",
+        "#c4c9d1",
+        "#383d44"
+      ],
+      "finish": "metallic",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-ccb-octopus",
+      "name": "建行(亞洲)八達通銀聯雙幣信用卡",
+      "aliases": [
+        "ccb",
+        "建行",
+        "八達通",
+        "octopus",
+        "雙幣"
+      ],
+      "issuer": "CCB (Asia)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "copper",
+      "colors": [
+        "#7a3e0c",
+        "#f59e0b",
+        "#4a2405"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-cncbi-diamond",
+      "name": "CITICdiamond 銀聯雙幣信用卡",
+      "aliases": [
+        "cncbi",
+        "信銀國際",
+        "citicdiamond",
+        "雙幣",
+        "鑽石"
+      ],
+      "issuer": "China CITIC Bank International",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#1c1c1c",
+        "#7a0b14",
+        "#050505"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-taifung-ctm",
+      "name": "大豐 CTM Visa Signature",
+      "aliases": [
+        "tai fung",
+        "大豐",
+        "ctm",
+        "澳門電訊",
+        "macau"
+      ],
+      "issuer": "Tai Fung Bank",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "sapphire",
+      "colors": [
+        "#003b73",
+        "#0072ce",
+        "#00213f"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icbcmo-airmacau",
+      "name": "工銀澳航聯名 Visa 卡",
+      "aliases": [
+        "icbc macau",
+        "工銀澳門",
+        "澳門航空",
+        "air macau",
+        "macau"
+      ],
+      "issuer": "ICBC (Macau)",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "crimson",
+      "colors": [
+        "#7a0e14",
+        "#d0202e",
+        "#45080b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bnu-asiamiles",
+      "name": "BNU 亞洲萬里通白金卡",
+      "aliases": [
+        "bnu",
+        "大西洋銀行",
+        "asia miles",
+        "亞洲萬里通",
+        "macau"
+      ],
+      "issuer": "BNU",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "emerald",
+      "colors": [
+        "#004d40",
+        "#00897b",
+        "#002a23"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bnu-visa-infinite",
+      "name": "BNU Visa Infinite",
+      "aliases": [
+        "bnu",
+        "大西洋銀行",
+        "visa infinite",
+        "macau"
+      ],
+      "issuer": "BNU",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "obsidian",
+      "colors": [
+        "#0b0b0b",
+        "#2b2b2b",
+        "#000000"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-cheers-vs",
+      "name": "BOC Cheers Visa Signature",
+      "aliases": [
+        "boc",
+        "cheers",
+        "visa signature",
+        "中銀",
+        "餐飲",
+        "旅遊"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7f0d16",
+        "#c8102e",
+        "#4a060c"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-icard",
+      "name": "中銀 i-card (虛擬卡)",
+      "aliases": [
+        "boc",
+        "i-card",
+        "icard",
+        "中銀",
+        "虛擬卡",
+        "銀聯"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0c3c78",
+        "#2e86de",
+        "#06244a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-esso",
+      "name": "中銀 Esso World Mastercard",
+      "aliases": [
+        "boc",
+        "esso",
+        "smiles",
+        "中銀",
+        "入油",
+        "車主"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7a0a16",
+        "#d91e2a",
+        "#45050b"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-hkairlines",
+      "name": "中銀香港航空 Visa Signature",
+      "aliases": [
+        "boc",
+        "hong kong airlines",
+        "hk airlines",
+        "fwc",
+        "中銀",
+        "香港航空",
+        "金鵬"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#8b0a14",
+        "#d62828",
+        "#4d050a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-citi-clear",
+      "name": "Citi Clear Card",
+      "aliases": [
+        "citi",
+        "clear",
+        "花旗",
+        "學生",
+        "年青"
+      ],
+      "issuer": "Citibank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0284c7",
+        "#38bdf8",
+        "#0369a1"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-citi-ultima",
+      "name": "Citi ULTIMA",
+      "aliases": [
+        "citi",
+        "ultima",
+        "花旗",
+        "頂級",
+        "邀請制"
+      ],
+      "issuer": "Citibank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#0a0a0a",
+        "#262626",
+        "#000000"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bea-jcb",
+      "name": "BEA JCB 白金卡",
+      "aliases": [
+        "bea",
+        "jcb",
+        "東亞",
+        "日本"
+      ],
+      "issuer": "Bank of East Asia",
+      "network": "jcb",
+      "region": "HK",
+      "theme": "platinum",
+      "colors": [
+        "#52525b",
+        "#a1a1aa",
+        "#27272a"
+      ],
+      "finish": "metallic",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-dahsing-ana",
+      "name": "大新 ANA World 萬事達卡",
+      "aliases": [
+        "dah sing",
+        "ana",
+        "all nippon",
+        "大新",
+        "全日空",
+        "日本",
+        "里數"
+      ],
+      "issuer": "Dah Sing Bank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#002b5c",
+        "#1d4ed8",
+        "#001833"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dahsing-vip-vi",
+      "name": "大新 VIP Banking Visa Infinite",
+      "aliases": [
+        "dah sing",
+        "vip",
+        "visa infinite",
+        "大新",
+        "理財"
+      ],
+      "issuer": "Dah Sing Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#141414",
+        "#3f3f46",
+        "#050505"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-cmbwinglung-luxe",
+      "name": "招商永隆 Luxe Visa Infinite",
+      "aliases": [
+        "cmb",
+        "wing lung",
+        "luxe",
+        "visa infinite",
+        "招商永隆",
+        "金葵花"
+      ],
+      "issuer": "CMB Wing Lung",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#18181b",
+        "#52525b",
+        "#09090b"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-cmbwinglung-world",
+      "name": "招商永隆 World Mastercard",
+      "aliases": [
+        "cmb",
+        "wing lung",
+        "world mastercard",
+        "招商永隆"
+      ],
+      "issuer": "CMB Wing Lung",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7a0b14",
+        "#c81e2b",
+        "#45060b"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-chonghing-visa",
+      "name": "創興 Visa 白金卡",
+      "aliases": [
+        "chong hing",
+        "創興",
+        "visa",
+        "白金卡"
+      ],
+      "issuer": "Chong Hing Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "platinum",
+      "colors": [
+        "#5f6670",
+        "#c4c9d1",
+        "#383d44"
+      ],
+      "finish": "metallic",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-chonghing-mc",
+      "name": "創興萬事達白金卡",
+      "aliases": [
+        "chong hing",
+        "創興",
+        "mastercard",
+        "萬事達",
+        "白金卡"
+      ],
+      "issuer": "Chong Hing Bank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0b2a5b",
+        "#2563eb",
+        "#071a38"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-shacom-hashkey",
+      "name": "上海商業銀行 HashKey Visa Signature",
+      "aliases": [
+        "shacom",
+        "hashkey",
+        "crypto",
+        "上海商業銀行",
+        "上商"
+      ],
+      "issuer": "Shanghai Commercial Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#111827",
+        "#6d28d9",
+        "#030712"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-shacom-world",
+      "name": "上海商業銀行 World Mastercard",
+      "aliases": [
+        "shacom",
+        "world mastercard",
+        "上海商業銀行",
+        "上商"
+      ],
+      "issuer": "Shanghai Commercial Bank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0a2f6b",
+        "#1a5fc0",
+        "#051b40"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hangseng-cuhk",
+      "name": "恒生香港中文大學信用卡 (CUHK)",
+      "aliases": [
+        "hang seng",
+        "cuhk",
+        "恒生",
+        "中大",
+        "中文大學",
+        "大學卡"
+      ],
+      "issuer": "Hang Seng Bank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "violet",
+      "colors": [
+        "#4c1d95",
+        "#7c3aed",
+        "#2e1065"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hangseng-cityu",
+      "name": "恒生香港城市大學信用卡 (CityU)",
+      "aliases": [
+        "hang seng",
+        "cityu",
+        "恒生",
+        "城大",
+        "城市大學",
+        "大學卡"
+      ],
+      "issuer": "Hang Seng Bank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7f1d1d",
+        "#dc2626",
+        "#450a0a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hangseng-hkbu",
+      "name": "恒生香港浸會大學信用卡 (HKBU)",
+      "aliases": [
+        "hang seng",
+        "hkbu",
+        "bu",
+        "恒生",
+        "浸大",
+        "浸會大學",
+        "大學卡"
+      ],
+      "issuer": "Hang Seng Bank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0b2a5b",
+        "#2563eb",
+        "#071a38"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hangseng-cuscs",
+      "name": "恒生中大專業進修學院信用卡 (CUSCS)",
+      "aliases": [
+        "hang seng",
+        "cuscs",
+        "恒生",
+        "中大進修",
+        "大學卡"
+      ],
+      "issuer": "Hang Seng Bank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "violet",
+      "colors": [
+        "#5b21b6",
+        "#8b5cf6",
+        "#3b0764"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hangseng-hsuhk",
+      "name": "恒生香港恒生大學信用卡 (HSUHK)",
+      "aliases": [
+        "hang seng",
+        "hsuhk",
+        "hsu",
+        "恒生",
+        "恒大",
+        "恒生大學",
+        "大學卡"
+      ],
+      "issuer": "Hang Seng Bank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "emerald",
+      "colors": [
+        "#064e3b",
+        "#10b981",
+        "#022c22"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-scb-cathay-priority",
+      "name": "SCB 國泰 Mastercard – 優先理財",
+      "aliases": [
+        "scb",
+        "standard chartered",
+        "cathay",
+        "priority",
+        "渣打",
+        "國泰",
+        "優先理財"
+      ],
+      "issuer": "Standard Chartered",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#0f2922",
+        "#1e4d40",
+        "#071410"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-scb-cathay-private",
+      "name": "SCB 國泰 Mastercard – 優先私人理財",
+      "aliases": [
+        "scb",
+        "standard chartered",
+        "cathay",
+        "priority private",
+        "渣打",
+        "國泰",
+        "優先私人理財"
+      ],
+      "issuer": "Standard Chartered",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#0a0a0a",
+        "#262626",
+        "#000000"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dbs-eminent-platinum",
+      "name": "DBS Eminent Visa Platinum",
+      "aliases": [
+        "dbs",
+        "eminent",
+        "platinum",
+        "星展",
+        "白金卡"
+      ],
+      "issuer": "DBS",
+      "network": "visa",
+      "region": "HK",
+      "theme": "platinum",
+      "colors": [
+        "#5f6670",
+        "#c4c9d1",
+        "#383d44"
+      ],
+      "finish": "metallic",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-dahsing-hellokitty",
+      "name": "大新 Hello Kitty Visa 白金卡",
+      "aliases": [
+        "dah sing",
+        "hello kitty",
+        "sanrio",
+        "大新"
+      ],
+      "issuer": "Dah Sing Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "rose",
+      "colors": [
+        "#831843",
+        "#f472b6",
+        "#500724"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bea-supremegold",
+      "name": "BEA SupremeGold World Mastercard",
+      "aliases": [
+        "bea",
+        "supremegold",
+        "東亞",
+        "顯卓理財"
+      ],
+      "issuer": "Bank of East Asia",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "gold",
+      "colors": [
+        "#6b4e12",
+        "#c9a227",
+        "#3d2c0a"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bea-unionpay-diamond",
+      "name": "BEA 銀聯雙幣鑽石卡",
+      "aliases": [
+        "bea",
+        "unionpay",
+        "diamond",
+        "東亞",
+        "雙幣",
+        "鑽石卡"
+      ],
+      "issuer": "Bank of East Asia",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#1f2937",
+        "#4b5563",
+        "#030712"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ccb-vi",
+      "name": "建行(亞洲) Visa Infinite",
+      "aliases": [
+        "ccb",
+        "ccb asia",
+        "visa infinite",
+        "建行",
+        "建設銀行",
+        "貴賓理財"
+      ],
+      "issuer": "CCB (Asia)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#0a0a0a",
+        "#1e3a8a",
+        "#000000"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-cncbi-jewel",
+      "name": "信銀國際 Jewel World Mastercard",
+      "aliases": [
+        "cncbi",
+        "jewel",
+        "world mastercard",
+        "信銀國際",
+        "中信"
+      ],
+      "issuer": "China CITIC Bank International",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#1e1b4b",
+        "#4338ca",
+        "#0f0d2e"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-cncbi-jewel-elite",
+      "name": "信銀國際 Jewel World Elite (紫鑽)",
+      "aliases": [
+        "cncbi",
+        "jewel",
+        "world elite",
+        "紫鑽",
+        "信銀國際",
+        "中信"
+      ],
+      "issuer": "China CITIC Bank International",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "violet",
+      "colors": [
+        "#3b0764",
+        "#7e22ce",
+        "#1e0536"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-wewa-visa-signature",
+      "name": "WeWa Visa Signature",
+      "aliases": [
+        "wewa",
+        "visa signature",
+        "安信",
+        "玩樂"
+      ],
+      "issuer": "PrimeCredit",
+      "network": "visa",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7f1d1d",
+        "#ef4444",
+        "#450a0a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hsbc-debit-mc",
+      "name": "HSBC Mastercard 扣賬卡 (Debit)",
+      "aliases": [
+        "hsbc",
+        "debit",
+        "mastercard",
+        "匯豐",
+        "滙豐",
+        "扣賬卡"
+      ],
+      "issuer": "HSBC",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#8b0a14",
+        "#db0011",
+        "#4d050a"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hsbc-premier-elite-debit",
+      "name": "HSBC 卓越理財尊尚 Mastercard 扣賬卡",
+      "aliases": [
+        "hsbc",
+        "premier elite",
+        "debit",
+        "匯豐",
+        "滙豐",
+        "扣賬卡"
+      ],
+      "issuer": "HSBC",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#0a0a0a",
+        "#262626",
+        "#000000"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hangseng-prestige-debit",
+      "name": "恒生優越理財 Mastercard 扣賬卡",
+      "aliases": [
+        "hang seng",
+        "prestige",
+        "debit",
+        "恒生",
+        "扣賬卡"
+      ],
+      "issuer": "Hang Seng Bank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "emerald",
+      "colors": [
+        "#064e3b",
+        "#059669",
+        "#022c22"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-citi-debit",
+      "name": "Citi Mastercard 扣賬卡",
+      "aliases": [
+        "citi",
+        "debit",
+        "花旗",
+        "扣賬卡"
+      ],
+      "issuer": "Citibank",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#003b70",
+        "#0a6ec2",
+        "#00213f"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dbs-unionpay-debit",
+      "name": "DBS 銀聯鑽石扣賬卡",
+      "aliases": [
+        "dbs",
+        "unionpay",
+        "debit",
+        "星展",
+        "扣賬卡",
+        "銀聯"
+      ],
+      "issuer": "DBS",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#18181b",
+        "#dc2626",
+        "#09090b"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ccb-world",
+      "name": "建行(亞洲) World Mastercard",
+      "aliases": [
+        "ccb",
+        "ccb asia",
+        "world mastercard",
+        "建行",
+        "建設銀行"
+      ],
+      "issuer": "CCB (Asia)",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#003a8c",
+        "#1e6fd9",
+        "#002157"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ccb-travo",
+      "name": "建行(亞洲) TRAVO Mastercard",
+      "aliases": [
+        "ccb",
+        "ccb asia",
+        "travo",
+        "建行",
+        "建設銀行",
+        "旅遊"
+      ],
+      "issuer": "CCB (Asia)",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "aurora",
+      "colors": [
+        "#0f766e",
+        "#0ea5e9",
+        "#0c4a6e"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icbc-jointpublishing-dual",
+      "name": "工銀聯合出版雙幣鑽石卡",
+      "aliases": [
+        "icbc",
+        "工銀",
+        "聯合出版",
+        "三聯",
+        "中華書局",
+        "商務印書館",
+        "雙幣"
+      ],
+      "issuer": "ICBC (Asia)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "emerald",
+      "colors": [
+        "#14532d",
+        "#16a34a",
+        "#052e16"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icbc-wealth-gold",
+      "name": "工銀理財金信用卡",
+      "aliases": [
+        "icbc",
+        "工銀",
+        "理財金"
+      ],
+      "issuer": "ICBC (Asia)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "gold",
+      "colors": [
+        "#6b4e12",
+        "#c9a227",
+        "#3d2c0a"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bocom-gogoal",
+      "name": "交銀(香港) Go-Goal 白金信用卡",
+      "aliases": [
+        "bocom",
+        "go-goal",
+        "gogoal",
+        "交通銀行",
+        "交銀",
+        "學生"
+      ],
+      "issuer": "Bank of Communications (HK)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0a2d6e",
+        "#1c5bc4",
+        "#051a42"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-hkmu",
+      "name": "中銀香港都會大學雙幣白金卡",
+      "aliases": [
+        "boc",
+        "hkmu",
+        "中銀",
+        "都會大學",
+        "都大",
+        "雙幣",
+        "大學卡"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0c3c78",
+        "#0284c7",
+        "#06244a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-hkust",
+      "name": "中銀科大白金卡",
+      "aliases": [
+        "boc",
+        "hkust",
+        "ust",
+        "中銀",
+        "科大",
+        "科技大學",
+        "大學卡"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "gold",
+      "colors": [
+        "#6b4e12",
+        "#c9a227",
+        "#3d2c0a"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-boc-hksyu",
+      "name": "中銀樹仁大學信用卡",
+      "aliases": [
+        "boc",
+        "hksyu",
+        "syu",
+        "中銀",
+        "樹仁",
+        "樹仁大學",
+        "大學卡"
+      ],
+      "issuer": "Bank of China (Hong Kong)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7f0d16",
+        "#c8102e",
+        "#4a060c"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bea-visa-signature",
+      "name": "BEA Visa Signature",
+      "aliases": [
+        "bea",
+        "visa signature",
+        "東亞",
+        "食肆"
+      ],
+      "issuer": "Bank of East Asia",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#1f2937",
+        "#4b5563",
+        "#030712"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bea-polyu",
+      "name": "東亞香港理工大學信用卡",
+      "aliases": [
+        "bea",
+        "polyu",
+        "東亞",
+        "理大",
+        "理工大學",
+        "大學卡"
+      ],
+      "issuer": "Bank of East Asia",
+      "network": "visa",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#8b0a14",
+        "#d91e2a",
+        "#4d050a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bea-lingnan",
+      "name": "東亞嶺南大學信用卡",
+      "aliases": [
+        "bea",
+        "lingnan",
+        "lu",
+        "東亞",
+        "嶺大",
+        "嶺南大學",
+        "大學卡"
+      ],
+      "issuer": "Bank of East Asia",
+      "network": "visa",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7a0b14",
+        "#b91c1c",
+        "#45060b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-bea-eduhk",
+      "name": "東亞香港教育大學信用卡",
+      "aliases": [
+        "bea",
+        "eduhk",
+        "東亞",
+        "教大",
+        "教育大學",
+        "大學卡"
+      ],
+      "issuer": "Bank of East Asia",
+      "network": "visa",
+      "region": "HK",
+      "theme": "emerald",
+      "colors": [
+        "#064e3b",
+        "#10b981",
+        "#022c22"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dahsing-tabo",
+      "name": "大新 MINNA NO TABO 白金卡 (大口仔)",
+      "aliases": [
+        "dah sing",
+        "tabo",
+        "minna no tabo",
+        "sanrio",
+        "大新",
+        "大口仔"
+      ],
+      "issuer": "Dah Sing Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#0284c7",
+        "#38bdf8",
+        "#0369a1"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dahsing-moomin",
+      "name": "大新 Moomin 信用卡",
+      "aliases": [
+        "dah sing",
+        "moomin",
+        "大新",
+        "姆明"
+      ],
+      "issuer": "Dah Sing Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "pearl",
+      "colors": [
+        "#e2e8f0",
+        "#f8fafc",
+        "#cbd5e1"
+      ],
+      "finish": "pearl",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-dahsing-united",
+      "name": "大新 United Airlines 信用卡",
+      "aliases": [
+        "dah sing",
+        "united",
+        "united airlines",
+        "大新",
+        "聯合航空",
+        "里數"
+      ],
+      "issuer": "Dah Sing Bank",
+      "network": "visa",
+      "region": "HK",
+      "theme": "sapphire",
+      "colors": [
+        "#002b5c",
+        "#005daa",
+        "#001833"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icbc-chimelong",
+      "name": "工銀長隆信用卡 (Visa 白金卡)",
+      "aliases": [
+        "icbc",
+        "chimelong",
+        "工銀",
+        "工銀亞洲",
+        "長隆"
+      ],
+      "issuer": "ICBC (Asia)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "copper",
+      "colors": [
+        "#7a3e0c",
+        "#f59e0b",
+        "#4a2405"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icbc-chimelong-dual",
+      "name": "工銀長隆雙幣信用卡 (銀聯白金卡)",
+      "aliases": [
+        "icbc",
+        "chimelong",
+        "工銀",
+        "工銀亞洲",
+        "長隆",
+        "雙幣"
+      ],
+      "issuer": "ICBC (Asia)",
+      "network": "unionpay",
+      "region": "HK",
+      "theme": "crimson",
+      "colors": [
+        "#7f0d16",
+        "#c8102e",
+        "#4a060c"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-fubon-vi",
+      "name": "富邦 Visa Infinite",
+      "aliases": [
+        "fubon",
+        "visa infinite",
+        "富邦",
+        "富邦香港"
+      ],
+      "issuer": "Fubon Bank (Hong Kong)",
+      "network": "visa",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#0f172a",
+        "#334155",
+        "#020617"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-fubon-titanium",
+      "name": "富邦 Titanium 萬事達卡",
+      "aliases": [
+        "fubon",
+        "titanium",
+        "富邦",
+        "富邦香港",
+        "鈦金卡"
+      ],
+      "issuer": "Fubon Bank (Hong Kong)",
+      "network": "mastercard",
+      "region": "HK",
+      "theme": "platinum",
+      "colors": [
+        "#5f6670",
+        "#c4c9d1",
+        "#383d44"
+      ],
+      "finish": "metallic",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-dbs-black-amex",
+      "name": "DBS Black American Express",
+      "aliases": [
+        "dbs",
+        "black",
+        "amex",
+        "american express",
+        "星展",
+        "美國運通"
+      ],
+      "issuer": "DBS",
+      "network": "amex",
+      "region": "HK",
+      "theme": "obsidian",
+      "colors": [
+        "#0a0a0a",
+        "#262626",
+        "#000000"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-esun-ubear",
+      "name": "玉山 U Bear 信用卡",
+      "aliases": [
+        "esun",
+        "u bear",
+        "ubear",
+        "玉山",
+        "網購",
+        "台灣"
+      ],
+      "issuer": "E.SUN Bank",
+      "network": "mastercard",
+      "region": "APAC",
+      "theme": "obsidian",
+      "colors": [
+        "#18181b",
+        "#ec4899",
+        "#09090b"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-esun-unicard",
+      "name": "玉山 Unicard",
+      "aliases": [
+        "esun",
+        "unicard",
+        "玉山",
+        "台灣"
+      ],
+      "issuer": "E.SUN Bank",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "aurora",
+      "colors": [
+        "#0f766e",
+        "#14b8a6",
+        "#064e3b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-esun-kumamon",
+      "name": "玉山熊本熊卡",
+      "aliases": [
+        "esun",
+        "kumamon",
+        "玉山",
+        "熊本熊",
+        "日本",
+        "台灣"
+      ],
+      "issuer": "E.SUN Bank",
+      "network": "jcb",
+      "region": "APAC",
+      "theme": "obsidian",
+      "colors": [
+        "#18181b",
+        "#dc2626",
+        "#09090b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-fubon-costco",
+      "name": "台北富邦 Costco 聯名卡",
+      "aliases": [
+        "fubon",
+        "costco",
+        "富邦",
+        "好市多",
+        "台灣"
+      ],
+      "issuer": "Taipei Fubon Bank",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "crimson",
+      "colors": [
+        "#7f1d1d",
+        "#dc2626",
+        "#450a0a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-taishin-gogo",
+      "name": "台新 Richart 卡",
+      "aliases": [
+        "taishin",
+        "gogo",
+        "richart",
+        "黑狗卡",
+        "台新",
+        "台灣"
+      ],
+      "issuer": "Taishin Bank",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "obsidian",
+      "colors": [
+        "#18181b",
+        "#3f3f46",
+        "#09090b"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-sinopac-daway",
+      "name": "永豐 DAWAY 卡",
+      "aliases": [
+        "sinopac",
+        "daway",
+        "永豐",
+        "line pay",
+        "台灣"
+      ],
+      "issuer": "Bank SinoPac",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "emerald",
+      "colors": [
+        "#065f46",
+        "#22c55e",
+        "#022c22"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-sinopac-sport",
+      "name": "永豐 SPORT 卡",
+      "aliases": [
+        "sinopac",
+        "sport",
+        "永豐",
+        "運動",
+        "台灣"
+      ],
+      "issuer": "Bank SinoPac",
+      "network": "mastercard",
+      "region": "APAC",
+      "theme": "crimson",
+      "colors": [
+        "#7f0d16",
+        "#e11d48",
+        "#4a060c"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-dbs-eco-tw",
+      "name": "DBS eco 永續卡 (TW)",
+      "aliases": [
+        "dbs",
+        "eco",
+        "星展",
+        "永續卡",
+        "台灣"
+      ],
+      "issuer": "DBS Taiwan",
+      "network": "mastercard",
+      "region": "APAC",
+      "theme": "emerald",
+      "colors": [
+        "#064e3b",
+        "#10b981",
+        "#022c22"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ubot-jihe",
+      "name": "聯邦吉鶴卡",
+      "aliases": [
+        "ubot",
+        "聯邦",
+        "吉鶴卡",
+        "日本",
+        "台灣"
+      ],
+      "issuer": "Union Bank of Taiwan",
+      "network": "jcb",
+      "region": "APAC",
+      "theme": "pearl",
+      "colors": [
+        "#e2e8f0",
+        "#f8fafc",
+        "#cbd5e1"
+      ],
+      "finish": "pearl",
+      "textColor": "dark"
+    },
+    {
+      "id": "card-hsbc-liveplus-tw",
+      "name": "滙豐匯鑽卡 (TW)",
+      "aliases": [
+        "hsbc",
+        "匯豐",
+        "匯鑽卡",
+        "台灣"
+      ],
+      "issuer": "HSBC Taiwan",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "obsidian",
+      "colors": [
+        "#18181b",
+        "#52525b",
+        "#09090b"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-hsbc-traveler-tw",
+      "name": "滙豐旅人卡 (TW)",
+      "aliases": [
+        "hsbc",
+        "traveler",
+        "匯豐",
+        "旅人卡",
+        "台灣"
+      ],
+      "issuer": "HSBC Taiwan",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "sapphire",
+      "colors": [
+        "#0c2340",
+        "#1d4ed8",
+        "#06142a"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-mega-emall",
+      "name": "兆豐 e秒刷鈦金卡",
+      "aliases": [
+        "mega",
+        "兆豐",
+        "e秒刷",
+        "網購",
+        "台灣"
+      ],
+      "issuer": "Mega Bank",
+      "network": "mastercard",
+      "region": "APAC",
+      "theme": "crimson",
+      "colors": [
+        "#7f1d1d",
+        "#dc2626",
+        "#450a0a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-huanan-ionline",
+      "name": "華南 i 網購生活卡",
+      "aliases": [
+        "huanan",
+        "華南",
+        "i網購",
+        "台灣"
+      ],
+      "issuer": "Hua Nan Bank",
+      "network": "mastercard",
+      "region": "APAC",
+      "theme": "crimson",
+      "colors": [
+        "#8b0a14",
+        "#d91e2a",
+        "#4d050a"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-first-ileo",
+      "name": "第一銀行 iLEO 信用卡",
+      "aliases": [
+        "first bank",
+        "ileo",
+        "第一銀行",
+        "一銀",
+        "台灣"
+      ],
+      "issuer": "First Bank",
+      "network": "visa",
+      "region": "APAC",
+      "theme": "rose",
+      "colors": [
+        "#831843",
+        "#ec4899",
+        "#500724"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-rakuten-pandaj",
+      "name": "台灣樂天 Panda J 卡",
+      "aliases": [
+        "rakuten",
+        "panda j",
+        "樂天",
+        "台灣"
+      ],
+      "issuer": "Rakuten Card Taiwan",
+      "network": "jcb",
+      "region": "APAC",
+      "theme": "crimson",
+      "colors": [
+        "#7f0d16",
+        "#bf0000",
+        "#4a060c"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
     }
   ],
   "bills": [
@@ -5149,6 +8902,1777 @@
       "billSubtype": "tax",
       "brandColor": "#dc2626",
       "logo": "logos/bill-kmb.png"
+    },
+    {
+      "id": "bill-ird-hk",
+      "name": "稅務局 IRD (薪俸稅 / 利得稅)",
+      "aliases": [
+        "ird",
+        "tax",
+        "稅務局",
+        "薪俸稅",
+        "利得稅",
+        "香港"
+      ],
+      "issuer": "IRD",
+      "billSubtype": "tax",
+      "domain": "ird.gov.hk"
+    },
+    {
+      "id": "bill-td-hk",
+      "name": "運輸署 (牌費 / 駕駛執照)",
+      "aliases": [
+        "td",
+        "transport",
+        "運輸署",
+        "牌費",
+        "行車證",
+        "香港"
+      ],
+      "issuer": "Transport Dept",
+      "billSubtype": "tax",
+      "domain": "td.gov.hk"
+    },
+    {
+      "id": "bill-ha-hk",
+      "name": "醫院管理局 HA (醫療帳單)",
+      "aliases": [
+        "ha",
+        "hospital",
+        "醫管局",
+        "醫院",
+        "香港"
+      ],
+      "issuer": "Hospital Authority",
+      "billSubtype": "other",
+      "domain": "ha.org.hk"
+    },
+    {
+      "id": "bill-housing-hk",
+      "name": "房委會 / 公屋租金",
+      "aliases": [
+        "housing",
+        "房委會",
+        "公屋",
+        "租金",
+        "香港"
+      ],
+      "issuer": "Housing Authority",
+      "billSubtype": "rent",
+      "domain": "www.housingauthority.gov.hk"
+    },
+    {
+      "id": "bill-management-fee",
+      "name": "物業管理費",
+      "aliases": [
+        "management fee",
+        "管理費",
+        "屋苑",
+        "香港"
+      ],
+      "issuer": "Property Management",
+      "billSubtype": "rent"
+    },
+    {
+      "id": "bill-parking-hk",
+      "name": "停車場月租",
+      "aliases": [
+        "parking",
+        "車位",
+        "月租",
+        "停車場"
+      ],
+      "issuer": "Car Park",
+      "billSubtype": "rent"
+    },
+    {
+      "id": "bill-bowtie-hk",
+      "name": "Bowtie 保泰保險",
+      "aliases": [
+        "bowtie",
+        "保泰",
+        "自願醫保",
+        "vhis",
+        "香港"
+      ],
+      "issuer": "Bowtie",
+      "billSubtype": "insurance",
+      "domain": "bowtie.com.hk"
+    },
+    {
+      "id": "bill-zurich-hk",
+      "name": "蘇黎世保險 Zurich",
+      "aliases": [
+        "zurich",
+        "蘇黎世",
+        "保險",
+        "香港"
+      ],
+      "issuer": "Zurich",
+      "billSubtype": "insurance",
+      "domain": "zurich.com.hk"
+    },
+    {
+      "id": "bill-bluecross-hk",
+      "name": "藍十字保險 Blue Cross",
+      "aliases": [
+        "blue cross",
+        "藍十字",
+        "保險",
+        "香港"
+      ],
+      "issuer": "Blue Cross",
+      "billSubtype": "insurance",
+      "domain": "bluecross.com.hk"
+    },
+    {
+      "id": "bill-chubb-hk",
+      "name": "安達保險 Chubb",
+      "aliases": [
+        "chubb",
+        "安達",
+        "保險",
+        "香港"
+      ],
+      "issuer": "Chubb",
+      "billSubtype": "insurance",
+      "domain": "chubb.com"
+    },
+    {
+      "id": "bill-ctflife-hk",
+      "name": "周大福人壽 CTF Life",
+      "aliases": [
+        "ctf life",
+        "ftlife",
+        "周大福人壽",
+        "富通",
+        "保險",
+        "香港"
+      ],
+      "issuer": "CTF Life",
+      "billSubtype": "insurance",
+      "domain": "ctflife.com.hk"
+    },
+    {
+      "id": "bill-citybus-hk",
+      "name": "城巴 Citybus",
+      "aliases": [
+        "citybus",
+        "城巴",
+        "巴士",
+        "香港"
+      ],
+      "issuer": "Citybus",
+      "billSubtype": "other",
+      "domain": "citybus.com.hk"
+    },
+    {
+      "id": "bill-tw-water",
+      "name": "台灣自來水公司",
+      "aliases": [
+        "water",
+        "台水",
+        "台灣自來水",
+        "水費",
+        "台灣"
+      ],
+      "issuer": "Taiwan Water",
+      "billSubtype": "water",
+      "domain": "www.water.gov.tw"
+    },
+    {
+      "id": "bill-taipei-water",
+      "name": "臺北自來水事業處",
+      "aliases": [
+        "taipei water",
+        "北水",
+        "台北自來水",
+        "水費",
+        "台灣"
+      ],
+      "issuer": "Taipei Water",
+      "billSubtype": "water",
+      "domain": "www.water.gov.taipei"
+    },
+    {
+      "id": "bill-taiwanmobile",
+      "name": "台灣大哥大",
+      "aliases": [
+        "taiwan mobile",
+        "twm",
+        "台灣大哥大",
+        "台哥大",
+        "電信",
+        "台灣"
+      ],
+      "issuer": "Taiwan Mobile",
+      "billSubtype": "esim",
+      "domain": "taiwanmobile.com"
+    },
+    {
+      "id": "bill-fareastone",
+      "name": "遠傳電信",
+      "aliases": [
+        "fet",
+        "fareastone",
+        "遠傳",
+        "電信",
+        "台灣"
+      ],
+      "issuer": "Far EasTone",
+      "billSubtype": "esim",
+      "domain": "fetnet.net"
+    },
+    {
+      "id": "bill-etc-tw",
+      "name": "遠通電收 eTag",
+      "aliases": [
+        "etag",
+        "etc",
+        "遠通",
+        "國道",
+        "台灣"
+      ],
+      "issuer": "FETC",
+      "billSubtype": "other",
+      "domain": "fetc.net.tw"
+    },
+    {
+      "id": "bill-nhi-tw",
+      "name": "全民健康保險 (健保費)",
+      "aliases": [
+        "nhi",
+        "健保",
+        "健康保險",
+        "台灣"
+      ],
+      "issuer": "NHI",
+      "billSubtype": "insurance",
+      "domain": "www.nhi.gov.tw"
+    },
+    {
+      "id": "bill-cem-mo",
+      "name": "澳門電力 CEM",
+      "aliases": [
+        "cem",
+        "澳門電力",
+        "電費",
+        "澳門"
+      ],
+      "issuer": "CEM",
+      "billSubtype": "electricity",
+      "domain": "cem-macau.com"
+    },
+    {
+      "id": "bill-macaowater",
+      "name": "澳門自來水",
+      "aliases": [
+        "macao water",
+        "澳門自來水",
+        "水費",
+        "澳門"
+      ],
+      "issuer": "Macao Water",
+      "billSubtype": "water",
+      "domain": "www.macaowater.com"
+    },
+    {
+      "id": "bill-ctm-mo",
+      "name": "澳門電訊 CTM",
+      "aliases": [
+        "ctm",
+        "澳門電訊",
+        "電信",
+        "寬頻",
+        "澳門"
+      ],
+      "issuer": "CTM",
+      "billSubtype": "esim",
+      "domain": "ctm.net",
+      "logo": "logos/bill-ctm-mo.png"
+    },
+    {
+      "id": "bill-azure",
+      "name": "Microsoft Azure 雲端帳單",
+      "aliases": [
+        "azure",
+        "microsoft azure",
+        "cloud",
+        "雲端",
+        "微軟"
+      ],
+      "issuer": "Microsoft",
+      "billSubtype": "other",
+      "domain": "azure.microsoft.com"
+    },
+    {
+      "id": "bill-aws",
+      "name": "Amazon Web Services (AWS)",
+      "aliases": [
+        "aws",
+        "amazon web services",
+        "cloud",
+        "雲端"
+      ],
+      "issuer": "Amazon",
+      "billSubtype": "other",
+      "domain": "aws.amazon.com"
+    },
+    {
+      "id": "bill-gcp",
+      "name": "Google Cloud (GCP)",
+      "aliases": [
+        "gcp",
+        "google cloud",
+        "cloud",
+        "雲端"
+      ],
+      "issuer": "Google",
+      "billSubtype": "other",
+      "domain": "cloud.google.com"
+    },
+    {
+      "id": "bill-cloudflare",
+      "name": "Cloudflare",
+      "aliases": [
+        "cloudflare",
+        "dns",
+        "cdn",
+        "cloud"
+      ],
+      "issuer": "Cloudflare",
+      "billSubtype": "other",
+      "domain": "cloudflare.com"
+    },
+    {
+      "id": "bill-digitalocean",
+      "name": "DigitalOcean",
+      "aliases": [
+        "digitalocean",
+        "vps",
+        "cloud"
+      ],
+      "issuer": "DigitalOcean",
+      "billSubtype": "other",
+      "domain": "digitalocean.com"
+    },
+    {
+      "id": "bill-vercel",
+      "name": "Vercel",
+      "aliases": [
+        "vercel",
+        "hosting",
+        "cloud"
+      ],
+      "issuer": "Vercel",
+      "billSubtype": "other",
+      "domain": "vercel.com"
+    },
+    {
+      "id": "bill-oracle-cloud",
+      "name": "Oracle Cloud (OCI)",
+      "aliases": [
+        "oracle",
+        "oci",
+        "cloud",
+        "雲端"
+      ],
+      "issuer": "Oracle",
+      "billSubtype": "other",
+      "domain": "oracle.com"
+    },
+    {
+      "id": "bill-aliyun",
+      "name": "阿里雲 Alibaba Cloud",
+      "aliases": [
+        "aliyun",
+        "alibaba cloud",
+        "阿里雲",
+        "雲端"
+      ],
+      "issuer": "Alibaba Cloud",
+      "billSubtype": "other",
+      "domain": "alibabacloud.com"
+    },
+    {
+      "id": "bill-tencent-cloud",
+      "name": "騰訊雲 Tencent Cloud",
+      "aliases": [
+        "tencent cloud",
+        "騰訊雲",
+        "雲端"
+      ],
+      "issuer": "Tencent Cloud",
+      "billSubtype": "other",
+      "domain": "intl.cloud.tencent.com"
+    },
+    {
+      "id": "bill-linode",
+      "name": "Linode / Akamai Cloud",
+      "aliases": [
+        "linode",
+        "akamai",
+        "vps",
+        "cloud"
+      ],
+      "issuer": "Akamai",
+      "billSubtype": "other",
+      "domain": "linode.com"
+    },
+    {
+      "id": "bill-vultr",
+      "name": "Vultr",
+      "aliases": [
+        "vultr",
+        "vps",
+        "cloud"
+      ],
+      "issuer": "Vultr",
+      "billSubtype": "other",
+      "domain": "vultr.com"
+    },
+    {
+      "id": "bill-hetzner",
+      "name": "Hetzner Cloud",
+      "aliases": [
+        "hetzner",
+        "vps",
+        "cloud",
+        "server"
+      ],
+      "issuer": "Hetzner",
+      "billSubtype": "other",
+      "domain": "hetzner.com"
+    },
+    {
+      "id": "bill-godaddy",
+      "name": "GoDaddy 網域 / 主機",
+      "aliases": [
+        "godaddy",
+        "domain",
+        "網域"
+      ],
+      "issuer": "GoDaddy",
+      "billSubtype": "other",
+      "domain": "godaddy.com"
+    },
+    {
+      "id": "bill-namecheap",
+      "name": "Namecheap 網域 / SSL",
+      "aliases": [
+        "namecheap",
+        "domain",
+        "網域"
+      ],
+      "issuer": "Namecheap",
+      "billSubtype": "other",
+      "domain": "namecheap.com"
+    },
+    {
+      "id": "bill-porkbun",
+      "name": "Porkbun 網域",
+      "aliases": [
+        "porkbun",
+        "domain",
+        "網域"
+      ],
+      "issuer": "Porkbun",
+      "billSubtype": "other",
+      "domain": "porkbun.com"
+    },
+    {
+      "id": "bill-netflix-gift",
+      "name": "Apple 帳單 (iCloud / App Store)",
+      "aliases": [
+        "apple",
+        "icloud",
+        "app store",
+        "apple one",
+        "蘋果"
+      ],
+      "issuer": "Apple",
+      "billSubtype": "other",
+      "domain": "apple.com"
+    },
+    {
+      "id": "bill-google-play",
+      "name": "Google Play / Google One 帳單",
+      "aliases": [
+        "google play",
+        "google one",
+        "google",
+        "play store"
+      ],
+      "issuer": "Google",
+      "billSubtype": "other",
+      "domain": "one.google.com"
+    },
+    {
+      "id": "bill-microsoft-store",
+      "name": "Microsoft 帳單 (Store / Xbox)",
+      "aliases": [
+        "microsoft",
+        "microsoft store",
+        "xbox",
+        "微軟"
+      ],
+      "issuer": "Microsoft",
+      "billSubtype": "other",
+      "domain": "microsoft.com"
+    },
+    {
+      "id": "bill-amazon-prime",
+      "name": "Amazon Prime 年費",
+      "aliases": [
+        "amazon",
+        "prime",
+        "亞馬遜"
+      ],
+      "issuer": "Amazon",
+      "billSubtype": "other",
+      "domain": "amazon.com"
+    },
+    {
+      "id": "bill-paypal-fee",
+      "name": "PayPal 費用 / 訂閱扣款",
+      "aliases": [
+        "paypal",
+        "貝寶"
+      ],
+      "issuer": "PayPal",
+      "billSubtype": "other",
+      "domain": "paypal.com"
+    },
+    {
+      "id": "bill-stripe-fee",
+      "name": "Stripe 費用",
+      "aliases": [
+        "stripe",
+        "payment",
+        "收款"
+      ],
+      "issuer": "Stripe",
+      "billSubtype": "other",
+      "domain": "stripe.com"
+    },
+    {
+      "id": "bill-shopify",
+      "name": "Shopify 月費",
+      "aliases": [
+        "shopify",
+        "ecommerce",
+        "網店"
+      ],
+      "issuer": "Shopify",
+      "billSubtype": "other",
+      "domain": "shopify.com"
+    },
+    {
+      "id": "bill-wix",
+      "name": "Wix 網站方案",
+      "aliases": [
+        "wix",
+        "website",
+        "網站"
+      ],
+      "issuer": "Wix",
+      "billSubtype": "other",
+      "domain": "wix.com"
+    },
+    {
+      "id": "bill-squarespace",
+      "name": "Squarespace 網站方案",
+      "aliases": [
+        "squarespace",
+        "website",
+        "網站"
+      ],
+      "issuer": "Squarespace",
+      "billSubtype": "other",
+      "domain": "squarespace.com"
+    },
+    {
+      "id": "bill-wordpress",
+      "name": "WordPress.com",
+      "aliases": [
+        "wordpress",
+        "website",
+        "網站"
+      ],
+      "issuer": "Automattic",
+      "billSubtype": "other",
+      "domain": "wordpress.com"
+    },
+    {
+      "id": "bill-ovh",
+      "name": "OVHcloud",
+      "aliases": [
+        "ovh",
+        "ovhcloud",
+        "vps",
+        "cloud"
+      ],
+      "issuer": "OVHcloud",
+      "billSubtype": "other",
+      "domain": "ovhcloud.com"
+    },
+    {
+      "id": "bill-ibm-cloud",
+      "name": "IBM Cloud",
+      "aliases": [
+        "ibm",
+        "ibm cloud",
+        "cloud"
+      ],
+      "issuer": "IBM",
+      "billSubtype": "other",
+      "domain": "cloud.ibm.com"
+    },
+    {
+      "id": "bill-salesforce",
+      "name": "Salesforce",
+      "aliases": [
+        "salesforce",
+        "crm"
+      ],
+      "issuer": "Salesforce",
+      "billSubtype": "other",
+      "domain": "salesforce.com"
+    },
+    {
+      "id": "bill-atlassian",
+      "name": "Atlassian (Jira / Confluence)",
+      "aliases": [
+        "atlassian",
+        "jira",
+        "confluence",
+        "bitbucket"
+      ],
+      "issuer": "Atlassian",
+      "billSubtype": "other",
+      "domain": "atlassian.com"
+    },
+    {
+      "id": "bill-twilio",
+      "name": "Twilio",
+      "aliases": [
+        "twilio",
+        "sms",
+        "api"
+      ],
+      "issuer": "Twilio",
+      "billSubtype": "other",
+      "domain": "twilio.com"
+    },
+    {
+      "id": "bill-sendgrid",
+      "name": "SendGrid / Mailgun 郵件服務",
+      "aliases": [
+        "sendgrid",
+        "mailgun",
+        "email",
+        "smtp"
+      ],
+      "issuer": "Twilio",
+      "billSubtype": "other",
+      "domain": "sendgrid.com"
+    },
+    {
+      "id": "bill-hubspot",
+      "name": "HubSpot",
+      "aliases": [
+        "hubspot",
+        "crm",
+        "marketing"
+      ],
+      "issuer": "HubSpot",
+      "billSubtype": "other",
+      "domain": "hubspot.com"
+    },
+    {
+      "id": "bill-zendesk",
+      "name": "Zendesk",
+      "aliases": [
+        "zendesk",
+        "support"
+      ],
+      "issuer": "Zendesk",
+      "billSubtype": "other",
+      "domain": "zendesk.com"
+    },
+    {
+      "id": "bill-datadog",
+      "name": "Datadog",
+      "aliases": [
+        "datadog",
+        "monitoring"
+      ],
+      "issuer": "Datadog",
+      "billSubtype": "other",
+      "domain": "datadoghq.com"
+    },
+    {
+      "id": "bill-uber",
+      "name": "Uber / Uber One",
+      "aliases": [
+        "uber",
+        "uber one",
+        "taxi"
+      ],
+      "issuer": "Uber",
+      "billSubtype": "other",
+      "domain": "uber.com"
+    },
+    {
+      "id": "bill-grab",
+      "name": "Grab / GrabUnlimited",
+      "aliases": [
+        "grab",
+        "grabunlimited",
+        "taxi"
+      ],
+      "issuer": "Grab",
+      "billSubtype": "other",
+      "domain": "grab.com"
+    },
+    {
+      "id": "bill-airbnb",
+      "name": "Airbnb",
+      "aliases": [
+        "airbnb",
+        "民宿",
+        "住宿"
+      ],
+      "issuer": "Airbnb",
+      "billSubtype": "rent",
+      "domain": "airbnb.com"
+    },
+    {
+      "id": "bill-wework",
+      "name": "WeWork / 共享辦公室",
+      "aliases": [
+        "wework",
+        "coworking",
+        "共享辦公"
+      ],
+      "issuer": "WeWork",
+      "billSubtype": "rent",
+      "domain": "wework.com"
+    },
+    {
+      "id": "bill-o2-uk",
+      "name": "O2 UK",
+      "aliases": [
+        "o2",
+        "uk",
+        "電信"
+      ],
+      "issuer": "Telefónica",
+      "billSubtype": "esim",
+      "domain": "o2.co.uk"
+    },
+    {
+      "id": "bill-three-uk",
+      "name": "Three UK",
+      "aliases": [
+        "three",
+        "3",
+        "uk",
+        "電信"
+      ],
+      "issuer": "Three",
+      "billSubtype": "esim",
+      "domain": "three.co.uk"
+    },
+    {
+      "id": "bill-sky-mobile",
+      "name": "Sky Mobile / Broadband",
+      "aliases": [
+        "sky",
+        "uk",
+        "寬頻"
+      ],
+      "issuer": "Sky",
+      "billSubtype": "internet",
+      "domain": "sky.com"
+    },
+    {
+      "id": "bill-virgin-media",
+      "name": "Virgin Media",
+      "aliases": [
+        "virgin media",
+        "uk",
+        "寬頻"
+      ],
+      "issuer": "Virgin Media",
+      "billSubtype": "internet",
+      "domain": "virginmedia.com"
+    },
+    {
+      "id": "bill-cox",
+      "name": "Cox Communications",
+      "aliases": [
+        "cox",
+        "us",
+        "寬頻"
+      ],
+      "issuer": "Cox",
+      "billSubtype": "internet",
+      "domain": "cox.com"
+    },
+    {
+      "id": "bill-centurylink",
+      "name": "CenturyLink / Lumen",
+      "aliases": [
+        "centurylink",
+        "lumen",
+        "us",
+        "寬頻"
+      ],
+      "issuer": "Lumen",
+      "billSubtype": "internet",
+      "domain": "lumen.com"
+    },
+    {
+      "id": "bill-frontier",
+      "name": "Frontier Communications",
+      "aliases": [
+        "frontier",
+        "us",
+        "寬頻"
+      ],
+      "issuer": "Frontier",
+      "billSubtype": "internet",
+      "domain": "frontier.com"
+    },
+    {
+      "id": "bill-optus",
+      "name": "Optus",
+      "aliases": [
+        "optus",
+        "au",
+        "電信"
+      ],
+      "issuer": "Optus",
+      "billSubtype": "esim",
+      "domain": "optus.com.au"
+    },
+    {
+      "id": "bill-vodafone-au",
+      "name": "Vodafone Australia",
+      "aliases": [
+        "vodafone",
+        "au",
+        "電信"
+      ],
+      "issuer": "Vodafone",
+      "billSubtype": "esim",
+      "domain": "www.vodafone.com.au"
+    },
+    {
+      "id": "bill-spark-nz",
+      "name": "Spark NZ",
+      "aliases": [
+        "spark",
+        "nz",
+        "電信"
+      ],
+      "issuer": "Spark",
+      "billSubtype": "esim",
+      "domain": "spark.co.nz"
+    },
+    {
+      "id": "bill-bell-ca",
+      "name": "Bell Canada",
+      "aliases": [
+        "bell",
+        "ca",
+        "電信"
+      ],
+      "issuer": "Bell",
+      "billSubtype": "esim",
+      "domain": "bell.ca"
+    },
+    {
+      "id": "bill-telus",
+      "name": "TELUS",
+      "aliases": [
+        "telus",
+        "ca",
+        "電信"
+      ],
+      "issuer": "TELUS",
+      "billSubtype": "esim",
+      "domain": "telus.com"
+    },
+    {
+      "id": "bill-softbank",
+      "name": "SoftBank",
+      "aliases": [
+        "softbank",
+        "jp",
+        "電信"
+      ],
+      "issuer": "SoftBank",
+      "billSubtype": "esim",
+      "domain": "softbank.jp"
+    },
+    {
+      "id": "bill-au-kddi",
+      "name": "au / KDDI",
+      "aliases": [
+        "au",
+        "kddi",
+        "jp",
+        "電信"
+      ],
+      "issuer": "KDDI",
+      "billSubtype": "esim",
+      "domain": "au.com"
+    },
+    {
+      "id": "bill-ntt-east",
+      "name": "NTT 東日本 / 光 Flets",
+      "aliases": [
+        "ntt",
+        "flets",
+        "jp",
+        "寬頻"
+      ],
+      "issuer": "NTT",
+      "billSubtype": "internet",
+      "domain": "web116.jp"
+    },
+    {
+      "id": "bill-kt",
+      "name": "KT (Korea Telecom)",
+      "aliases": [
+        "kt",
+        "korea",
+        "韓國",
+        "電信"
+      ],
+      "issuer": "KT",
+      "billSubtype": "esim",
+      "domain": "kt.com"
+    },
+    {
+      "id": "bill-lgu",
+      "name": "LG U+",
+      "aliases": [
+        "lg u+",
+        "lguplus",
+        "korea",
+        "韓國",
+        "電信"
+      ],
+      "issuer": "LG U+",
+      "billSubtype": "esim",
+      "domain": "lguplus.com"
+    },
+    {
+      "id": "bill-dtac",
+      "name": "AIS / dtac / True (泰國)",
+      "aliases": [
+        "ais",
+        "dtac",
+        "true",
+        "thai",
+        "泰國",
+        "電信"
+      ],
+      "issuer": "AIS",
+      "billSubtype": "esim",
+      "domain": "ais.th"
+    },
+    {
+      "id": "bill-maxis",
+      "name": "Maxis / CelcomDigi (馬來西亞)",
+      "aliases": [
+        "maxis",
+        "celcom",
+        "digi",
+        "malaysia",
+        "馬來西亞",
+        "電信"
+      ],
+      "issuer": "Maxis",
+      "billSubtype": "esim",
+      "domain": "maxis.com.my"
+    },
+    {
+      "id": "bill-m1",
+      "name": "M1 (新加坡)",
+      "aliases": [
+        "m1",
+        "singapore",
+        "新加坡",
+        "電信"
+      ],
+      "issuer": "M1",
+      "billSubtype": "esim",
+      "domain": "m1.com.sg"
+    },
+    {
+      "id": "bill-china-mobile",
+      "name": "中國移動 China Mobile",
+      "aliases": [
+        "china mobile",
+        "中國移動",
+        "內地",
+        "電信"
+      ],
+      "issuer": "China Mobile",
+      "billSubtype": "esim",
+      "domain": "10086.cn"
+    },
+    {
+      "id": "bill-china-unicom",
+      "name": "中國聯通 China Unicom",
+      "aliases": [
+        "china unicom",
+        "中國聯通",
+        "內地",
+        "電信"
+      ],
+      "issuer": "China Unicom",
+      "billSubtype": "esim",
+      "domain": "www.10010.com"
+    },
+    {
+      "id": "bill-china-telecom",
+      "name": "中國電信 China Telecom",
+      "aliases": [
+        "china telecom",
+        "中國電信",
+        "內地",
+        "電信"
+      ],
+      "issuer": "China Telecom",
+      "billSubtype": "esim",
+      "domain": "www.189.cn"
+    },
+    {
+      "id": "bill-eon",
+      "name": "E.ON",
+      "aliases": [
+        "eon",
+        "energy",
+        "uk",
+        "de",
+        "電費"
+      ],
+      "issuer": "E.ON",
+      "billSubtype": "electricity",
+      "domain": "eon.com"
+    },
+    {
+      "id": "bill-ovo-energy",
+      "name": "OVO Energy (原 SSE 零售)",
+      "aliases": [
+        "ovo",
+        "sse",
+        "energy",
+        "uk",
+        "電費"
+      ],
+      "issuer": "OVO",
+      "billSubtype": "electricity",
+      "domain": "ovoenergy.com"
+    },
+    {
+      "id": "bill-scottish-power",
+      "name": "ScottishPower",
+      "aliases": [
+        "scottishpower",
+        "uk",
+        "電費"
+      ],
+      "issuer": "ScottishPower",
+      "billSubtype": "electricity",
+      "domain": "scottishpower.co.uk"
+    },
+    {
+      "id": "bill-duke-energy",
+      "name": "Duke Energy",
+      "aliases": [
+        "duke",
+        "us",
+        "電費"
+      ],
+      "issuer": "Duke Energy",
+      "billSubtype": "electricity",
+      "domain": "duke-energy.com"
+    },
+    {
+      "id": "bill-dominion",
+      "name": "Dominion Energy",
+      "aliases": [
+        "dominion",
+        "us",
+        "電費"
+      ],
+      "issuer": "Dominion",
+      "billSubtype": "electricity",
+      "domain": "dominionenergy.com"
+    },
+    {
+      "id": "bill-sce",
+      "name": "Southern California Edison",
+      "aliases": [
+        "sce",
+        "edison",
+        "us",
+        "電費"
+      ],
+      "issuer": "SCE",
+      "billSubtype": "electricity",
+      "domain": "sce.com"
+    },
+    {
+      "id": "bill-fpl",
+      "name": "Florida Power & Light",
+      "aliases": [
+        "fpl",
+        "florida",
+        "us",
+        "電費"
+      ],
+      "issuer": "FPL",
+      "billSubtype": "electricity",
+      "domain": "fpl.com"
+    },
+    {
+      "id": "bill-agl",
+      "name": "AGL Energy",
+      "aliases": [
+        "agl",
+        "au",
+        "電費"
+      ],
+      "issuer": "AGL",
+      "billSubtype": "electricity",
+      "domain": "agl.com.au"
+    },
+    {
+      "id": "bill-kansai-elec",
+      "name": "關西電力 Kansai Electric",
+      "aliases": [
+        "kansai",
+        "jp",
+        "電費"
+      ],
+      "issuer": "Kansai Electric",
+      "billSubtype": "electricity",
+      "domain": "www.kepco.co.jp"
+    },
+    {
+      "id": "bill-osaka-gas",
+      "name": "大阪燈 Osaka Gas",
+      "aliases": [
+        "osaka gas",
+        "jp",
+        "煤氣"
+      ],
+      "issuer": "Osaka Gas",
+      "billSubtype": "gas",
+      "domain": "www.osakagas.co.jp"
+    },
+    {
+      "id": "bill-kepco-kr",
+      "name": "한전 KEPCO",
+      "aliases": [
+        "kepco",
+        "korea",
+        "韓國",
+        "電費"
+      ],
+      "issuer": "KEPCO",
+      "billSubtype": "electricity",
+      "domain": "www.kepco.co.kr"
+    },
+    {
+      "id": "bill-tnb",
+      "name": "Tenaga Nasional (TNB)",
+      "aliases": [
+        "tnb",
+        "malaysia",
+        "馬來西亞",
+        "電費"
+      ],
+      "issuer": "TNB",
+      "billSubtype": "electricity",
+      "domain": "www.tnb.com.my"
+    },
+    {
+      "id": "bill-state-grid",
+      "name": "國家電網 State Grid",
+      "aliases": [
+        "state grid",
+        "國家電網",
+        "內地",
+        "電費"
+      ],
+      "issuer": "State Grid",
+      "billSubtype": "electricity",
+      "domain": "www.sgcc.com.cn"
+    },
+    {
+      "id": "bill-allianz-global",
+      "name": "Allianz 安聯保險",
+      "aliases": [
+        "allianz",
+        "安聯",
+        "保險"
+      ],
+      "issuer": "Allianz",
+      "billSubtype": "insurance",
+      "domain": "allianz.com"
+    },
+    {
+      "id": "bill-axa-global",
+      "name": "AXA 安盛保險",
+      "aliases": [
+        "axa",
+        "安盛",
+        "保險"
+      ],
+      "issuer": "AXA",
+      "billSubtype": "insurance",
+      "domain": "axa.com"
+    },
+    {
+      "id": "bill-cigna",
+      "name": "Cigna 信諾",
+      "aliases": [
+        "cigna",
+        "信諾",
+        "醫療",
+        "保險"
+      ],
+      "issuer": "Cigna",
+      "billSubtype": "insurance",
+      "domain": "cigna.com"
+    },
+    {
+      "id": "bill-aetna",
+      "name": "Aetna",
+      "aliases": [
+        "aetna",
+        "us",
+        "醫療",
+        "保險"
+      ],
+      "issuer": "Aetna",
+      "billSubtype": "insurance",
+      "domain": "aetna.com"
+    },
+    {
+      "id": "bill-uhc",
+      "name": "UnitedHealthcare",
+      "aliases": [
+        "unitedhealthcare",
+        "uhc",
+        "us",
+        "醫療",
+        "保險"
+      ],
+      "issuer": "UnitedHealth",
+      "billSubtype": "insurance",
+      "domain": "uhc.com"
+    },
+    {
+      "id": "bill-progressive",
+      "name": "Progressive Insurance",
+      "aliases": [
+        "progressive",
+        "us",
+        "車險"
+      ],
+      "issuer": "Progressive",
+      "billSubtype": "insurance",
+      "domain": "progressive.com"
+    },
+    {
+      "id": "bill-allstate",
+      "name": "Allstate",
+      "aliases": [
+        "allstate",
+        "us",
+        "車險"
+      ],
+      "issuer": "Allstate",
+      "billSubtype": "insurance",
+      "domain": "www.allstate.com"
+    },
+    {
+      "id": "bill-aviva",
+      "name": "Aviva",
+      "aliases": [
+        "aviva",
+        "uk",
+        "保險"
+      ],
+      "issuer": "Aviva",
+      "billSubtype": "insurance",
+      "domain": "aviva.co.uk"
+    },
+    {
+      "id": "bill-admiral",
+      "name": "Admiral Insurance",
+      "aliases": [
+        "admiral",
+        "uk",
+        "車險"
+      ],
+      "issuer": "Admiral",
+      "billSubtype": "insurance",
+      "domain": "admiral.com"
+    },
+    {
+      "id": "bill-lemonade",
+      "name": "Lemonade",
+      "aliases": [
+        "lemonade",
+        "us",
+        "保險"
+      ],
+      "issuer": "Lemonade",
+      "billSubtype": "insurance",
+      "domain": "lemonade.com"
+    },
+    {
+      "id": "bill-sunlife",
+      "name": "Sun Life 永明金融",
+      "aliases": [
+        "sun life",
+        "永明",
+        "保險"
+      ],
+      "issuer": "Sun Life",
+      "billSubtype": "insurance",
+      "domain": "sunlife.com"
+    },
+    {
+      "id": "bill-zurich-global",
+      "name": "Zurich Insurance Group",
+      "aliases": [
+        "zurich",
+        "蘇黎世",
+        "保險"
+      ],
+      "issuer": "Zurich",
+      "billSubtype": "insurance",
+      "domain": "www.zurich.com"
+    },
+    {
+      "id": "bill-generali-global",
+      "name": "Generali 忠利",
+      "aliases": [
+        "generali",
+        "忠利",
+        "保險"
+      ],
+      "issuer": "Generali",
+      "billSubtype": "insurance",
+      "domain": "generali.com"
+    },
+    {
+      "id": "bill-msig",
+      "name": "MSIG 三井住友海上 (香港)",
+      "aliases": [
+        "msig",
+        "三井住友",
+        "保險"
+      ],
+      "issuer": "MSIG",
+      "billSubtype": "insurance",
+      "domain": "msig.com.hk"
+    },
+    {
+      "id": "bill-tokiomarine",
+      "name": "Tokio Marine 東京海上",
+      "aliases": [
+        "tokio marine",
+        "東京海上",
+        "保險"
+      ],
+      "issuer": "Tokio Marine",
+      "billSubtype": "insurance",
+      "domain": "tokiomarine.com"
+    },
+    {
+      "id": "bill-pingan",
+      "name": "中國平安 Ping An",
+      "aliases": [
+        "ping an",
+        "平安",
+        "內地",
+        "保險"
+      ],
+      "issuer": "Ping An",
+      "billSubtype": "insurance",
+      "domain": "pingan.com"
+    },
+    {
+      "id": "bill-cpic",
+      "name": "中國太保 CPIC",
+      "aliases": [
+        "cpic",
+        "太保",
+        "內地",
+        "保險"
+      ],
+      "issuer": "CPIC",
+      "billSubtype": "insurance",
+      "domain": "cpic.com.cn"
+    },
+    {
+      "id": "bill-irs",
+      "name": "IRS 美國國稅局",
+      "aliases": [
+        "irs",
+        "tax",
+        "us",
+        "稅務"
+      ],
+      "issuer": "IRS",
+      "billSubtype": "tax",
+      "domain": "www.irs.gov"
+    },
+    {
+      "id": "bill-hmrc",
+      "name": "HMRC 英國稅務海關",
+      "aliases": [
+        "hmrc",
+        "tax",
+        "uk",
+        "稅務"
+      ],
+      "issuer": "HMRC",
+      "billSubtype": "tax",
+      "domain": "gov.uk"
+    },
+    {
+      "id": "bill-cra",
+      "name": "CRA 加拿大稅務局",
+      "aliases": [
+        "cra",
+        "tax",
+        "ca",
+        "稅務"
+      ],
+      "issuer": "CRA",
+      "billSubtype": "tax",
+      "domain": "canada.ca"
+    },
+    {
+      "id": "bill-ato",
+      "name": "ATO 澳洲稅務局",
+      "aliases": [
+        "ato",
+        "tax",
+        "au",
+        "稅務"
+      ],
+      "issuer": "ATO",
+      "billSubtype": "tax",
+      "domain": "ato.gov.au"
+    },
+    {
+      "id": "bill-nta",
+      "name": "國税庁 NTA (日本)",
+      "aliases": [
+        "nta",
+        "tax",
+        "jp",
+        "稅務",
+        "日本"
+      ],
+      "issuer": "NTA",
+      "billSubtype": "tax",
+      "domain": "www.nta.go.jp"
+    },
+    {
+      "id": "bill-iras",
+      "name": "IRAS 新加坡稅務局",
+      "aliases": [
+        "iras",
+        "tax",
+        "singapore",
+        "稅務",
+        "新加坡"
+      ],
+      "issuer": "IRAS",
+      "billSubtype": "tax",
+      "domain": "iras.gov.sg"
+    },
+    {
+      "id": "bill-twtax",
+      "name": "財政部電子申報 (台灣綜所稅)",
+      "aliases": [
+        "tw tax",
+        "綜所稅",
+        "稅務",
+        "台灣"
+      ],
+      "issuer": "MOF",
+      "billSubtype": "tax",
+      "domain": "tax.nat.gov.tw"
+    },
+    {
+      "id": "bill-sat-cn",
+      "name": "國家稅務總局 (內地個稅)",
+      "aliases": [
+        "sat",
+        "個稅",
+        "稅務",
+        "內地"
+      ],
+      "issuer": "STA",
+      "billSubtype": "tax",
+      "domain": "chinatax.gov.cn"
+    },
+    {
+      "id": "bill-wellsfargo-mtg",
+      "name": "Wells Fargo 房貸",
+      "aliases": [
+        "wells fargo",
+        "mortgage",
+        "房貸",
+        "us"
+      ],
+      "issuer": "Wells Fargo",
+      "billSubtype": "rent",
+      "domain": "wellsfargo.com"
+    },
+    {
+      "id": "bill-chase-mtg",
+      "name": "Chase 房貸 / 車貸",
+      "aliases": [
+        "chase",
+        "mortgage",
+        "房貸",
+        "us"
+      ],
+      "issuer": "Chase",
+      "billSubtype": "rent",
+      "domain": "chase.com"
+    },
+    {
+      "id": "bill-sallie-mae",
+      "name": "Sallie Mae / Student Loan",
+      "aliases": [
+        "student loan",
+        "學貸",
+        "us"
+      ],
+      "issuer": "Sallie Mae",
+      "billSubtype": "other",
+      "domain": "salliemae.com"
+    },
+    {
+      "id": "bill-nelnet",
+      "name": "Nelnet / Federal Student Aid",
+      "aliases": [
+        "nelnet",
+        "student loan",
+        "學貸",
+        "us"
+      ],
+      "issuer": "Nelnet",
+      "billSubtype": "other",
+      "domain": "nelnet.com"
+    },
+    {
+      "id": "bill-zillow",
+      "name": "Zillow Rentals",
+      "aliases": [
+        "zillow",
+        "rent",
+        "租金",
+        "us"
+      ],
+      "issuer": "Zillow",
+      "billSubtype": "rent",
+      "domain": "zillow.com"
+    },
+    {
+      "id": "bill-rightmove",
+      "name": "Rightmove",
+      "aliases": [
+        "rightmove",
+        "rent",
+        "租金",
+        "uk"
+      ],
+      "issuer": "Rightmove",
+      "billSubtype": "rent",
+      "domain": "rightmove.co.uk"
+    },
+    {
+      "id": "bill-suumo",
+      "name": "SUUMO / 日本租屋",
+      "aliases": [
+        "suumo",
+        "rent",
+        "租金",
+        "jp"
+      ],
+      "issuer": "SUUMO",
+      "billSubtype": "rent",
+      "domain": "suumo.jp",
+      "logo": "logos/bill-suumo.png"
+    },
+    {
+      "id": "bill-591",
+      "name": "591 租屋網",
+      "aliases": [
+        "591",
+        "rent",
+        "租金",
+        "台灣"
+      ],
+      "issuer": "591",
+      "billSubtype": "rent",
+      "domain": "591.com.tw"
+    },
+    {
+      "id": "bill-28hse",
+      "name": "28Hse / 中原地產租約",
+      "aliases": [
+        "28hse",
+        "centaline",
+        "中原",
+        "租金",
+        "香港"
+      ],
+      "issuer": "28Hse",
+      "billSubtype": "rent",
+      "domain": "28hse.com"
+    },
+    {
+      "id": "bill-oyster-tfl",
+      "name": "TfL Oyster / 倫敦交通",
+      "aliases": [
+        "tfl",
+        "oyster",
+        "london",
+        "倫敦",
+        "交通"
+      ],
+      "issuer": "TfL",
+      "billSubtype": "other",
+      "domain": "tfl.gov.uk"
+    },
+    {
+      "id": "bill-mta-nyc",
+      "name": "MTA OMNY (紐約地鐵)",
+      "aliases": [
+        "mta",
+        "omny",
+        "nyc",
+        "紐約",
+        "交通"
+      ],
+      "issuer": "MTA",
+      "billSubtype": "other",
+      "domain": "mta.info"
+    },
+    {
+      "id": "bill-suica",
+      "name": "Suica / PASMO 月票",
+      "aliases": [
+        "suica",
+        "pasmo",
+        "jp",
+        "日本",
+        "交通"
+      ],
+      "issuer": "JR East",
+      "billSubtype": "other",
+      "domain": "www.jreast.co.jp"
+    },
+    {
+      "id": "bill-tmoney",
+      "name": "T-money (韓國交通卡)",
+      "aliases": [
+        "t-money",
+        "tmoney",
+        "korea",
+        "韓國",
+        "交通"
+      ],
+      "issuer": "T-money",
+      "billSubtype": "other",
+      "domain": "tmoney.co.kr"
+    },
+    {
+      "id": "bill-ezlink",
+      "name": "EZ-Link (新加坡)",
+      "aliases": [
+        "ez-link",
+        "ezlink",
+        "singapore",
+        "新加坡",
+        "交通"
+      ],
+      "issuer": "EZ-Link",
+      "billSubtype": "other",
+      "domain": "ezlink.simplygo.com.sg"
+    },
+    {
+      "id": "bill-easycard",
+      "name": "悠遊卡 EasyCard",
+      "aliases": [
+        "easycard",
+        "悠遊卡",
+        "台灣",
+        "交通"
+      ],
+      "issuer": "EasyCard",
+      "billSubtype": "other",
+      "domain": "easycard.com.tw",
+      "logo": "logos/bill-easycard.png"
+    },
+    {
+      "id": "bill-eurostar",
+      "name": "Eurostar",
+      "aliases": [
+        "eurostar",
+        "train",
+        "歐洲",
+        "火車"
+      ],
+      "issuer": "Eurostar",
+      "billSubtype": "other",
+      "domain": "eurostar.com"
+    },
+    {
+      "id": "bill-jr-pass",
+      "name": "JR 東日本 / JR Pass",
+      "aliases": [
+        "jr",
+        "jr pass",
+        "日本",
+        "火車"
+      ],
+      "issuer": "JR",
+      "billSubtype": "other",
+      "domain": "japanrailpass.net"
+    },
+    {
+      "id": "bill-china-railway",
+      "name": "12306 中國鐵路",
+      "aliases": [
+        "12306",
+        "高鐵",
+        "內地",
+        "火車"
+      ],
+      "issuer": "China Railway",
+      "billSubtype": "other",
+      "domain": "12306.cn"
     }
   ],
   "subscriptions": [
@@ -5822,7 +11346,7 @@
       "id": "sub-keeta",
       "name": "Keeta 會員",
       "issuer": "Keeta",
-      "domain": "mykeeta.com",
+      "domain": "www.mykeeta.com",
       "subSubtype": "saas",
       "brandColor": "#eab308",
       "logo": "logos/sub-keeta.png"
@@ -5997,6 +11521,2577 @@
       "subSubtype": "vpn",
       "brandColor": "#eab308",
       "logo": "logos/sub-cyberghost.png"
+    },
+    {
+      "id": "sub-hktvmall-vip",
+      "name": "HKTVmall VIP 會籍",
+      "aliases": [
+        "hktvmall",
+        "vip",
+        "網購",
+        "香港"
+      ],
+      "issuer": "HKTVmall",
+      "subSubtype": "saas",
+      "domain": "hktvmall.com"
+    },
+    {
+      "id": "sub-pandapro",
+      "name": "foodpanda pandapro",
+      "aliases": [
+        "foodpanda",
+        "pandapro",
+        "外賣",
+        "香港",
+        "台灣"
+      ],
+      "issuer": "foodpanda",
+      "subSubtype": "saas",
+      "domain": "foodpanda.hk"
+    },
+    {
+      "id": "sub-costco-tw",
+      "name": "Costco 好市多會籍",
+      "aliases": [
+        "costco",
+        "好市多",
+        "會員",
+        "台灣"
+      ],
+      "issuer": "Costco",
+      "subSubtype": "saas",
+      "domain": "costco.com.tw"
+    },
+    {
+      "id": "sub-office365",
+      "name": "Microsoft 365 (Office 365)",
+      "aliases": [
+        "office 365",
+        "microsoft 365",
+        "m365",
+        "office",
+        "微軟"
+      ],
+      "issuer": "Microsoft",
+      "subSubtype": "saas",
+      "domain": "microsoft.com"
+    },
+    {
+      "id": "sub-google-workspace",
+      "name": "Google Workspace",
+      "aliases": [
+        "google workspace",
+        "gsuite",
+        "google",
+        "gmail"
+      ],
+      "issuer": "Google",
+      "subSubtype": "saas",
+      "domain": "workspace.google.com"
+    },
+    {
+      "id": "sub-adobe-cc",
+      "name": "Adobe Creative Cloud",
+      "aliases": [
+        "adobe",
+        "photoshop",
+        "creative cloud",
+        "cc"
+      ],
+      "issuer": "Adobe",
+      "subSubtype": "saas",
+      "domain": "adobe.com"
+    },
+    {
+      "id": "sub-github-copilot",
+      "name": "GitHub Copilot / Pro",
+      "aliases": [
+        "github",
+        "copilot",
+        "ai",
+        "dev"
+      ],
+      "issuer": "GitHub",
+      "subSubtype": "ai",
+      "domain": "github.com"
+    },
+    {
+      "id": "sub-linkedin-prem",
+      "name": "LinkedIn Premium",
+      "aliases": [
+        "linkedin",
+        "career",
+        "領英"
+      ],
+      "issuer": "LinkedIn",
+      "subSubtype": "saas",
+      "domain": "linkedin.com"
+    },
+    {
+      "id": "sub-xbox-gamepass",
+      "name": "Xbox Game Pass",
+      "aliases": [
+        "xbox",
+        "game pass",
+        "microsoft",
+        "遊戲"
+      ],
+      "issuer": "Microsoft",
+      "subSubtype": "media",
+      "domain": "xbox.com"
+    },
+    {
+      "id": "sub-ps-plus",
+      "name": "PlayStation Plus",
+      "aliases": [
+        "ps plus",
+        "playstation",
+        "sony",
+        "遊戲"
+      ],
+      "issuer": "Sony",
+      "subSubtype": "media",
+      "domain": "playstation.com"
+    },
+    {
+      "id": "sub-nintendo-online",
+      "name": "Nintendo Switch Online",
+      "aliases": [
+        "nintendo",
+        "switch online",
+        "任天堂"
+      ],
+      "issuer": "Nintendo",
+      "subSubtype": "media",
+      "domain": "nintendo.com"
+    },
+    {
+      "id": "sub-poe",
+      "name": "Poe (Quora AI)",
+      "aliases": [
+        "poe",
+        "ai",
+        "chatbot"
+      ],
+      "issuer": "Quora",
+      "subSubtype": "ai",
+      "domain": "poe.com"
+    },
+    {
+      "id": "sub-runway",
+      "name": "Runway ML",
+      "aliases": [
+        "runway",
+        "ai",
+        "video"
+      ],
+      "issuer": "Runway",
+      "subSubtype": "ai",
+      "domain": "runwayml.com"
+    },
+    {
+      "id": "sub-replit",
+      "name": "Replit Core",
+      "aliases": [
+        "replit",
+        "ai",
+        "ide"
+      ],
+      "issuer": "Replit",
+      "subSubtype": "ai",
+      "domain": "replit.com"
+    },
+    {
+      "id": "sub-jetbrains",
+      "name": "JetBrains All Products",
+      "aliases": [
+        "jetbrains",
+        "intellij",
+        "pycharm",
+        "webstorm",
+        "ide"
+      ],
+      "issuer": "JetBrains",
+      "subSubtype": "saas",
+      "domain": "jetbrains.com"
+    },
+    {
+      "id": "sub-netlify",
+      "name": "Netlify Pro",
+      "aliases": [
+        "netlify",
+        "hosting",
+        "cloud"
+      ],
+      "issuer": "Netlify",
+      "subSubtype": "cloud",
+      "domain": "netlify.com"
+    },
+    {
+      "id": "sub-render",
+      "name": "Render",
+      "aliases": [
+        "render",
+        "hosting",
+        "cloud"
+      ],
+      "issuer": "Render",
+      "subSubtype": "cloud",
+      "domain": "render.com"
+    },
+    {
+      "id": "sub-railway",
+      "name": "Railway",
+      "aliases": [
+        "railway",
+        "hosting",
+        "cloud"
+      ],
+      "issuer": "Railway",
+      "subSubtype": "cloud",
+      "domain": "railway.com"
+    },
+    {
+      "id": "sub-flyio",
+      "name": "Fly.io",
+      "aliases": [
+        "fly.io",
+        "hosting",
+        "cloud"
+      ],
+      "issuer": "Fly.io",
+      "subSubtype": "cloud",
+      "domain": "fly.io"
+    },
+    {
+      "id": "sub-mongodb",
+      "name": "MongoDB Atlas",
+      "aliases": [
+        "mongodb",
+        "atlas",
+        "database",
+        "cloud"
+      ],
+      "issuer": "MongoDB",
+      "subSubtype": "cloud",
+      "domain": "mongodb.com"
+    },
+    {
+      "id": "sub-sentry",
+      "name": "Sentry",
+      "aliases": [
+        "sentry",
+        "monitoring",
+        "saas"
+      ],
+      "issuer": "Sentry",
+      "subSubtype": "saas",
+      "domain": "sentry.io"
+    },
+    {
+      "id": "sub-postman",
+      "name": "Postman",
+      "aliases": [
+        "postman",
+        "api",
+        "saas"
+      ],
+      "issuer": "Postman",
+      "subSubtype": "saas",
+      "domain": "postman.com"
+    },
+    {
+      "id": "sub-obsidian",
+      "name": "Obsidian Sync / Publish",
+      "aliases": [
+        "obsidian",
+        "notes",
+        "markdown"
+      ],
+      "issuer": "Obsidian",
+      "subSubtype": "saas",
+      "domain": "obsidian.md"
+    },
+    {
+      "id": "sub-evernote",
+      "name": "Evernote",
+      "aliases": [
+        "evernote",
+        "notes",
+        "筆記"
+      ],
+      "issuer": "Evernote",
+      "subSubtype": "saas",
+      "domain": "evernote.com"
+    },
+    {
+      "id": "sub-todoist",
+      "name": "Todoist Pro",
+      "aliases": [
+        "todoist",
+        "tasks",
+        "todo"
+      ],
+      "issuer": "Doist",
+      "subSubtype": "saas",
+      "domain": "todoist.com"
+    },
+    {
+      "id": "sub-loom",
+      "name": "Loom",
+      "aliases": [
+        "loom",
+        "video",
+        "screen"
+      ],
+      "issuer": "Atlassian",
+      "subSubtype": "saas",
+      "domain": "loom.com"
+    },
+    {
+      "id": "sub-miro",
+      "name": "Miro",
+      "aliases": [
+        "miro",
+        "whiteboard",
+        "saas"
+      ],
+      "issuer": "Miro",
+      "subSubtype": "saas",
+      "domain": "miro.com"
+    },
+    {
+      "id": "sub-asana",
+      "name": "Asana",
+      "aliases": [
+        "asana",
+        "project",
+        "saas"
+      ],
+      "issuer": "Asana",
+      "subSubtype": "saas",
+      "domain": "asana.com"
+    },
+    {
+      "id": "sub-monday",
+      "name": "monday.com",
+      "aliases": [
+        "monday",
+        "project",
+        "saas"
+      ],
+      "issuer": "monday.com",
+      "subSubtype": "saas",
+      "domain": "monday.com"
+    },
+    {
+      "id": "sub-clickup",
+      "name": "ClickUp",
+      "aliases": [
+        "clickup",
+        "project",
+        "saas"
+      ],
+      "issuer": "ClickUp",
+      "subSubtype": "saas",
+      "domain": "clickup.com"
+    },
+    {
+      "id": "sub-airtable",
+      "name": "Airtable",
+      "aliases": [
+        "airtable",
+        "database",
+        "saas"
+      ],
+      "issuer": "Airtable",
+      "subSubtype": "saas",
+      "domain": "airtable.com"
+    },
+    {
+      "id": "sub-framer",
+      "name": "Framer",
+      "aliases": [
+        "framer",
+        "web",
+        "design"
+      ],
+      "issuer": "Framer",
+      "subSubtype": "saas",
+      "domain": "framer.com"
+    },
+    {
+      "id": "sub-webflow",
+      "name": "Webflow",
+      "aliases": [
+        "webflow",
+        "web",
+        "design"
+      ],
+      "issuer": "Webflow",
+      "subSubtype": "saas",
+      "domain": "webflow.com"
+    },
+    {
+      "id": "sub-envato",
+      "name": "Envato Elements",
+      "aliases": [
+        "envato",
+        "elements",
+        "design",
+        "assets"
+      ],
+      "issuer": "Envato",
+      "subSubtype": "saas",
+      "domain": "elements.envato.com"
+    },
+    {
+      "id": "sub-bitwarden",
+      "name": "Bitwarden Premium",
+      "aliases": [
+        "bitwarden",
+        "password",
+        "security"
+      ],
+      "issuer": "Bitwarden",
+      "subSubtype": "saas",
+      "domain": "bitwarden.com"
+    },
+    {
+      "id": "sub-proton-unlimited",
+      "name": "Proton Unlimited (Mail / VPN)",
+      "aliases": [
+        "proton",
+        "protonmail",
+        "protonvpn",
+        "vpn"
+      ],
+      "issuer": "Proton",
+      "subSubtype": "vpn",
+      "domain": "proton.me"
+    },
+    {
+      "id": "sub-pia",
+      "name": "Private Internet Access (PIA)",
+      "aliases": [
+        "pia",
+        "vpn"
+      ],
+      "issuer": "PIA",
+      "subSubtype": "vpn",
+      "domain": "privateinternetaccess.com"
+    },
+    {
+      "id": "sub-norton",
+      "name": "Norton 360",
+      "aliases": [
+        "norton",
+        "antivirus",
+        "security"
+      ],
+      "issuer": "Norton",
+      "subSubtype": "saas",
+      "domain": "norton.com"
+    },
+    {
+      "id": "sub-bitdefender",
+      "name": "Bitdefender",
+      "aliases": [
+        "bitdefender",
+        "antivirus",
+        "security"
+      ],
+      "issuer": "Bitdefender",
+      "subSubtype": "saas",
+      "domain": "bitdefender.com"
+    },
+    {
+      "id": "sub-patreon",
+      "name": "Patreon",
+      "aliases": [
+        "patreon",
+        "creator",
+        "贊助"
+      ],
+      "issuer": "Patreon",
+      "subSubtype": "media",
+      "domain": "patreon.com"
+    },
+    {
+      "id": "sub-substack",
+      "name": "Substack",
+      "aliases": [
+        "substack",
+        "newsletter",
+        "閱讀"
+      ],
+      "issuer": "Substack",
+      "subSubtype": "media",
+      "domain": "substack.com"
+    },
+    {
+      "id": "sub-medium",
+      "name": "Medium Membership",
+      "aliases": [
+        "medium",
+        "reading",
+        "文章"
+      ],
+      "issuer": "Medium",
+      "subSubtype": "media",
+      "domain": "medium.com"
+    },
+    {
+      "id": "sub-kindle",
+      "name": "Kindle+",
+      "aliases": [
+        "kindle",
+        "amazon",
+        "ebook",
+        "電子書"
+      ],
+      "issuer": "Amazon",
+      "subSubtype": "media",
+      "domain": "amazon.com"
+    },
+    {
+      "id": "sub-ft",
+      "name": "Financial Times (FT)",
+      "aliases": [
+        "financial times",
+        "ft",
+        "金融時報",
+        "新聞"
+      ],
+      "issuer": "FT",
+      "subSubtype": "media",
+      "domain": "ft.com"
+    },
+    {
+      "id": "sub-economist",
+      "name": "The Economist",
+      "aliases": [
+        "economist",
+        "經濟學人",
+        "新聞"
+      ],
+      "issuer": "The Economist",
+      "subSubtype": "media",
+      "domain": "economist.com"
+    },
+    {
+      "id": "sub-bloomberg",
+      "name": "Bloomberg",
+      "aliases": [
+        "bloomberg",
+        "彭博",
+        "財經"
+      ],
+      "issuer": "Bloomberg",
+      "subSubtype": "media",
+      "domain": "bloomberg.com"
+    },
+    {
+      "id": "sub-calm",
+      "name": "Calm",
+      "aliases": [
+        "calm",
+        "meditation",
+        "冥想"
+      ],
+      "issuer": "Calm",
+      "subSubtype": "saas",
+      "domain": "calm.com"
+    },
+    {
+      "id": "sub-headspace",
+      "name": "Headspace",
+      "aliases": [
+        "headspace",
+        "meditation",
+        "冥想"
+      ],
+      "issuer": "Headspace",
+      "subSubtype": "saas",
+      "domain": "headspace.com"
+    },
+    {
+      "id": "sub-amazon-prime-video",
+      "name": "Amazon Prime / Prime Video",
+      "aliases": [
+        "amazon prime",
+        "prime video",
+        "亞馬遜",
+        "streaming"
+      ],
+      "issuer": "Amazon",
+      "subSubtype": "media",
+      "domain": "primevideo.com"
+    },
+    {
+      "id": "sub-youtube-music",
+      "name": "YouTube Music",
+      "aliases": [
+        "youtube music",
+        "music",
+        "音樂"
+      ],
+      "issuer": "Google",
+      "subSubtype": "media",
+      "domain": "music.youtube.com"
+    },
+    {
+      "id": "sub-tidal",
+      "name": "TIDAL",
+      "aliases": [
+        "tidal",
+        "music",
+        "音樂"
+      ],
+      "issuer": "TIDAL",
+      "subSubtype": "media",
+      "domain": "tidal.com"
+    },
+    {
+      "id": "sub-deezer",
+      "name": "Deezer",
+      "aliases": [
+        "deezer",
+        "music",
+        "音樂"
+      ],
+      "issuer": "Deezer",
+      "subSubtype": "media",
+      "domain": "deezer.com"
+    },
+    {
+      "id": "sub-soundcloud",
+      "name": "SoundCloud Go",
+      "aliases": [
+        "soundcloud",
+        "music",
+        "音樂"
+      ],
+      "issuer": "SoundCloud",
+      "subSubtype": "media",
+      "domain": "soundcloud.com"
+    },
+    {
+      "id": "sub-appletv-mls",
+      "name": "DAZN",
+      "aliases": [
+        "dazn",
+        "sports",
+        "體育"
+      ],
+      "issuer": "DAZN",
+      "subSubtype": "media",
+      "domain": "dazn.com"
+    },
+    {
+      "id": "sub-sky",
+      "name": "Sky",
+      "aliases": [
+        "sky",
+        "sky go",
+        "uk",
+        "streaming"
+      ],
+      "issuer": "Sky",
+      "subSubtype": "media",
+      "domain": "sky.com"
+    },
+    {
+      "id": "sub-wetv",
+      "name": "WeTV 騰訊視頻",
+      "aliases": [
+        "wetv",
+        "tencent video",
+        "騰訊視頻",
+        "streaming"
+      ],
+      "issuer": "Tencent",
+      "subSubtype": "media",
+      "domain": "wetv.vip"
+    },
+    {
+      "id": "sub-line-music",
+      "name": "LINE MUSIC",
+      "aliases": [
+        "line music",
+        "music",
+        "音樂"
+      ],
+      "issuer": "LINE",
+      "subSubtype": "media",
+      "domain": "music.line.me"
+    },
+    {
+      "id": "sub-unext",
+      "name": "U-NEXT",
+      "aliases": [
+        "u-next",
+        "unext",
+        "日本",
+        "streaming"
+      ],
+      "issuer": "U-NEXT",
+      "subSubtype": "media",
+      "domain": "video.unext.jp"
+    },
+    {
+      "id": "sub-abema",
+      "name": "ABEMA",
+      "aliases": [
+        "abema",
+        "日本",
+        "streaming"
+      ],
+      "issuer": "ABEMA",
+      "subSubtype": "media",
+      "domain": "abema.tv"
+    },
+    {
+      "id": "sub-coupang-play",
+      "name": "Coupang Play / WOW 會員",
+      "aliases": [
+        "coupang",
+        "wow",
+        "韓國"
+      ],
+      "issuer": "Coupang",
+      "subSubtype": "media",
+      "domain": "coupangplay.com"
+    },
+    {
+      "id": "sub-box",
+      "name": "Box",
+      "aliases": [
+        "box",
+        "cloud",
+        "storage"
+      ],
+      "issuer": "Box",
+      "subSubtype": "cloud",
+      "domain": "box.com"
+    },
+    {
+      "id": "sub-mega",
+      "name": "MEGA",
+      "aliases": [
+        "mega",
+        "cloud",
+        "storage"
+      ],
+      "issuer": "MEGA",
+      "subSubtype": "cloud",
+      "domain": "mega.io"
+    },
+    {
+      "id": "sub-sync-com",
+      "name": "Sync.com",
+      "aliases": [
+        "sync",
+        "cloud",
+        "storage"
+      ],
+      "issuer": "Sync",
+      "subSubtype": "cloud",
+      "domain": "sync.com"
+    },
+    {
+      "id": "sub-backblaze",
+      "name": "Backblaze",
+      "aliases": [
+        "backblaze",
+        "backup",
+        "備份"
+      ],
+      "issuer": "Backblaze",
+      "subSubtype": "cloud",
+      "domain": "backblaze.com"
+    },
+    {
+      "id": "sub-adobe-acrobat",
+      "name": "Adobe Acrobat Pro",
+      "aliases": [
+        "adobe",
+        "acrobat",
+        "pdf"
+      ],
+      "issuer": "Adobe",
+      "subSubtype": "saas",
+      "domain": "acrobat.adobe.com"
+    },
+    {
+      "id": "sub-microsoft-copilot",
+      "name": "Microsoft Copilot Pro",
+      "aliases": [
+        "copilot",
+        "microsoft",
+        "ai"
+      ],
+      "issuer": "Microsoft",
+      "subSubtype": "ai",
+      "domain": "copilot.microsoft.com"
+    },
+    {
+      "id": "sub-chatgpt-team",
+      "name": "ChatGPT Team / Enterprise",
+      "aliases": [
+        "chatgpt",
+        "openai",
+        "team",
+        "ai"
+      ],
+      "issuer": "OpenAI",
+      "subSubtype": "ai",
+      "domain": "chatgpt.com"
+    },
+    {
+      "id": "sub-huggingface",
+      "name": "Hugging Face Pro",
+      "aliases": [
+        "huggingface",
+        "ai",
+        "ml"
+      ],
+      "issuer": "Hugging Face",
+      "subSubtype": "ai",
+      "domain": "huggingface.co"
+    },
+    {
+      "id": "sub-openrouter",
+      "name": "OpenRouter",
+      "aliases": [
+        "openrouter",
+        "api",
+        "ai"
+      ],
+      "issuer": "OpenRouter",
+      "subSubtype": "ai",
+      "domain": "openrouter.ai"
+    },
+    {
+      "id": "sub-gitlab",
+      "name": "GitLab Premium",
+      "aliases": [
+        "gitlab",
+        "dev"
+      ],
+      "issuer": "GitLab",
+      "subSubtype": "saas",
+      "domain": "gitlab.com"
+    },
+    {
+      "id": "sub-docker",
+      "name": "Docker Pro",
+      "aliases": [
+        "docker",
+        "container",
+        "dev"
+      ],
+      "issuer": "Docker",
+      "subSubtype": "saas",
+      "domain": "docker.com"
+    },
+    {
+      "id": "sub-vscode-gh",
+      "name": "Visual Studio Subscription",
+      "aliases": [
+        "visual studio",
+        "msdn",
+        "microsoft",
+        "dev"
+      ],
+      "issuer": "Microsoft",
+      "subSubtype": "saas",
+      "domain": "visualstudio.microsoft.com"
+    },
+    {
+      "id": "sub-datagrip",
+      "name": "Tower / Git GUI",
+      "aliases": [
+        "tower",
+        "git",
+        "dev"
+      ],
+      "issuer": "Fournova",
+      "subSubtype": "saas",
+      "domain": "git-tower.com"
+    },
+    {
+      "id": "sub-alfred",
+      "name": "Alfred Powerpack",
+      "aliases": [
+        "alfred",
+        "mac",
+        "productivity"
+      ],
+      "issuer": "Running with Crayons",
+      "subSubtype": "saas",
+      "domain": "alfredapp.com"
+    },
+    {
+      "id": "sub-zapier",
+      "name": "Zapier",
+      "aliases": [
+        "zapier",
+        "automation"
+      ],
+      "issuer": "Zapier",
+      "subSubtype": "saas",
+      "domain": "zapier.com"
+    },
+    {
+      "id": "sub-make",
+      "name": "Make (Integromat)",
+      "aliases": [
+        "make",
+        "integromat",
+        "automation"
+      ],
+      "issuer": "Make",
+      "subSubtype": "saas",
+      "domain": "make.com"
+    },
+    {
+      "id": "sub-n8n",
+      "name": "n8n Cloud",
+      "aliases": [
+        "n8n",
+        "automation"
+      ],
+      "issuer": "n8n",
+      "subSubtype": "saas",
+      "domain": "n8n.io"
+    },
+    {
+      "id": "sub-sketch",
+      "name": "Sketch",
+      "aliases": [
+        "sketch",
+        "design",
+        "mac"
+      ],
+      "issuer": "Sketch",
+      "subSubtype": "saas",
+      "domain": "sketch.com"
+    },
+    {
+      "id": "sub-affinity",
+      "name": "Affinity",
+      "aliases": [
+        "affinity",
+        "design"
+      ],
+      "issuer": "Canva",
+      "subSubtype": "saas",
+      "domain": "affinity.studio"
+    },
+    {
+      "id": "sub-procreate",
+      "name": "Procreate Dreams",
+      "aliases": [
+        "procreate",
+        "ipad",
+        "drawing"
+      ],
+      "issuer": "Savage",
+      "subSubtype": "saas",
+      "domain": "procreate.com"
+    },
+    {
+      "id": "sub-shutterstock",
+      "name": "Shutterstock",
+      "aliases": [
+        "shutterstock",
+        "stock",
+        "素材"
+      ],
+      "issuer": "Shutterstock",
+      "subSubtype": "saas",
+      "domain": "shutterstock.com"
+    },
+    {
+      "id": "sub-adobe-stock",
+      "name": "Adobe Stock",
+      "aliases": [
+        "adobe stock",
+        "stock",
+        "素材"
+      ],
+      "issuer": "Adobe",
+      "subSubtype": "saas",
+      "domain": "stock.adobe.com"
+    },
+    {
+      "id": "sub-vimeo",
+      "name": "Vimeo",
+      "aliases": [
+        "vimeo",
+        "video"
+      ],
+      "issuer": "Vimeo",
+      "subSubtype": "saas",
+      "domain": "vimeo.com"
+    },
+    {
+      "id": "sub-capcut",
+      "name": "CapCut Pro",
+      "aliases": [
+        "capcut",
+        "video",
+        "剪輯"
+      ],
+      "issuer": "ByteDance",
+      "subSubtype": "saas",
+      "domain": "capcut.com"
+    },
+    {
+      "id": "sub-davinci",
+      "name": "DaVinci Resolve Studio",
+      "aliases": [
+        "davinci",
+        "blackmagic",
+        "video"
+      ],
+      "issuer": "Blackmagic",
+      "subSubtype": "saas",
+      "domain": "blackmagicdesign.com"
+    },
+    {
+      "id": "sub-coursera",
+      "name": "Coursera Plus",
+      "aliases": [
+        "coursera",
+        "course",
+        "學習"
+      ],
+      "issuer": "Coursera",
+      "subSubtype": "saas",
+      "domain": "coursera.org"
+    },
+    {
+      "id": "sub-udemy",
+      "name": "Udemy Personal Plan",
+      "aliases": [
+        "udemy",
+        "course",
+        "學習"
+      ],
+      "issuer": "Udemy",
+      "subSubtype": "saas",
+      "domain": "udemy.com"
+    },
+    {
+      "id": "sub-masterclass",
+      "name": "MasterClass",
+      "aliases": [
+        "masterclass",
+        "course",
+        "學習"
+      ],
+      "issuer": "MasterClass",
+      "subSubtype": "saas",
+      "domain": "masterclass.com"
+    },
+    {
+      "id": "sub-skillshare",
+      "name": "Skillshare",
+      "aliases": [
+        "skillshare",
+        "course",
+        "學習"
+      ],
+      "issuer": "Skillshare",
+      "subSubtype": "saas",
+      "domain": "skillshare.com"
+    },
+    {
+      "id": "sub-babbel",
+      "name": "Babbel",
+      "aliases": [
+        "babbel",
+        "language",
+        "語言"
+      ],
+      "issuer": "Babbel",
+      "subSubtype": "saas",
+      "domain": "babbel.com"
+    },
+    {
+      "id": "sub-chatgpt-edu",
+      "name": "Quizlet Plus",
+      "aliases": [
+        "quizlet",
+        "study",
+        "學習"
+      ],
+      "issuer": "Quizlet",
+      "subSubtype": "saas",
+      "domain": "quizlet.com"
+    },
+    {
+      "id": "sub-peloton",
+      "name": "Peloton",
+      "aliases": [
+        "peloton",
+        "fitness",
+        "健身"
+      ],
+      "issuer": "Peloton",
+      "subSubtype": "saas",
+      "domain": "onepeloton.com"
+    },
+    {
+      "id": "sub-fitbit-premium",
+      "name": "Google Health Premium",
+      "aliases": [
+        "fitbit",
+        "premium",
+        "健身"
+      ],
+      "issuer": "Google",
+      "subSubtype": "saas",
+      "domain": "store.google.com"
+    },
+    {
+      "id": "sub-myfitnesspal",
+      "name": "MyFitnessPal Premium",
+      "aliases": [
+        "myfitnesspal",
+        "diet",
+        "健身"
+      ],
+      "issuer": "MyFitnessPal",
+      "subSubtype": "saas",
+      "domain": "myfitnesspal.com"
+    },
+    {
+      "id": "sub-tinder",
+      "name": "Tinder Gold / Platinum",
+      "aliases": [
+        "tinder",
+        "dating",
+        "交友"
+      ],
+      "issuer": "Match Group",
+      "subSubtype": "saas",
+      "domain": "tinder.com"
+    },
+    {
+      "id": "sub-bumble",
+      "name": "Bumble Boost",
+      "aliases": [
+        "bumble",
+        "dating",
+        "交友"
+      ],
+      "issuer": "Bumble",
+      "subSubtype": "saas",
+      "domain": "bumble.com"
+    },
+    {
+      "id": "sub-washington-post",
+      "name": "The Washington Post",
+      "aliases": [
+        "washington post",
+        "wapo",
+        "新聞"
+      ],
+      "issuer": "WaPo",
+      "subSubtype": "media",
+      "domain": "washingtonpost.com"
+    },
+    {
+      "id": "sub-guardian",
+      "name": "The Guardian Supporter",
+      "aliases": [
+        "guardian",
+        "衛報",
+        "新聞"
+      ],
+      "issuer": "Guardian",
+      "subSubtype": "media",
+      "domain": "theguardian.com"
+    },
+    {
+      "id": "sub-times-uk",
+      "name": "The Times / Sunday Times",
+      "aliases": [
+        "times",
+        "sunday times",
+        "泰晤士報",
+        "新聞"
+      ],
+      "issuer": "News UK",
+      "subSubtype": "media",
+      "domain": "thetimes.com"
+    },
+    {
+      "id": "sub-nikkei",
+      "name": "日經電子版 Nikkei",
+      "aliases": [
+        "nikkei",
+        "日經",
+        "新聞"
+      ],
+      "issuer": "Nikkei",
+      "subSubtype": "media",
+      "domain": "nikkei.com"
+    },
+    {
+      "id": "sub-hk01",
+      "name": "香港01 / 明報 / 信報 電子版",
+      "aliases": [
+        "hk01",
+        "明報",
+        "信報",
+        "新聞",
+        "香港"
+      ],
+      "issuer": "HK Media",
+      "subSubtype": "media",
+      "domain": "hk01.com"
+    },
+    {
+      "id": "sub-wired",
+      "name": "WIRED / The Atlantic",
+      "aliases": [
+        "wired",
+        "atlantic",
+        "雜誌"
+      ],
+      "issuer": "Condé Nast",
+      "subSubtype": "media",
+      "domain": "wired.com"
+    },
+    {
+      "id": "sub-newyorker",
+      "name": "The New Yorker",
+      "aliases": [
+        "new yorker",
+        "紐約客",
+        "雜誌"
+      ],
+      "issuer": "Condé Nast",
+      "subSubtype": "media",
+      "domain": "newyorker.com"
+    },
+    {
+      "id": "sub-scribd",
+      "name": "Scribd / Everand",
+      "aliases": [
+        "scribd",
+        "everand",
+        "reading"
+      ],
+      "issuer": "Scribd",
+      "subSubtype": "media",
+      "domain": "scribd.com"
+    },
+    {
+      "id": "sub-blinkist",
+      "name": "Blinkist",
+      "aliases": [
+        "blinkist",
+        "reading",
+        "閱讀"
+      ],
+      "issuer": "Blinkist",
+      "subSubtype": "media",
+      "domain": "blinkist.com"
+    },
+    {
+      "id": "sub-ea-play",
+      "name": "EA Play",
+      "aliases": [
+        "ea play",
+        "ea",
+        "game"
+      ],
+      "issuer": "EA",
+      "subSubtype": "media",
+      "domain": "ea.com"
+    },
+    {
+      "id": "sub-ubisoft-plus",
+      "name": "Ubisoft+",
+      "aliases": [
+        "ubisoft",
+        "game"
+      ],
+      "issuer": "Ubisoft",
+      "subSubtype": "media",
+      "domain": "ubisoft.com"
+    },
+    {
+      "id": "sub-geforce-now",
+      "name": "NVIDIA GeForce NOW",
+      "aliases": [
+        "geforce now",
+        "nvidia",
+        "cloud gaming"
+      ],
+      "issuer": "NVIDIA",
+      "subSubtype": "media",
+      "domain": "nvidia.com"
+    },
+    {
+      "id": "sub-steam-wallet",
+      "name": "Steam",
+      "aliases": [
+        "steam",
+        "valve",
+        "game"
+      ],
+      "issuer": "Valve",
+      "subSubtype": "media",
+      "domain": "steampowered.com"
+    },
+    {
+      "id": "sub-epic",
+      "name": "Epic Games Store",
+      "aliases": [
+        "epic",
+        "game"
+      ],
+      "issuer": "Epic",
+      "subSubtype": "media",
+      "domain": "epicgames.com",
+      "logo": "logos/sub-epic.png"
+    },
+    {
+      "id": "sub-wow",
+      "name": "Blizzard / World of Warcraft",
+      "aliases": [
+        "blizzard",
+        "wow",
+        "game"
+      ],
+      "issuer": "Blizzard",
+      "subSubtype": "media",
+      "domain": "blizzard.com"
+    },
+    {
+      "id": "sub-roblox",
+      "name": "Roblox Plus",
+      "aliases": [
+        "roblox",
+        "game"
+      ],
+      "issuer": "Roblox",
+      "subSubtype": "media",
+      "domain": "roblox.com"
+    },
+    {
+      "id": "sub-telegram-premium",
+      "name": "Telegram Premium",
+      "aliases": [
+        "telegram",
+        "premium",
+        "chat"
+      ],
+      "issuer": "Telegram",
+      "subSubtype": "saas",
+      "domain": "telegram.org"
+    },
+    {
+      "id": "sub-reddit-premium",
+      "name": "Reddit Premium",
+      "aliases": [
+        "reddit",
+        "premium"
+      ],
+      "issuer": "Reddit",
+      "subSubtype": "saas",
+      "domain": "reddit.com"
+    },
+    {
+      "id": "sub-amazon-prime-us",
+      "name": "Amazon Prime (US/UK)",
+      "aliases": [
+        "amazon prime",
+        "prime",
+        "亞馬遜"
+      ],
+      "issuer": "Amazon",
+      "subSubtype": "saas",
+      "domain": "amazon.co.uk"
+    },
+    {
+      "id": "sub-target-circle",
+      "name": "Target Circle 360",
+      "aliases": [
+        "target",
+        "circle",
+        "us",
+        "購物"
+      ],
+      "issuer": "Target",
+      "subSubtype": "saas",
+      "domain": "target.com"
+    },
+    {
+      "id": "sub-instacart",
+      "name": "Instacart+",
+      "aliases": [
+        "instacart",
+        "us",
+        "買餸"
+      ],
+      "issuer": "Instacart",
+      "subSubtype": "saas",
+      "domain": "instacart.com"
+    },
+    {
+      "id": "sub-doordash",
+      "name": "DoorDash DashPass",
+      "aliases": [
+        "doordash",
+        "dashpass",
+        "外賣"
+      ],
+      "issuer": "DoorDash",
+      "subSubtype": "saas",
+      "domain": "doordash.com"
+    },
+    {
+      "id": "sub-ubereats",
+      "name": "Uber One / Uber Eats",
+      "aliases": [
+        "uber one",
+        "uber eats",
+        "外賣"
+      ],
+      "issuer": "Uber",
+      "subSubtype": "saas",
+      "domain": "ubereats.com"
+    },
+    {
+      "id": "sub-grubhub",
+      "name": "Grubhub+",
+      "aliases": [
+        "grubhub",
+        "外賣",
+        "us"
+      ],
+      "issuer": "Grubhub",
+      "subSubtype": "saas",
+      "domain": "grubhub.com"
+    },
+    {
+      "id": "sub-grab-unlimited",
+      "name": "GrabUnlimited",
+      "aliases": [
+        "grab",
+        "grabunlimited",
+        "外賣",
+        "東南亞"
+      ],
+      "issuer": "Grab",
+      "subSubtype": "saas",
+      "domain": "grab.com"
+    },
+    {
+      "id": "sub-gojek",
+      "name": "GoPay / Gojek",
+      "aliases": [
+        "gojek",
+        "gopay",
+        "印尼"
+      ],
+      "issuer": "Gojek",
+      "subSubtype": "saas",
+      "domain": "gojek.com"
+    },
+    {
+      "id": "sub-line-premium",
+      "name": "LINE Premium / 貼圖",
+      "aliases": [
+        "line",
+        "premium",
+        "貼圖"
+      ],
+      "issuer": "LINE",
+      "subSubtype": "saas",
+      "domain": "line.me"
+    },
+    {
+      "id": "sub-kakao",
+      "name": "Kakao Emoticon Plus",
+      "aliases": [
+        "kakao",
+        "kakaotalk",
+        "韓國"
+      ],
+      "issuer": "Kakao",
+      "subSubtype": "saas",
+      "domain": "kakao.com"
+    },
+    {
+      "id": "sub-naver-plus",
+      "name": "Naver Plus Membership",
+      "aliases": [
+        "naver",
+        "韓國",
+        "會員"
+      ],
+      "issuer": "Naver",
+      "subSubtype": "saas",
+      "domain": "naver.com"
+    },
+    {
+      "id": "sub-rakuten-prime",
+      "name": "Rakuten 樂天會員",
+      "aliases": [
+        "rakuten",
+        "樂天",
+        "日本"
+      ],
+      "issuer": "Rakuten",
+      "subSubtype": "saas",
+      "domain": "rakuten.co.jp"
+    },
+    {
+      "id": "sub-jd-plus",
+      "name": "京東 PLUS 會員",
+      "aliases": [
+        "jd",
+        "京東",
+        "plus",
+        "內地"
+      ],
+      "issuer": "JD",
+      "subSubtype": "saas",
+      "domain": "hk.jd.com",
+      "logo": "logos/sub-jd-plus.png"
+    },
+    {
+      "id": "sub-taobao-88vip",
+      "name": "淘寶 88VIP",
+      "aliases": [
+        "taobao",
+        "88vip",
+        "淘寶",
+        "內地"
+      ],
+      "issuer": "Alibaba",
+      "subSubtype": "saas",
+      "domain": "taobao.com"
+    },
+    {
+      "id": "sub-pinduoduo",
+      "name": "拼多多",
+      "aliases": [
+        "pinduoduo",
+        "拼多多",
+        "內地"
+      ],
+      "issuer": "PDD",
+      "subSubtype": "saas",
+      "domain": "pinduoduo.com"
+    },
+    {
+      "id": "sub-wechat-pay",
+      "name": "微信支付 / 騰訊會員",
+      "aliases": [
+        "wechat",
+        "weixin",
+        "騰訊",
+        "會員"
+      ],
+      "issuer": "Tencent",
+      "subSubtype": "saas",
+      "domain": "weixin.qq.com"
+    },
+    {
+      "id": "sub-youku",
+      "name": "優酷 Youku",
+      "aliases": [
+        "youku",
+        "優酷",
+        "內地",
+        "streaming"
+      ],
+      "issuer": "Alibaba",
+      "subSubtype": "media",
+      "domain": "youku.com"
+    },
+    {
+      "id": "sub-mgtv",
+      "name": "芒果 TV",
+      "aliases": [
+        "mgtv",
+        "芒果",
+        "內地",
+        "streaming"
+      ],
+      "issuer": "Hunan TV",
+      "subSubtype": "media",
+      "domain": "mgtv.com"
+    },
+    {
+      "id": "sub-dazn-jp",
+      "name": "Hulu Japan / Lemino",
+      "aliases": [
+        "hulu japan",
+        "lemino",
+        "日本",
+        "streaming"
+      ],
+      "issuer": "Hulu",
+      "subSubtype": "media",
+      "domain": "hulu.jp"
+    },
+    {
+      "id": "sub-jiohotstar",
+      "name": "JioHotstar (原 JioCinema)",
+      "aliases": [
+        "jiohotstar",
+        "jiocinema",
+        "hotstar",
+        "india",
+        "streaming"
+      ],
+      "issuer": "Reliance",
+      "subSubtype": "media",
+      "domain": "jiohotstar.com"
+    },
+    {
+      "id": "sub-viki",
+      "name": "Rakuten Viki",
+      "aliases": [
+        "viki",
+        "韓劇",
+        "streaming"
+      ],
+      "issuer": "Rakuten",
+      "subSubtype": "media",
+      "domain": "viki.com"
+    },
+    {
+      "id": "sub-curiosity",
+      "name": "CuriosityStream / Nebula",
+      "aliases": [
+        "curiosity",
+        "nebula",
+        "documentary"
+      ],
+      "issuer": "CuriosityStream",
+      "subSubtype": "media",
+      "domain": "curiositystream.com"
+    },
+    {
+      "id": "sub-mubi",
+      "name": "MUBI",
+      "aliases": [
+        "mubi",
+        "film",
+        "電影"
+      ],
+      "issuer": "MUBI",
+      "subSubtype": "media",
+      "domain": "mubi.com"
+    },
+    {
+      "id": "sub-criterion",
+      "name": "The Criterion Channel",
+      "aliases": [
+        "criterion",
+        "film",
+        "電影"
+      ],
+      "issuer": "Criterion",
+      "subSubtype": "media",
+      "domain": "criterionchannel.com"
+    },
+    {
+      "id": "sub-britbox",
+      "name": "BritBox",
+      "aliases": [
+        "britbox",
+        "uk",
+        "streaming"
+      ],
+      "issuer": "BritBox",
+      "subSubtype": "media",
+      "domain": "britbox.com"
+    },
+    {
+      "id": "sub-bbc-iplayer",
+      "name": "BBC iPlayer / Licence",
+      "aliases": [
+        "bbc",
+        "iplayer",
+        "tv licence",
+        "uk"
+      ],
+      "issuer": "BBC",
+      "subSubtype": "media",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "sub-hbo-go",
+      "name": "HBO Max",
+      "aliases": [
+        "hbo go",
+        "hbo",
+        "asia",
+        "streaming"
+      ],
+      "issuer": "HBO",
+      "subSubtype": "media",
+      "domain": "hbomax.com"
+    },
+    {
+      "id": "sub-catchplay",
+      "name": "CATCHPLAY+",
+      "aliases": [
+        "catchplay",
+        "台灣",
+        "streaming"
+      ],
+      "issuer": "CATCHPLAY",
+      "subSubtype": "media",
+      "domain": "catchplay.com"
+    },
+    {
+      "id": "sub-friday",
+      "name": "friDay 影音",
+      "aliases": [
+        "friday",
+        "台灣",
+        "streaming"
+      ],
+      "issuer": "friDay",
+      "subSubtype": "media",
+      "domain": "video.friday.tw"
+    },
+    {
+      "id": "sub-litv",
+      "name": "LiTV 立視",
+      "aliases": [
+        "litv",
+        "台灣",
+        "streaming"
+      ],
+      "issuer": "LiTV",
+      "subSubtype": "media",
+      "domain": "litv.tv"
+    },
+    {
+      "id": "sub-kktv",
+      "name": "KKTV",
+      "aliases": [
+        "kktv",
+        "台灣",
+        "streaming"
+      ],
+      "issuer": "KKTV",
+      "subSubtype": "media",
+      "domain": "kktv.me"
+    },
+    {
+      "id": "sub-gamer",
+      "name": "巴哈姆特 / Gamer",
+      "aliases": [
+        "bahamut",
+        "巴哈姆特",
+        "gamer",
+        "動畫瘋"
+      ],
+      "issuer": "Gamer",
+      "subSubtype": "media",
+      "domain": "gamer.com.tw"
+    },
+    {
+      "id": "sub-openai-api",
+      "name": "OpenAI API 用量",
+      "aliases": [
+        "openai",
+        "api",
+        "gpt"
+      ],
+      "issuer": "OpenAI",
+      "subSubtype": "ai",
+      "domain": "platform.openai.com"
+    },
+    {
+      "id": "sub-anthropic-api",
+      "name": "Anthropic API 用量",
+      "aliases": [
+        "anthropic",
+        "api",
+        "claude"
+      ],
+      "issuer": "Anthropic",
+      "subSubtype": "ai",
+      "domain": "console.anthropic.com"
+    },
+    {
+      "id": "sub-gemini-api",
+      "name": "Google AI Studio / Gemini API",
+      "aliases": [
+        "gemini",
+        "ai studio",
+        "api"
+      ],
+      "issuer": "Google",
+      "subSubtype": "ai",
+      "domain": "aistudio.google.com"
+    },
+    {
+      "id": "sub-replicate",
+      "name": "Replicate",
+      "aliases": [
+        "replicate",
+        "ai",
+        "api"
+      ],
+      "issuer": "Replicate",
+      "subSubtype": "ai",
+      "domain": "replicate.com"
+    },
+    {
+      "id": "sub-stability",
+      "name": "Stability AI",
+      "aliases": [
+        "stability",
+        "stable diffusion",
+        "ai"
+      ],
+      "issuer": "Stability",
+      "subSubtype": "ai",
+      "domain": "stability.ai"
+    },
+    {
+      "id": "sub-leonardo",
+      "name": "Leonardo.Ai",
+      "aliases": [
+        "leonardo",
+        "ai",
+        "image"
+      ],
+      "issuer": "Leonardo",
+      "subSubtype": "ai",
+      "domain": "leonardo.ai"
+    },
+    {
+      "id": "sub-ideogram",
+      "name": "Ideogram",
+      "aliases": [
+        "ideogram",
+        "ai",
+        "image"
+      ],
+      "issuer": "Ideogram",
+      "subSubtype": "ai",
+      "domain": "ideogram.ai"
+    },
+    {
+      "id": "sub-pika",
+      "name": "Pika / Luma / Kling",
+      "aliases": [
+        "pika",
+        "luma",
+        "kling",
+        "ai",
+        "video"
+      ],
+      "issuer": "Pika",
+      "subSubtype": "ai",
+      "domain": "pika.art"
+    },
+    {
+      "id": "sub-heygen",
+      "name": "HeyGen",
+      "aliases": [
+        "heygen",
+        "ai",
+        "video"
+      ],
+      "issuer": "HeyGen",
+      "subSubtype": "ai",
+      "domain": "heygen.com"
+    },
+    {
+      "id": "sub-descript",
+      "name": "Descript",
+      "aliases": [
+        "descript",
+        "ai",
+        "video",
+        "podcast"
+      ],
+      "issuer": "Descript",
+      "subSubtype": "ai",
+      "domain": "descript.com"
+    },
+    {
+      "id": "sub-otter",
+      "name": "Otter.ai",
+      "aliases": [
+        "otter",
+        "ai",
+        "meeting"
+      ],
+      "issuer": "Otter",
+      "subSubtype": "ai",
+      "domain": "otter.ai"
+    },
+    {
+      "id": "sub-notion-ai",
+      "name": "Notion AI",
+      "aliases": [
+        "notion ai",
+        "ai"
+      ],
+      "issuer": "Notion",
+      "subSubtype": "ai",
+      "domain": "notion.com"
+    },
+    {
+      "id": "sub-gamma",
+      "name": "Gamma",
+      "aliases": [
+        "gamma",
+        "ai",
+        "slides"
+      ],
+      "issuer": "Gamma",
+      "subSubtype": "ai",
+      "domain": "gamma.app"
+    },
+    {
+      "id": "sub-codeium",
+      "name": "Devin Desktop",
+      "aliases": [
+        "windsurf",
+        "codeium",
+        "ai",
+        "ide"
+      ],
+      "issuer": "Codeium",
+      "subSubtype": "ai",
+      "domain": "devin.ai"
+    },
+    {
+      "id": "sub-tabnine",
+      "name": "Tabnine",
+      "aliases": [
+        "tabnine",
+        "ai",
+        "code"
+      ],
+      "issuer": "Tabnine",
+      "subSubtype": "ai",
+      "domain": "tabnine.com"
+    },
+    {
+      "id": "sub-v0",
+      "name": "v0 / bolt.new / Lovable",
+      "aliases": [
+        "v0",
+        "bolt",
+        "lovable",
+        "ai",
+        "app"
+      ],
+      "issuer": "Vercel",
+      "subSubtype": "ai",
+      "domain": "v0.app"
+    },
+    {
+      "id": "sub-aws-support",
+      "name": "AWS Support / Marketplace",
+      "aliases": [
+        "aws",
+        "support",
+        "cloud"
+      ],
+      "issuer": "Amazon",
+      "subSubtype": "cloud",
+      "domain": "aws.amazon.com"
+    },
+    {
+      "id": "sub-planetscale",
+      "name": "PlanetScale / Neon / Turso",
+      "aliases": [
+        "planetscale",
+        "neon",
+        "turso",
+        "database"
+      ],
+      "issuer": "PlanetScale",
+      "subSubtype": "cloud",
+      "domain": "planetscale.com"
+    },
+    {
+      "id": "sub-upstash",
+      "name": "Upstash",
+      "aliases": [
+        "upstash",
+        "redis",
+        "cloud"
+      ],
+      "issuer": "Upstash",
+      "subSubtype": "cloud",
+      "domain": "upstash.com"
+    },
+    {
+      "id": "sub-firebase",
+      "name": "Firebase Blaze",
+      "aliases": [
+        "firebase",
+        "google",
+        "cloud"
+      ],
+      "issuer": "Google",
+      "subSubtype": "cloud",
+      "domain": "firebase.google.com"
+    },
+    {
+      "id": "sub-clerk",
+      "name": "Clerk / Auth0",
+      "aliases": [
+        "clerk",
+        "auth0",
+        "auth"
+      ],
+      "issuer": "Clerk",
+      "subSubtype": "saas",
+      "domain": "clerk.com"
+    },
+    {
+      "id": "sub-posthog",
+      "name": "PostHog",
+      "aliases": [
+        "posthog",
+        "analytics"
+      ],
+      "issuer": "PostHog",
+      "subSubtype": "saas",
+      "domain": "posthog.com"
+    },
+    {
+      "id": "sub-mixpanel",
+      "name": "Mixpanel / Amplitude",
+      "aliases": [
+        "mixpanel",
+        "amplitude",
+        "analytics"
+      ],
+      "issuer": "Mixpanel",
+      "subSubtype": "saas",
+      "domain": "mixpanel.com"
+    },
+    {
+      "id": "sub-intercom",
+      "name": "Intercom",
+      "aliases": [
+        "intercom",
+        "support"
+      ],
+      "issuer": "Intercom",
+      "subSubtype": "saas",
+      "domain": "intercom.com"
+    },
+    {
+      "id": "sub-mailchimp",
+      "name": "Mailchimp",
+      "aliases": [
+        "mailchimp",
+        "email",
+        "marketing"
+      ],
+      "issuer": "Intuit",
+      "subSubtype": "saas",
+      "domain": "mailchimp.com"
+    },
+    {
+      "id": "sub-convertkit",
+      "name": "Kit (ConvertKit)",
+      "aliases": [
+        "convertkit",
+        "kit",
+        "email"
+      ],
+      "issuer": "Kit",
+      "subSubtype": "saas",
+      "domain": "kit.com"
+    },
+    {
+      "id": "sub-quickbooks",
+      "name": "QuickBooks",
+      "aliases": [
+        "quickbooks",
+        "accounting",
+        "會計"
+      ],
+      "issuer": "Intuit",
+      "subSubtype": "saas",
+      "domain": "quickbooks.intuit.com"
+    },
+    {
+      "id": "sub-xero",
+      "name": "Xero",
+      "aliases": [
+        "xero",
+        "accounting",
+        "會計"
+      ],
+      "issuer": "Xero",
+      "subSubtype": "saas",
+      "domain": "xero.com"
+    },
+    {
+      "id": "sub-freshbooks",
+      "name": "FreshBooks / Wave",
+      "aliases": [
+        "freshbooks",
+        "wave",
+        "accounting"
+      ],
+      "issuer": "FreshBooks",
+      "subSubtype": "saas",
+      "domain": "freshbooks.com"
+    },
+    {
+      "id": "sub-turbotax",
+      "name": "TurboTax",
+      "aliases": [
+        "turbotax",
+        "tax",
+        "us"
+      ],
+      "issuer": "Intuit",
+      "subSubtype": "saas",
+      "domain": "turbotax.intuit.com"
+    },
+    {
+      "id": "sub-docusign",
+      "name": "DocuSign",
+      "aliases": [
+        "docusign",
+        "esign",
+        "簽署"
+      ],
+      "issuer": "DocuSign",
+      "subSubtype": "saas",
+      "domain": "docusign.com"
+    },
+    {
+      "id": "sub-calendly",
+      "name": "Calendly",
+      "aliases": [
+        "calendly",
+        "scheduling"
+      ],
+      "issuer": "Calendly",
+      "subSubtype": "saas",
+      "domain": "calendly.com"
+    },
+    {
+      "id": "sub-typeform",
+      "name": "Typeform / Tally",
+      "aliases": [
+        "typeform",
+        "tally",
+        "forms"
+      ],
+      "issuer": "Typeform",
+      "subSubtype": "saas",
+      "domain": "typeform.com"
+    },
+    {
+      "id": "sub-lastpass",
+      "name": "LastPass",
+      "aliases": [
+        "lastpass",
+        "password"
+      ],
+      "issuer": "LastPass",
+      "subSubtype": "saas",
+      "domain": "lastpass.com"
+    },
+    {
+      "id": "sub-dashlane",
+      "name": "Dashlane",
+      "aliases": [
+        "dashlane",
+        "password"
+      ],
+      "issuer": "Dashlane",
+      "subSubtype": "saas",
+      "domain": "dashlane.com"
+    },
+    {
+      "id": "sub-aura",
+      "name": "Aura / Identity Theft Protection",
+      "aliases": [
+        "aura",
+        "identity",
+        "security"
+      ],
+      "issuer": "Aura",
+      "subSubtype": "saas",
+      "domain": "aura.com"
+    },
+    {
+      "id": "sub-mcafee",
+      "name": "McAfee+",
+      "aliases": [
+        "mcafee",
+        "antivirus",
+        "security"
+      ],
+      "issuer": "McAfee",
+      "subSubtype": "saas",
+      "domain": "mcafee.com"
+    },
+    {
+      "id": "sub-kaspersky",
+      "name": "Kaspersky",
+      "aliases": [
+        "kaspersky",
+        "antivirus",
+        "security"
+      ],
+      "issuer": "Kaspersky",
+      "subSubtype": "saas",
+      "domain": "kaspersky.com"
+    },
+    {
+      "id": "sub-malwarebytes",
+      "name": "Malwarebytes",
+      "aliases": [
+        "malwarebytes",
+        "antivirus",
+        "security"
+      ],
+      "issuer": "Malwarebytes",
+      "subSubtype": "saas",
+      "domain": "malwarebytes.com"
+    },
+    {
+      "id": "sub-windscribe",
+      "name": "Windscribe",
+      "aliases": [
+        "windscribe",
+        "vpn"
+      ],
+      "issuer": "Windscribe",
+      "subSubtype": "vpn",
+      "domain": "windscribe.com"
+    },
+    {
+      "id": "sub-hotspot-shield",
+      "name": "Hotspot Shield",
+      "aliases": [
+        "hotspot shield",
+        "vpn"
+      ],
+      "issuer": "Aura",
+      "subSubtype": "vpn",
+      "domain": "hotspotshield.com"
+    },
+    {
+      "id": "sub-seekingalpha",
+      "name": "Seeking Alpha Premium",
+      "aliases": [
+        "seeking alpha",
+        "investing"
+      ],
+      "issuer": "Seeking Alpha",
+      "subSubtype": "saas",
+      "domain": "seekingalpha.com"
+    },
+    {
+      "id": "sub-morningstar",
+      "name": "Morningstar Premium",
+      "aliases": [
+        "morningstar",
+        "investing"
+      ],
+      "issuer": "Morningstar",
+      "subSubtype": "saas",
+      "domain": "morningstar.com"
+    },
+    {
+      "id": "sub-motley-fool",
+      "name": "Motley Fool Stock Advisor",
+      "aliases": [
+        "motley fool",
+        "investing"
+      ],
+      "issuer": "Motley Fool",
+      "subSubtype": "saas",
+      "domain": "fool.com"
+    },
+    {
+      "id": "sub-koyfin",
+      "name": "Koyfin / Finviz Elite",
+      "aliases": [
+        "koyfin",
+        "finviz",
+        "investing"
+      ],
+      "issuer": "Koyfin",
+      "subSubtype": "saas",
+      "domain": "koyfin.com"
+    },
+    {
+      "id": "sub-glassnode",
+      "name": "Glassnode / CoinGecko Pro",
+      "aliases": [
+        "glassnode",
+        "coingecko",
+        "crypto"
+      ],
+      "issuer": "Glassnode",
+      "subSubtype": "saas",
+      "domain": "glassnode.com"
+    },
+    {
+      "id": "sub-coinmarketcap",
+      "name": "CoinMarketCap / CryptoQuant",
+      "aliases": [
+        "coinmarketcap",
+        "cryptoquant",
+        "crypto"
+      ],
+      "issuer": "CoinMarketCap",
+      "subSubtype": "saas",
+      "domain": "coinmarketcap.com"
+    },
+    {
+      "id": "sub-ynab",
+      "name": "YNAB",
+      "aliases": [
+        "ynab",
+        "budget",
+        "記帳"
+      ],
+      "issuer": "YNAB",
+      "subSubtype": "saas",
+      "domain": "ynab.com"
+    },
+    {
+      "id": "sub-monarch",
+      "name": "Monarch Money",
+      "aliases": [
+        "monarch",
+        "budget",
+        "記帳"
+      ],
+      "issuer": "Monarch",
+      "subSubtype": "saas",
+      "domain": "monarchmoney.com"
+    },
+    {
+      "id": "sub-copilot-money",
+      "name": "Copilot Money",
+      "aliases": [
+        "copilot money",
+        "budget",
+        "記帳"
+      ],
+      "issuer": "Copilot",
+      "subSubtype": "saas",
+      "domain": "copilot.money"
+    },
+    {
+      "id": "sub-moneyforward",
+      "name": "Money Forward ME",
+      "aliases": [
+        "moneyforward",
+        "budget",
+        "記帳",
+        "日本"
+      ],
+      "issuer": "Money Forward",
+      "subSubtype": "saas",
+      "domain": "moneyforward.com"
+    },
+    {
+      "id": "sub-reuters",
+      "name": "Reuters / Refinitiv",
+      "aliases": [
+        "reuters",
+        "refinitiv",
+        "news"
+      ],
+      "issuer": "Reuters",
+      "subSubtype": "media",
+      "domain": "reuters.com"
+    },
+    {
+      "id": "sub-barrons",
+      "name": "Barron's / MarketWatch",
+      "aliases": [
+        "barrons",
+        "marketwatch",
+        "news"
+      ],
+      "issuer": "Dow Jones",
+      "subSubtype": "media",
+      "domain": "barrons.com"
+    },
+    {
+      "id": "sub-forbes",
+      "name": "Forbes Subscription",
+      "aliases": [
+        "forbes",
+        "news",
+        "雜誌"
+      ],
+      "issuer": "Forbes",
+      "subSubtype": "media",
+      "domain": "forbes.com"
+    },
+    {
+      "id": "sub-hbr",
+      "name": "Harvard Business Review",
+      "aliases": [
+        "hbr",
+        "harvard",
+        "雜誌"
+      ],
+      "issuer": "HBR",
+      "subSubtype": "media",
+      "domain": "hbr.org"
+    },
+    {
+      "id": "sub-nationalgeo",
+      "name": "National Geographic",
+      "aliases": [
+        "national geographic",
+        "nat geo",
+        "雜誌"
+      ],
+      "issuer": "NatGeo",
+      "subSubtype": "media",
+      "domain": "nationalgeographic.com"
+    },
+    {
+      "id": "sub-time",
+      "name": "TIME / Newsweek",
+      "aliases": [
+        "time",
+        "newsweek",
+        "雜誌"
+      ],
+      "issuer": "TIME",
+      "subSubtype": "media",
+      "domain": "time.com"
+    },
+    {
+      "id": "sub-asahi",
+      "name": "朝日新聞 / 讀賣新聞",
+      "aliases": [
+        "asahi",
+        "yomiuri",
+        "朝日",
+        "新聞",
+        "日本"
+      ],
+      "issuer": "Asahi",
+      "subSubtype": "media",
+      "domain": "asahi.com"
+    },
+    {
+      "id": "sub-chosun",
+      "name": "朝鮮日報 / 韓國新聞",
+      "aliases": [
+        "chosun",
+        "korea",
+        "新聞",
+        "韓國"
+      ],
+      "issuer": "Chosun",
+      "subSubtype": "media",
+      "domain": "chosun.com"
+    },
+    {
+      "id": "sub-straitstimes",
+      "name": "The Straits Times",
+      "aliases": [
+        "straits times",
+        "新加坡",
+        "新聞"
+      ],
+      "issuer": "SPH",
+      "subSubtype": "media",
+      "domain": "straitstimes.com"
+    },
+    {
+      "id": "sub-appledaily-tw",
+      "name": "聯合報 / 自由時報 電子版",
+      "aliases": [
+        "udn",
+        "聯合報",
+        "自由時報",
+        "新聞",
+        "台灣"
+      ],
+      "issuer": "UDN",
+      "subSubtype": "media",
+      "domain": "udn.com"
+    },
+    {
+      "id": "sub-caixin",
+      "name": "財新 Caixin",
+      "aliases": [
+        "caixin",
+        "財新",
+        "新聞",
+        "內地"
+      ],
+      "issuer": "Caixin",
+      "subSubtype": "media",
+      "domain": "caixin.com"
+    },
+    {
+      "id": "sub-zhihu",
+      "name": "知乎鹽選會員",
+      "aliases": [
+        "zhihu",
+        "知乎",
+        "鹽選",
+        "內地"
+      ],
+      "issuer": "Zhihu",
+      "subSubtype": "media",
+      "domain": "zhihu.com"
+    },
+    {
+      "id": "sub-weread",
+      "name": "微信讀書",
+      "aliases": [
+        "weread",
+        "微信讀書",
+        "內地",
+        "閱讀"
+      ],
+      "issuer": "Tencent",
+      "subSubtype": "media",
+      "domain": "weread.qq.com"
+    },
+    {
+      "id": "sub-dedao",
+      "name": "得到 / 樊登讀書",
+      "aliases": [
+        "dedao",
+        "得到",
+        "樊登",
+        "內地",
+        "閱讀"
+      ],
+      "issuer": "Dedao",
+      "subSubtype": "media",
+      "domain": "dedao.cn"
     }
   ]
 }
