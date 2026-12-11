@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "updatedAt": "2026-12-11",
   "providers": [
     {
@@ -2571,13 +2571,13 @@
       "issuer": "HSBC",
       "network": "visa",
       "region": "HK",
-      "theme": "navy",
+      "theme": "graphite",
       "colors": [
-        "#071426",
-        "#163a6b",
-        "#040b16"
+        "#1f2937",
+        "#4b5563",
+        "#111827"
       ],
-      "finish": "metallic",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -2735,13 +2735,13 @@
       "issuer": "Hang Seng Bank",
       "network": "visa",
       "region": "HK",
-      "theme": "jade",
+      "theme": "sapphire",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
-      "finish": "pearl",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -2756,14 +2756,14 @@
       "issuer": "Bank of China (Hong Kong)",
       "network": "visa",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "silver",
       "colors": [
-        "#4a0819",
-        "#8c1432",
-        "#26040d"
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-dbs-black",
@@ -2814,13 +2814,13 @@
       "issuer": "Mox Bank",
       "network": "mastercard",
       "region": "HK",
-      "theme": "graphite",
+      "theme": "sapphire",
       "colors": [
-        "#1f2937",
-        "#4b5563",
-        "#111827"
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
-      "finish": "matte",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -2853,14 +2853,14 @@
       "issuer": "WeLab Bank",
       "network": "mastercard",
       "region": "HK",
-      "theme": "sapphire",
+      "theme": "silver",
       "colors": [
-        "#0f294a",
-        "#2563eb",
-        "#091930"
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "metallic",
+      "textColor": "dark"
     },
     {
       "id": "card-airstar",
@@ -2872,13 +2872,13 @@
       "issuer": "Airstar Bank",
       "network": "mastercard",
       "region": "HK",
-      "theme": "violet",
+      "theme": "graphite",
       "colors": [
-        "#1e1b4b",
-        "#4f46e5",
-        "#0f172a"
+        "#1f2937",
+        "#4b5563",
+        "#111827"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -3032,11 +3032,11 @@
       "issuer": "American Express",
       "network": "amex",
       "region": "US",
-      "theme": "obsidian",
+      "theme": "navy",
       "colors": [
-        "#141824",
-        "#2e3852",
-        "#090b12"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -3168,13 +3168,13 @@
       "issuer": "Wells Fargo",
       "network": "visa",
       "region": "US",
-      "theme": "copper",
+      "theme": "crimson",
       "colors": [
-        "#450a0a",
-        "#b45309",
-        "#290707"
+        "#680c15",
+        "#b91c1c",
+        "#2d060a"
       ],
-      "finish": "metallic",
+      "finish": "gloss",
       "textColor": "light"
     },
     {
@@ -3226,13 +3226,13 @@
       "issuer": "Discover",
       "network": "other",
       "region": "US",
-      "theme": "copper",
+      "theme": "sapphire",
       "colors": [
-        "#7c2d12",
-        "#ea580c",
-        "#431407"
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -3264,13 +3264,13 @@
       "issuer": "Monzo",
       "network": "mastercard",
       "region": "UK/EU",
-      "theme": "copper",
+      "theme": "coral",
       "colors": [
-        "#b91c3b",
-        "#ff4f64",
-        "#88132a"
+        "#7c1d32",
+        "#f43f5e",
+        "#4a0e1b"
       ],
-      "finish": "matte",
+      "finish": "gloss",
       "textColor": "light"
     },
     {
@@ -3303,13 +3303,13 @@
       "issuer": "Starling Bank",
       "network": "mastercard",
       "region": "UK/EU",
-      "theme": "aurora",
+      "theme": "teal",
       "colors": [
-        "#0b3b3c",
+        "#063b3f",
         "#0d9488",
-        "#311042"
+        "#032224"
       ],
-      "finish": "matte",
+      "finish": "gloss",
       "textColor": "light"
     },
     {
@@ -3441,13 +3441,13 @@
       "issuer": "Barclays",
       "network": "mastercard",
       "region": "UK/EU",
-      "theme": "sapphire",
+      "theme": "obsidian",
       "colors": [
-        "#082f49",
-        "#0284c7",
-        "#061c2e"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -3460,13 +3460,13 @@
       "issuer": "Lloyds Bank",
       "network": "mastercard",
       "region": "UK/EU",
-      "theme": "emerald",
+      "theme": "obsidian",
       "colors": [
-        "#022c22",
-        "#047857",
-        "#011c15"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "metallic",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -3500,13 +3500,13 @@
       "issuer": "bunq",
       "network": "mastercard",
       "region": "UK/EU",
-      "theme": "aurora",
+      "theme": "obsidian",
       "colors": [
-        "#065f46",
-        "#0ea5e9",
-        "#1e3a8a"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "metallic",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -3561,11 +3561,11 @@
       "issuer": "DBS",
       "network": "visa",
       "region": "APAC",
-      "theme": "obsidian",
+      "theme": "navy",
       "colors": [
-        "#18181b",
-        "#27272a",
-        "#7f1d1d"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -3582,14 +3582,14 @@
       "issuer": "UOB",
       "network": "visa",
       "region": "APAC",
-      "theme": "sapphire",
+      "theme": "pearl",
       "colors": [
-        "#0a2540",
-        "#1e40af",
-        "#071729"
+        "#f8fafc",
+        "#e2e8f0",
+        "#cbd5e1"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "pearl",
+      "textColor": "dark"
     },
     {
       "id": "card-ocbc-365",
@@ -3727,14 +3727,14 @@
       "issuer": "Cathay United",
       "network": "mastercard",
       "region": "APAC",
-      "theme": "jade",
+      "theme": "pearl",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#f8fafc",
+        "#e2e8f0",
+        "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-fubon-j",
@@ -3994,11 +3994,11 @@
       "issuer": "Gnosis Pay",
       "network": "visa",
       "region": "CRYPTO",
-      "theme": "emerald",
+      "theme": "obsidian",
       "colors": [
-        "#0f291e",
-        "#1e5b42",
-        "#091a13"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -4014,13 +4014,13 @@
       "issuer": "Nexo",
       "network": "mastercard",
       "region": "CRYPTO",
-      "theme": "sapphire",
+      "theme": "obsidian",
       "colors": [
-        "#101c3d",
-        "#2851a3",
-        "#091026"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -4034,13 +4034,13 @@
       "issuer": "Infini",
       "network": "visa",
       "region": "CRYPTO",
-      "theme": "violet",
+      "theme": "obsidian",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#110e2e"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "metallic",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -4074,13 +4074,13 @@
       "issuer": "Wirex",
       "network": "mastercard",
       "region": "CRYPTO",
-      "theme": "aurora",
+      "theme": "emerald",
       "colors": [
-        "#064e3b",
-        "#0d9488",
-        "#0f172a"
+        "#022c22",
+        "#047857",
+        "#031e16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -4094,13 +4094,13 @@
       "issuer": "MetaMask",
       "network": "mastercard",
       "region": "CRYPTO",
-      "theme": "copper",
+      "theme": "amber",
       "colors": [
-        "#431407",
+        "#6b3105",
         "#ea580c",
-        "#1c0a02"
+        "#3d1b02"
       ],
-      "finish": "matte",
+      "finish": "gloss",
       "textColor": "light"
     },
     {
@@ -4197,13 +4197,13 @@
       "issuer": "OCBC",
       "network": "visa",
       "region": "APAC",
-      "theme": "crimson",
+      "theme": "obsidian",
       "colors": [
-        "#7f1d1d",
-        "#ef4444",
-        "#18181b"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -4218,11 +4218,11 @@
       "issuer": "OCBC",
       "network": "mastercard",
       "region": "APAC",
-      "theme": "obsidian",
+      "theme": "navy",
       "colors": [
-        "#0f172a",
-        "#1e293b",
-        "#0284c7"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -4260,13 +4260,13 @@
       "issuer": "UOB",
       "network": "visa",
       "region": "APAC",
-      "theme": "sapphire",
+      "theme": "graphite",
       "colors": [
-        "#0c192c",
-        "#1d4ed8",
-        "#090d16"
+        "#1f2937",
+        "#4b5563",
+        "#111827"
       ],
-      "finish": "metallic",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -4301,14 +4301,14 @@
       "issuer": "American Express",
       "network": "amex",
       "region": "APAC",
-      "theme": "platinum",
+      "theme": "obsidian",
       "colors": [
-        "#cbd5e1",
-        "#e2e8f0",
-        "#94a3b8"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "metallic",
-      "textColor": "dark"
+      "finish": "matte",
+      "textColor": "light"
     },
     {
       "id": "card-hyundai-kr",
@@ -4321,13 +4321,13 @@
       "issuer": "Hyundai Card",
       "network": "visa",
       "region": "APAC",
-      "theme": "obsidian",
+      "theme": "sapphire",
       "colors": [
-        "#18181b",
-        "#27272a",
-        "#000000"
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
-      "finish": "matte",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -4361,13 +4361,13 @@
       "issuer": "CommBank",
       "network": "mastercard",
       "region": "APAC",
-      "theme": "gold",
+      "theme": "obsidian",
       "colors": [
-        "#29200a",
-        "#ca8a04",
-        "#1c1404"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "metallic",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -4501,11 +4501,11 @@
       "issuer": "RBC",
       "network": "visa",
       "region": "US",
-      "theme": "obsidian",
+      "theme": "navy",
       "colors": [
-        "#0c192c",
-        "#1e3a8a",
-        "#090d16"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -4560,11 +4560,11 @@
       "issuer": "BNP Paribas",
       "network": "visa",
       "region": "UK/EU",
-      "theme": "emerald",
+      "theme": "gold",
       "colors": [
-        "#022c22",
-        "#059669",
-        "#011c15"
+        "#423009",
+        "#a17922",
+        "#261b04"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -4580,14 +4580,14 @@
       "issuer": "BoursoBank",
       "network": "visa",
       "region": "UK/EU",
-      "theme": "obsidian",
+      "theme": "silver",
       "colors": [
-        "#111827",
-        "#334155",
-        "#be185d"
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-ing-orange",
@@ -4600,11 +4600,11 @@
       "issuer": "ING",
       "network": "mastercard",
       "region": "UK/EU",
-      "theme": "copper",
+      "theme": "amber",
       "colors": [
-        "#9a3412",
-        "#f97316",
-        "#431407"
+        "#6b3105",
+        "#ea580c",
+        "#3d1b02"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -4662,13 +4662,13 @@
       "issuer": "Bank of China (Hong Kong)",
       "network": "unionpay",
       "region": "HK",
-      "theme": "emerald",
+      "theme": "gold",
       "colors": [
-        "#064e3b",
-        "#10b981",
-        "#022c22"
+        "#423009",
+        "#a17922",
+        "#261b04"
       ],
-      "finish": "matte",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -4683,13 +4683,13 @@
       "issuer": "Bank of China (Hong Kong)",
       "network": "visa",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "sapphire",
       "colors": [
-        "#5c0b1b",
-        "#be123c",
-        "#2e050d"
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -4723,11 +4723,11 @@
       "issuer": "American Express",
       "network": "amex",
       "region": "HK",
-      "theme": "emerald",
+      "theme": "navy",
       "colors": [
-        "#063b2c",
-        "#0f766e",
-        "#032018"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -4742,13 +4742,13 @@
       "issuer": "AEON Credit",
       "network": "visa",
       "region": "HK",
-      "theme": "rose",
+      "theme": "sapphire",
       "colors": [
-        "#4a0d38",
-        "#db2777",
-        "#311042"
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -4781,13 +4781,13 @@
       "issuer": "PrimeCredit",
       "network": "unionpay",
       "region": "HK",
-      "theme": "aurora",
+      "theme": "obsidian",
       "colors": [
-        "#0c2d5c",
-        "#2563eb",
-        "#7c3aed"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -4821,14 +4821,14 @@
       "issuer": "Dah Sing Bank",
       "network": "visa",
       "region": "HK",
-      "theme": "sapphire",
+      "theme": "silver",
       "colors": [
-        "#0a1d3b",
-        "#1d4ed8",
-        "#090d16"
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-cncbi-motion",
@@ -4841,13 +4841,13 @@
       "issuer": "China CITIC Bank International",
       "network": "mastercard",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "obsidian",
       "colors": [
-        "#7f1d1d",
-        "#ea580c",
-        "#18181b"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -4861,13 +4861,13 @@
       "issuer": "Fubon Bank (Hong Kong)",
       "network": "visa",
       "region": "HK",
-      "theme": "sapphire",
+      "theme": "rose",
       "colors": [
-        "#0369a1",
-        "#0ea5e9",
-        "#082f49"
+        "#4a0d2d",
+        "#be185d",
+        "#260617"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -4901,11 +4901,11 @@
       "issuer": "ICBC (Asia)",
       "network": "unionpay",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "navy",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#2d060a"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -4959,11 +4959,11 @@
       "issuer": "livi bank",
       "network": "mastercard",
       "region": "HK",
-      "theme": "copper",
+      "theme": "graphite",
       "colors": [
-        "#9a3412",
-        "#fb7185",
-        "#4c0519"
+        "#1f2937",
+        "#4b5563",
+        "#111827"
       ],
       "finish": "matte",
       "textColor": "light"
@@ -4998,11 +4998,11 @@
       "issuer": "PAObank",
       "network": "visa",
       "region": "HK",
-      "theme": "copper",
+      "theme": "amber",
       "colors": [
-        "#7c2d12",
-        "#f97316",
-        "#1e293b"
+        "#6b3105",
+        "#ea580c",
+        "#3d1b02"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -5139,13 +5139,13 @@
       "issuer": "SoFi",
       "network": "mastercard",
       "region": "US",
-      "theme": "aurora",
+      "theme": "sapphire",
       "colors": [
-        "#042f4b",
-        "#06b6d4",
-        "#083344"
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
-      "finish": "matte",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -5179,14 +5179,14 @@
       "issuer": "HSBC",
       "network": "unionpay",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "silver",
       "colors": [
-        "#680c15",
-        "#b91c1c",
-        "#18181b"
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "dark"
     },
     {
       "id": "card-hangseng-prestige",
@@ -5330,8 +5330,14 @@
       "issuer": "Credit Saison",
       "network": "visa",
       "region": "APAC",
-      "theme": "sapphire",
-      "finish": "gloss"
+      "theme": "pearl",
+      "finish": "pearl",
+      "colors": [
+        "#f8fafc",
+        "#e2e8f0",
+        "#cbd5e1"
+      ],
+      "textColor": "dark"
     },
     {
       "id": "card-paypay",
@@ -5356,8 +5362,14 @@
       "issuer": "APLUS",
       "network": "jcb",
       "region": "APAC",
-      "theme": "emerald",
-      "finish": "metallic"
+      "theme": "obsidian",
+      "finish": "matte",
+      "colors": [
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
+      ],
+      "textColor": "light"
     },
     {
       "id": "card-jal",
@@ -5369,8 +5381,14 @@
       "issuer": "JAL",
       "network": "jcb",
       "region": "APAC",
-      "theme": "crimson",
-      "finish": "gloss"
+      "theme": "silver",
+      "finish": "metallic",
+      "colors": [
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
+      ],
+      "textColor": "dark"
     },
     {
       "id": "card-hsbc-gold-visa",
@@ -5385,14 +5403,14 @@
       "issuer": "HSBC",
       "network": "visa",
       "region": "HK",
-      "theme": "champagne",
+      "theme": "graphite",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#1f2937",
+        "#4b5563",
+        "#111827"
       ],
-      "finish": "metallic",
-      "textColor": "dark"
+      "finish": "matte",
+      "textColor": "light"
     },
     {
       "id": "card-hsbc-easy",
@@ -5408,13 +5426,13 @@
       "issuer": "HSBC",
       "network": "visa",
       "region": "HK",
-      "theme": "jade",
+      "theme": "navy",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
-      "finish": "pearl",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -5432,14 +5450,14 @@
       "issuer": "HSBC",
       "network": "visa",
       "region": "HK",
-      "theme": "champagne",
+      "theme": "graphite",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#1f2937",
+        "#4b5563",
+        "#111827"
       ],
-      "finish": "metallic",
-      "textColor": "dark"
+      "finish": "matte",
+      "textColor": "light"
     },
     {
       "id": "card-scb-priority",
@@ -5561,13 +5579,13 @@
       "issuer": "Citibank",
       "network": "visa",
       "region": "HK",
-      "theme": "amber",
+      "theme": "navy",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -5582,13 +5600,13 @@
       "issuer": "Hang Seng Bank",
       "network": "visa",
       "region": "HK",
-      "theme": "teal",
+      "theme": "navy",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -5625,14 +5643,14 @@
       "issuer": "Hang Seng Bank",
       "network": "unionpay",
       "region": "HK",
-      "theme": "emerald",
+      "theme": "silver",
       "colors": [
-        "#004d40",
-        "#00897b",
-        "#002a23"
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "metallic",
+      "textColor": "dark"
     },
     {
       "id": "card-boc-gba-youth",
@@ -5650,11 +5668,11 @@
       "issuer": "Bank of China (Hong Kong)",
       "network": "unionpay",
       "region": "HK",
-      "theme": "teal",
+      "theme": "crimson",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#680c15",
+        "#b91c1c",
+        "#2d060a"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -5673,14 +5691,14 @@
       "issuer": "Bank of China (Hong Kong)",
       "network": "unionpay",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "silver",
       "colors": [
-        "#7f0d16",
-        "#c8102e",
-        "#4a060c"
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "metallic",
+      "textColor": "dark"
     },
     {
       "id": "card-boc-visa-infinite",
@@ -5755,11 +5773,11 @@
       "issuer": "DBS",
       "network": "visa",
       "region": "HK",
-      "theme": "teal",
+      "theme": "aurora",
       "colors": [
-        "#063b3f",
+        "#0f172a",
         "#0d9488",
-        "#032224"
+        "#312e81"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -5776,14 +5794,14 @@
       "issuer": "DBS",
       "network": "visa",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "pearl",
       "colors": [
-        "#8b0000",
-        "#e11d2a",
-        "#4d0000"
+        "#f8fafc",
+        "#e2e8f0",
+        "#cbd5e1"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "pearl",
+      "textColor": "dark"
     },
     {
       "id": "card-bea-goal",
@@ -5817,14 +5835,14 @@
       "issuer": "Bank of East Asia",
       "network": "unionpay",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "silver",
       "colors": [
-        "#7f1d1d",
-        "#dc2626",
-        "#450a0a"
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "metallic",
+      "textColor": "dark"
     },
     {
       "id": "card-dahsing-myauto",
@@ -5882,13 +5900,13 @@
       "issuer": "Dah Sing Bank",
       "network": "unionpay",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "navy",
       "colors": [
-        "#8b1020",
-        "#d6213a",
-        "#4f0911"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -5905,13 +5923,13 @@
       "issuer": "China CITIC Bank International",
       "network": "unionpay",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "graphite",
       "colors": [
-        "#7a0b14",
-        "#c81e2b",
-        "#45060b"
+        "#1f2937",
+        "#4b5563",
+        "#111827"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -5928,13 +5946,13 @@
       "issuer": "ICBC (Asia)",
       "network": "unionpay",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "obsidian",
       "colors": [
-        "#8b0a14",
-        "#c7000b",
-        "#4d050b"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -6082,11 +6100,11 @@
       "issuer": "sim",
       "network": "mastercard",
       "region": "HK",
-      "theme": "indigo",
+      "theme": "amber",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#6b3105",
+        "#ea580c",
+        "#3d1b02"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -6124,14 +6142,14 @@
       "issuer": "OCBC Bank (Hong Kong)",
       "network": "visa",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "platinum",
       "colors": [
-        "#8b0b12",
-        "#e30613",
-        "#4f060a"
+        "#bfc6d1",
+        "#e5e9f0",
+        "#959eab"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "metallic",
+      "textColor": "dark"
     },
     {
       "id": "card-fubon-platinum",
@@ -6144,11 +6162,11 @@
       "issuer": "Fubon Bank (Hong Kong)",
       "network": "visa",
       "region": "HK",
-      "theme": "emerald",
+      "theme": "navy",
       "colors": [
-        "#004f45",
-        "#00a19a",
-        "#002b26"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -6185,13 +6203,13 @@
       "issuer": "PrimeCredit",
       "network": "visa",
       "region": "HK",
-      "theme": "sapphire",
+      "theme": "emerald",
       "colors": [
-        "#0c2d5a",
-        "#2563eb",
-        "#061a36"
+        "#022c22",
+        "#047857",
+        "#031e16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -6295,13 +6313,13 @@
       "issuer": "Tai Fung Bank",
       "network": "unionpay",
       "region": "APAC",
-      "theme": "crimson",
+      "theme": "navy",
       "colors": [
-        "#7a0e14",
-        "#cf2a2a",
-        "#45080b"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -6317,13 +6335,13 @@
       "issuer": "ICBC (Macau)",
       "network": "mastercard",
       "region": "APAC",
-      "theme": "crimson",
+      "theme": "obsidian",
       "colors": [
-        "#8b0a14",
-        "#c7000b",
-        "#4d050b"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -6339,14 +6357,14 @@
       "issuer": "Luso International Bank",
       "network": "unionpay",
       "region": "APAC",
-      "theme": "champagne",
+      "theme": "navy",
       "colors": [
-        "#b89b6a",
-        "#e6d2aa",
-        "#8c7144"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "light"
     },
     {
       "id": "card-macaupass",
@@ -6360,13 +6378,13 @@
       "issuer": "Macau Pass",
       "network": "other",
       "region": "APAC",
-      "theme": "sapphire",
+      "theme": "emerald",
       "colors": [
-        "#003e7e",
-        "#0094d9",
-        "#00244a"
+        "#022c22",
+        "#047857",
+        "#031e16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -6401,14 +6419,14 @@
       "issuer": "OCBC Bank (Hong Kong)",
       "network": "unionpay",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "platinum",
       "colors": [
-        "#8b0b12",
-        "#e30613",
-        "#4f060a"
+        "#bfc6d1",
+        "#e5e9f0",
+        "#959eab"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "metallic",
+      "textColor": "dark"
     },
     {
       "id": "card-icbc-jointpublishing",
@@ -6489,13 +6507,13 @@
       "issuer": "CCB (Asia)",
       "network": "unionpay",
       "region": "HK",
-      "theme": "amber",
+      "theme": "navy",
       "colors": [
-        "#6b3105",
-        "#ea580c",
-        "#3d1b02"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -6555,13 +6573,13 @@
       "issuer": "ICBC (Macau)",
       "network": "visa",
       "region": "APAC",
-      "theme": "crimson",
+      "theme": "sapphire",
       "colors": [
-        "#7a0e14",
-        "#d0202e",
-        "#45080b"
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -6621,14 +6639,14 @@
       "issuer": "Bank of China (Hong Kong)",
       "network": "visa",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "pearl",
       "colors": [
-        "#7f0d16",
-        "#c8102e",
-        "#4a060c"
+        "#f8fafc",
+        "#e2e8f0",
+        "#cbd5e1"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "pearl",
+      "textColor": "dark"
     },
     {
       "id": "card-boc-icard",
@@ -6691,14 +6709,14 @@
       "issuer": "Bank of China (Hong Kong)",
       "network": "visa",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "silver",
       "colors": [
-        "#8b0a14",
-        "#d62828",
-        "#4d050a"
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "metallic",
+      "textColor": "dark"
     },
     {
       "id": "card-citi-clear",
@@ -6713,14 +6731,14 @@
       "issuer": "Citibank",
       "network": "visa",
       "region": "HK",
-      "theme": "sapphire",
+      "theme": "pearl",
       "colors": [
-        "#0284c7",
-        "#38bdf8",
-        "#0369a1"
+        "#f8fafc",
+        "#e2e8f0",
+        "#cbd5e1"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "pearl",
+      "textColor": "dark"
     },
     {
       "id": "card-citi-ultima",
@@ -6756,14 +6774,14 @@
       "issuer": "Bank of East Asia",
       "network": "jcb",
       "region": "HK",
-      "theme": "platinum",
+      "theme": "crimson",
       "colors": [
-        "#52525b",
-        "#a1a1aa",
-        "#27272a"
+        "#680c15",
+        "#b91c1c",
+        "#2d060a"
       ],
-      "finish": "metallic",
-      "textColor": "dark"
+      "finish": "gloss",
+      "textColor": "light"
     },
     {
       "id": "card-dahsing-ana",
@@ -6846,11 +6864,11 @@
       "issuer": "CMB Wing Lung",
       "network": "mastercard",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "navy",
       "colors": [
-        "#7a0b14",
-        "#c81e2b",
-        "#45060b"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
       "finish": "metallic",
       "textColor": "light"
@@ -7072,13 +7090,13 @@
       "issuer": "Standard Chartered",
       "network": "mastercard",
       "region": "HK",
-      "theme": "jade",
+      "theme": "navy",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
-      "finish": "pearl",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -7228,13 +7246,13 @@
       "issuer": "China CITIC Bank International",
       "network": "mastercard",
       "region": "HK",
-      "theme": "indigo",
+      "theme": "obsidian",
       "colors": [
-        "#1e1b4b",
-        "#4338ca",
-        "#0f0d29"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -7272,11 +7290,11 @@
       "issuer": "PrimeCredit",
       "network": "visa",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "amber",
       "colors": [
-        "#7f1d1d",
-        "#ef4444",
-        "#450a0a"
+        "#6b3105",
+        "#ea580c",
+        "#3d1b02"
       ],
       "finish": "gloss",
       "textColor": "light"
@@ -7295,13 +7313,13 @@
       "issuer": "HSBC",
       "network": "mastercard",
       "region": "HK",
-      "theme": "crimson",
+      "theme": "navy",
       "colors": [
-        "#8b0a14",
-        "#db0011",
-        "#4d050a"
+        "#071426",
+        "#163a6b",
+        "#040b16"
       ],
-      "finish": "matte",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -7881,14 +7899,14 @@
       "issuer": "E.SUN Bank",
       "network": "visa",
       "region": "APAC",
-      "theme": "teal",
+      "theme": "pearl",
       "colors": [
-        "#063b3f",
-        "#0d9488",
-        "#032224"
+        "#f8fafc",
+        "#e2e8f0",
+        "#cbd5e1"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "pearl",
+      "textColor": "dark"
     },
     {
       "id": "card-esun-kumamon",
@@ -7904,13 +7922,13 @@
       "issuer": "E.SUN Bank",
       "network": "jcb",
       "region": "APAC",
-      "theme": "obsidian",
+      "theme": "sapphire",
       "colors": [
-        "#18181b",
-        "#dc2626",
-        "#09090b"
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -7926,13 +7944,13 @@
       "issuer": "Taipei Fubon Bank",
       "network": "visa",
       "region": "APAC",
-      "theme": "crimson",
+      "theme": "obsidian",
       "colors": [
-        "#7f1d1d",
-        "#dc2626",
-        "#450a0a"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "gloss",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -7971,14 +7989,14 @@
       "issuer": "Bank SinoPac",
       "network": "visa",
       "region": "APAC",
-      "theme": "jade",
+      "theme": "silver",
       "colors": [
-        "#054a36",
-        "#10b981",
-        "#022b1f"
+        "#8a929e",
+        "#d4d8df",
+        "#5b626d"
       ],
-      "finish": "pearl",
-      "textColor": "light"
+      "finish": "metallic",
+      "textColor": "dark"
     },
     {
       "id": "card-sinopac-sport",
@@ -7993,13 +8011,13 @@
       "issuer": "Bank SinoPac",
       "network": "mastercard",
       "region": "APAC",
-      "theme": "crimson",
+      "theme": "sapphire",
       "colors": [
-        "#7f0d16",
-        "#e11d48",
-        "#4a060c"
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
-      "finish": "gloss",
+      "finish": "metallic",
       "textColor": "light"
     },
     {
@@ -8080,13 +8098,13 @@
       "issuer": "HSBC Taiwan",
       "network": "visa",
       "region": "APAC",
-      "theme": "sapphire",
+      "theme": "obsidian",
       "colors": [
-        "#0c2340",
-        "#1d4ed8",
-        "#06142a"
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
       ],
-      "finish": "metallic",
+      "finish": "matte",
       "textColor": "light"
     },
     {
@@ -8102,14 +8120,14 @@
       "issuer": "Mega Bank",
       "network": "mastercard",
       "region": "APAC",
-      "theme": "crimson",
+      "theme": "pearl",
       "colors": [
-        "#7f1d1d",
-        "#dc2626",
-        "#450a0a"
+        "#f8fafc",
+        "#e2e8f0",
+        "#cbd5e1"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "pearl",
+      "textColor": "dark"
     },
     {
       "id": "card-huanan-ionline",
@@ -8123,14 +8141,14 @@
       "issuer": "Hua Nan Bank",
       "network": "mastercard",
       "region": "APAC",
-      "theme": "crimson",
+      "theme": "pearl",
       "colors": [
-        "#8b0a14",
-        "#d91e2a",
-        "#4d050a"
+        "#f8fafc",
+        "#e2e8f0",
+        "#cbd5e1"
       ],
-      "finish": "gloss",
-      "textColor": "light"
+      "finish": "pearl",
+      "textColor": "dark"
     },
     {
       "id": "card-first-ileo",
