@@ -1,5 +1,5 @@
 {
-  "version": 51,
+  "version": 52,
   "updatedAt": "2026-12-11",
   "providers": [
     {
@@ -9067,6 +9067,207 @@
       ],
       "finish": "pearl",
       "textColor": "dark"
+    },
+    {
+      "id": "card-jupiter",
+      "name": "Jupiter Card (Solana)",
+      "aliases": [
+        "jupiter",
+        "jup",
+        "solana",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Jupiter",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "aurora",
+      "colors": [
+        "#0f172a",
+        "#0d9488",
+        "#312e81"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-plasma-one",
+      "name": "Plasma One Card",
+      "aliases": [
+        "plasma",
+        "plasma one",
+        "xpl",
+        "usdt",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Plasma",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "obsidian",
+      "colors": [
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ledger-cl",
+      "name": "CL Card (Ledger)",
+      "aliases": [
+        "ledger",
+        "cl card",
+        "baanx",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Ledger",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "obsidian",
+      "colors": [
+        "#0f172a",
+        "#1e293b",
+        "#090d16"
+      ],
+      "finish": "matte",
+      "textColor": "light"
+    },
+    {
+      "id": "card-tria",
+      "name": "Tria Signature Card",
+      "aliases": [
+        "tria",
+        "tria card",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Tria",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "graphite",
+      "colors": [
+        "#1f2937",
+        "#4b5563",
+        "#111827"
+      ],
+      "finish": "metallic",
+      "textColor": "light"
+    },
+    {
+      "id": "card-holyheld",
+      "name": "Holyheld Card",
+      "aliases": [
+        "holyheld",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Holyheld",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "indigo",
+      "colors": [
+        "#1e1b4b",
+        "#4338ca",
+        "#0f0d29"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-solflare",
+      "name": "Solflare Card",
+      "aliases": [
+        "solflare",
+        "solana",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Solflare",
+      "network": "mastercard",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "amber",
+      "colors": [
+        "#6b3105",
+        "#ea580c",
+        "#3d1b02"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-argent-ready",
+      "name": "Ready / Argent Card",
+      "aliases": [
+        "argent",
+        "ready",
+        "starknet",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Argent",
+      "network": "mastercard",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "coral",
+      "colors": [
+        "#7c1d32",
+        "#f43f5e",
+        "#4a0e1b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-kraken",
+      "name": "Kraken Card",
+      "aliases": [
+        "kraken",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Kraken",
+      "network": "mastercard",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "violet",
+      "colors": [
+        "#240b4c",
+        "#6d28d9",
+        "#15072e"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-wirex-one",
+      "name": "Wirex One",
+      "aliases": [
+        "wirex",
+        "wirex one",
+        "u卡",
+        "crypto"
+      ],
+      "issuer": "Wirex",
+      "network": "visa",
+      "cardSubtype": "debit",
+      "region": "CRYPTO",
+      "theme": "teal",
+      "colors": [
+        "#063b3f",
+        "#0d9488",
+        "#032224"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
     }
   ],
   "bills": [
