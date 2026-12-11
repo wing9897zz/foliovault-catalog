@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "updatedAt": "2026-12-11",
   "providers": [
     {
@@ -8916,7 +8916,8 @@
       ],
       "issuer": "IRD",
       "billSubtype": "tax",
-      "domain": "ird.gov.hk"
+      "domain": "ird.gov.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-td-hk",
@@ -8931,7 +8932,8 @@
       ],
       "issuer": "Transport Dept",
       "billSubtype": "tax",
-      "domain": "td.gov.hk"
+      "domain": "td.gov.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-ha-hk",
@@ -8945,7 +8947,8 @@
       ],
       "issuer": "Hospital Authority",
       "billSubtype": "other",
-      "domain": "ha.org.hk"
+      "domain": "ha.org.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-housing-hk",
@@ -8959,7 +8962,8 @@
       ],
       "issuer": "Housing Authority",
       "billSubtype": "rent",
-      "domain": "www.housingauthority.gov.hk"
+      "domain": "www.housingauthority.gov.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-management-fee",
@@ -8971,7 +8975,8 @@
         "香港"
       ],
       "issuer": "Property Management",
-      "billSubtype": "rent"
+      "billSubtype": "rent",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-parking-hk",
@@ -8983,7 +8988,8 @@
         "停車場"
       ],
       "issuer": "Car Park",
-      "billSubtype": "rent"
+      "billSubtype": "rent",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-bowtie-hk",
@@ -8997,7 +9003,8 @@
       ],
       "issuer": "Bowtie",
       "billSubtype": "insurance",
-      "domain": "bowtie.com.hk"
+      "domain": "bowtie.com.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-zurich-hk",
@@ -9010,7 +9017,8 @@
       ],
       "issuer": "Zurich",
       "billSubtype": "insurance",
-      "domain": "zurich.com.hk"
+      "domain": "zurich.com.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-bluecross-hk",
@@ -9023,7 +9031,8 @@
       ],
       "issuer": "Blue Cross",
       "billSubtype": "insurance",
-      "domain": "bluecross.com.hk"
+      "domain": "bluecross.com.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-chubb-hk",
@@ -9036,7 +9045,8 @@
       ],
       "issuer": "Chubb",
       "billSubtype": "insurance",
-      "domain": "chubb.com"
+      "domain": "chubb.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-ctflife-hk",
@@ -9051,7 +9061,8 @@
       ],
       "issuer": "CTF Life",
       "billSubtype": "insurance",
-      "domain": "ctflife.com.hk"
+      "domain": "ctflife.com.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-citybus-hk",
@@ -9064,7 +9075,8 @@
       ],
       "issuer": "Citybus",
       "billSubtype": "other",
-      "domain": "citybus.com.hk"
+      "domain": "citybus.com.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-tw-water",
@@ -9078,7 +9090,8 @@
       ],
       "issuer": "Taiwan Water",
       "billSubtype": "water",
-      "domain": "www.water.gov.tw"
+      "domain": "www.water.gov.tw",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-taipei-water",
@@ -9092,7 +9105,8 @@
       ],
       "issuer": "Taipei Water",
       "billSubtype": "water",
-      "domain": "www.water.gov.taipei"
+      "domain": "www.water.gov.taipei",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-taiwanmobile",
@@ -9107,7 +9121,8 @@
       ],
       "issuer": "Taiwan Mobile",
       "billSubtype": "esim",
-      "domain": "taiwanmobile.com"
+      "domain": "taiwanmobile.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-fareastone",
@@ -9121,7 +9136,8 @@
       ],
       "issuer": "Far EasTone",
       "billSubtype": "esim",
-      "domain": "fetnet.net"
+      "domain": "fetnet.net",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-etc-tw",
@@ -9135,7 +9151,8 @@
       ],
       "issuer": "FETC",
       "billSubtype": "other",
-      "domain": "fetc.net.tw"
+      "domain": "fetc.net.tw",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-nhi-tw",
@@ -9148,7 +9165,8 @@
       ],
       "issuer": "NHI",
       "billSubtype": "insurance",
-      "domain": "www.nhi.gov.tw"
+      "domain": "www.nhi.gov.tw",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-cem-mo",
@@ -9161,7 +9179,8 @@
       ],
       "issuer": "CEM",
       "billSubtype": "electricity",
-      "domain": "cem-macau.com"
+      "domain": "cem-macau.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-macaowater",
@@ -9174,7 +9193,8 @@
       ],
       "issuer": "Macao Water",
       "billSubtype": "water",
-      "domain": "www.macaowater.com"
+      "domain": "www.macaowater.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-ctm-mo",
@@ -9189,7 +9209,8 @@
       "issuer": "CTM",
       "billSubtype": "esim",
       "domain": "ctm.net",
-      "logo": "logos/bill-ctm-mo.png"
+      "logo": "logos/bill-ctm-mo.png",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-azure",
@@ -9203,7 +9224,8 @@
       ],
       "issuer": "Microsoft",
       "billSubtype": "other",
-      "domain": "azure.microsoft.com"
+      "domain": "azure.microsoft.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-aws",
@@ -9216,7 +9238,8 @@
       ],
       "issuer": "Amazon",
       "billSubtype": "other",
-      "domain": "aws.amazon.com"
+      "domain": "aws.amazon.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-gcp",
@@ -9229,7 +9252,8 @@
       ],
       "issuer": "Google",
       "billSubtype": "other",
-      "domain": "cloud.google.com"
+      "domain": "cloud.google.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-cloudflare",
@@ -9242,7 +9266,8 @@
       ],
       "issuer": "Cloudflare",
       "billSubtype": "other",
-      "domain": "cloudflare.com"
+      "domain": "cloudflare.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-digitalocean",
@@ -9254,7 +9279,8 @@
       ],
       "issuer": "DigitalOcean",
       "billSubtype": "other",
-      "domain": "digitalocean.com"
+      "domain": "digitalocean.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-vercel",
@@ -9266,7 +9292,8 @@
       ],
       "issuer": "Vercel",
       "billSubtype": "other",
-      "domain": "vercel.com"
+      "domain": "vercel.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-oracle-cloud",
@@ -9279,7 +9306,8 @@
       ],
       "issuer": "Oracle",
       "billSubtype": "other",
-      "domain": "oracle.com"
+      "domain": "oracle.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-aliyun",
@@ -9292,7 +9320,8 @@
       ],
       "issuer": "Alibaba Cloud",
       "billSubtype": "other",
-      "domain": "alibabacloud.com"
+      "domain": "alibabacloud.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-tencent-cloud",
@@ -9304,7 +9333,8 @@
       ],
       "issuer": "Tencent Cloud",
       "billSubtype": "other",
-      "domain": "intl.cloud.tencent.com"
+      "domain": "intl.cloud.tencent.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-linode",
@@ -9317,7 +9347,8 @@
       ],
       "issuer": "Akamai",
       "billSubtype": "other",
-      "domain": "linode.com"
+      "domain": "linode.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-vultr",
@@ -9329,7 +9360,8 @@
       ],
       "issuer": "Vultr",
       "billSubtype": "other",
-      "domain": "vultr.com"
+      "domain": "vultr.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-hetzner",
@@ -9342,7 +9374,8 @@
       ],
       "issuer": "Hetzner",
       "billSubtype": "other",
-      "domain": "hetzner.com"
+      "domain": "hetzner.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-godaddy",
@@ -9354,7 +9387,8 @@
       ],
       "issuer": "GoDaddy",
       "billSubtype": "other",
-      "domain": "godaddy.com"
+      "domain": "godaddy.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-namecheap",
@@ -9366,7 +9400,8 @@
       ],
       "issuer": "Namecheap",
       "billSubtype": "other",
-      "domain": "namecheap.com"
+      "domain": "namecheap.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-porkbun",
@@ -9378,7 +9413,8 @@
       ],
       "issuer": "Porkbun",
       "billSubtype": "other",
-      "domain": "porkbun.com"
+      "domain": "porkbun.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-netflix-gift",
@@ -9392,7 +9428,8 @@
       ],
       "issuer": "Apple",
       "billSubtype": "other",
-      "domain": "apple.com"
+      "domain": "apple.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-google-play",
@@ -9405,7 +9442,8 @@
       ],
       "issuer": "Google",
       "billSubtype": "other",
-      "domain": "one.google.com"
+      "domain": "one.google.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-microsoft-store",
@@ -9418,7 +9456,8 @@
       ],
       "issuer": "Microsoft",
       "billSubtype": "other",
-      "domain": "microsoft.com"
+      "domain": "microsoft.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-amazon-prime",
@@ -9430,7 +9469,8 @@
       ],
       "issuer": "Amazon",
       "billSubtype": "other",
-      "domain": "amazon.com"
+      "domain": "amazon.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-paypal-fee",
@@ -9441,7 +9481,8 @@
       ],
       "issuer": "PayPal",
       "billSubtype": "other",
-      "domain": "paypal.com"
+      "domain": "paypal.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-stripe-fee",
@@ -9453,7 +9494,8 @@
       ],
       "issuer": "Stripe",
       "billSubtype": "other",
-      "domain": "stripe.com"
+      "domain": "stripe.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-shopify",
@@ -9465,7 +9507,8 @@
       ],
       "issuer": "Shopify",
       "billSubtype": "other",
-      "domain": "shopify.com"
+      "domain": "shopify.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-wix",
@@ -9477,7 +9520,8 @@
       ],
       "issuer": "Wix",
       "billSubtype": "other",
-      "domain": "wix.com"
+      "domain": "wix.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-squarespace",
@@ -9489,7 +9533,8 @@
       ],
       "issuer": "Squarespace",
       "billSubtype": "other",
-      "domain": "squarespace.com"
+      "domain": "squarespace.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-wordpress",
@@ -9501,7 +9546,8 @@
       ],
       "issuer": "Automattic",
       "billSubtype": "other",
-      "domain": "wordpress.com"
+      "domain": "wordpress.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-ovh",
@@ -9514,7 +9560,8 @@
       ],
       "issuer": "OVHcloud",
       "billSubtype": "other",
-      "domain": "ovhcloud.com"
+      "domain": "ovhcloud.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-ibm-cloud",
@@ -9526,7 +9573,8 @@
       ],
       "issuer": "IBM",
       "billSubtype": "other",
-      "domain": "cloud.ibm.com"
+      "domain": "cloud.ibm.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-salesforce",
@@ -9537,7 +9585,8 @@
       ],
       "issuer": "Salesforce",
       "billSubtype": "other",
-      "domain": "salesforce.com"
+      "domain": "salesforce.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-atlassian",
@@ -9550,7 +9599,8 @@
       ],
       "issuer": "Atlassian",
       "billSubtype": "other",
-      "domain": "atlassian.com"
+      "domain": "atlassian.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-twilio",
@@ -9562,7 +9612,8 @@
       ],
       "issuer": "Twilio",
       "billSubtype": "other",
-      "domain": "twilio.com"
+      "domain": "twilio.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-sendgrid",
@@ -9575,7 +9626,8 @@
       ],
       "issuer": "Twilio",
       "billSubtype": "other",
-      "domain": "sendgrid.com"
+      "domain": "sendgrid.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-hubspot",
@@ -9587,7 +9639,8 @@
       ],
       "issuer": "HubSpot",
       "billSubtype": "other",
-      "domain": "hubspot.com"
+      "domain": "hubspot.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-zendesk",
@@ -9598,7 +9651,8 @@
       ],
       "issuer": "Zendesk",
       "billSubtype": "other",
-      "domain": "zendesk.com"
+      "domain": "zendesk.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-datadog",
@@ -9609,7 +9663,8 @@
       ],
       "issuer": "Datadog",
       "billSubtype": "other",
-      "domain": "datadoghq.com"
+      "domain": "datadoghq.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-uber",
@@ -9621,7 +9676,8 @@
       ],
       "issuer": "Uber",
       "billSubtype": "other",
-      "domain": "uber.com"
+      "domain": "uber.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-grab",
@@ -9633,7 +9689,8 @@
       ],
       "issuer": "Grab",
       "billSubtype": "other",
-      "domain": "grab.com"
+      "domain": "grab.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-airbnb",
@@ -9645,7 +9702,8 @@
       ],
       "issuer": "Airbnb",
       "billSubtype": "rent",
-      "domain": "airbnb.com"
+      "domain": "airbnb.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-wework",
@@ -9657,7 +9715,8 @@
       ],
       "issuer": "WeWork",
       "billSubtype": "rent",
-      "domain": "wework.com"
+      "domain": "wework.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-o2-uk",
@@ -9669,7 +9728,8 @@
       ],
       "issuer": "Telefónica",
       "billSubtype": "esim",
-      "domain": "o2.co.uk"
+      "domain": "o2.co.uk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-three-uk",
@@ -9682,7 +9742,8 @@
       ],
       "issuer": "Three",
       "billSubtype": "esim",
-      "domain": "three.co.uk"
+      "domain": "three.co.uk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-sky-mobile",
@@ -9694,7 +9755,8 @@
       ],
       "issuer": "Sky",
       "billSubtype": "internet",
-      "domain": "sky.com"
+      "domain": "sky.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-virgin-media",
@@ -9706,7 +9768,8 @@
       ],
       "issuer": "Virgin Media",
       "billSubtype": "internet",
-      "domain": "virginmedia.com"
+      "domain": "virginmedia.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-cox",
@@ -9718,7 +9781,8 @@
       ],
       "issuer": "Cox",
       "billSubtype": "internet",
-      "domain": "cox.com"
+      "domain": "cox.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-centurylink",
@@ -9731,7 +9795,8 @@
       ],
       "issuer": "Lumen",
       "billSubtype": "internet",
-      "domain": "lumen.com"
+      "domain": "lumen.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-frontier",
@@ -9743,7 +9808,8 @@
       ],
       "issuer": "Frontier",
       "billSubtype": "internet",
-      "domain": "frontier.com"
+      "domain": "frontier.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-optus",
@@ -9755,7 +9821,8 @@
       ],
       "issuer": "Optus",
       "billSubtype": "esim",
-      "domain": "optus.com.au"
+      "domain": "optus.com.au",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-vodafone-au",
@@ -9767,7 +9834,8 @@
       ],
       "issuer": "Vodafone",
       "billSubtype": "esim",
-      "domain": "www.vodafone.com.au"
+      "domain": "www.vodafone.com.au",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-spark-nz",
@@ -9779,7 +9847,8 @@
       ],
       "issuer": "Spark",
       "billSubtype": "esim",
-      "domain": "spark.co.nz"
+      "domain": "spark.co.nz",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-bell-ca",
@@ -9791,7 +9860,8 @@
       ],
       "issuer": "Bell",
       "billSubtype": "esim",
-      "domain": "bell.ca"
+      "domain": "bell.ca",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-telus",
@@ -9803,7 +9873,8 @@
       ],
       "issuer": "TELUS",
       "billSubtype": "esim",
-      "domain": "telus.com"
+      "domain": "telus.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-softbank",
@@ -9815,7 +9886,8 @@
       ],
       "issuer": "SoftBank",
       "billSubtype": "esim",
-      "domain": "softbank.jp"
+      "domain": "softbank.jp",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-au-kddi",
@@ -9828,7 +9900,8 @@
       ],
       "issuer": "KDDI",
       "billSubtype": "esim",
-      "domain": "au.com"
+      "domain": "au.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-ntt-east",
@@ -9841,7 +9914,8 @@
       ],
       "issuer": "NTT",
       "billSubtype": "internet",
-      "domain": "web116.jp"
+      "domain": "web116.jp",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-kt",
@@ -9854,7 +9928,8 @@
       ],
       "issuer": "KT",
       "billSubtype": "esim",
-      "domain": "kt.com"
+      "domain": "kt.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-lgu",
@@ -9868,7 +9943,8 @@
       ],
       "issuer": "LG U+",
       "billSubtype": "esim",
-      "domain": "lguplus.com"
+      "domain": "lguplus.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-dtac",
@@ -9883,7 +9959,8 @@
       ],
       "issuer": "AIS",
       "billSubtype": "esim",
-      "domain": "ais.th"
+      "domain": "ais.th",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-maxis",
@@ -9898,7 +9975,8 @@
       ],
       "issuer": "Maxis",
       "billSubtype": "esim",
-      "domain": "maxis.com.my"
+      "domain": "maxis.com.my",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-m1",
@@ -9911,7 +9989,8 @@
       ],
       "issuer": "M1",
       "billSubtype": "esim",
-      "domain": "m1.com.sg"
+      "domain": "m1.com.sg",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-china-mobile",
@@ -9924,7 +10003,8 @@
       ],
       "issuer": "China Mobile",
       "billSubtype": "esim",
-      "domain": "10086.cn"
+      "domain": "10086.cn",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-china-unicom",
@@ -9937,7 +10017,8 @@
       ],
       "issuer": "China Unicom",
       "billSubtype": "esim",
-      "domain": "www.10010.com"
+      "domain": "www.10010.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-china-telecom",
@@ -9950,7 +10031,8 @@
       ],
       "issuer": "China Telecom",
       "billSubtype": "esim",
-      "domain": "www.189.cn"
+      "domain": "www.189.cn",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-eon",
@@ -9964,7 +10046,8 @@
       ],
       "issuer": "E.ON",
       "billSubtype": "electricity",
-      "domain": "eon.com"
+      "domain": "eon.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-ovo-energy",
@@ -9978,7 +10061,8 @@
       ],
       "issuer": "OVO",
       "billSubtype": "electricity",
-      "domain": "ovoenergy.com"
+      "domain": "ovoenergy.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-scottish-power",
@@ -9990,7 +10074,8 @@
       ],
       "issuer": "ScottishPower",
       "billSubtype": "electricity",
-      "domain": "scottishpower.co.uk"
+      "domain": "scottishpower.co.uk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-duke-energy",
@@ -10002,7 +10087,8 @@
       ],
       "issuer": "Duke Energy",
       "billSubtype": "electricity",
-      "domain": "duke-energy.com"
+      "domain": "duke-energy.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-dominion",
@@ -10014,7 +10100,8 @@
       ],
       "issuer": "Dominion",
       "billSubtype": "electricity",
-      "domain": "dominionenergy.com"
+      "domain": "dominionenergy.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-sce",
@@ -10027,7 +10114,8 @@
       ],
       "issuer": "SCE",
       "billSubtype": "electricity",
-      "domain": "sce.com"
+      "domain": "sce.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-fpl",
@@ -10040,7 +10128,8 @@
       ],
       "issuer": "FPL",
       "billSubtype": "electricity",
-      "domain": "fpl.com"
+      "domain": "fpl.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-agl",
@@ -10052,7 +10141,8 @@
       ],
       "issuer": "AGL",
       "billSubtype": "electricity",
-      "domain": "agl.com.au"
+      "domain": "agl.com.au",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-kansai-elec",
@@ -10064,7 +10154,8 @@
       ],
       "issuer": "Kansai Electric",
       "billSubtype": "electricity",
-      "domain": "www.kepco.co.jp"
+      "domain": "www.kepco.co.jp",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-osaka-gas",
@@ -10076,7 +10167,8 @@
       ],
       "issuer": "Osaka Gas",
       "billSubtype": "gas",
-      "domain": "www.osakagas.co.jp"
+      "domain": "www.osakagas.co.jp",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-kepco-kr",
@@ -10089,7 +10181,8 @@
       ],
       "issuer": "KEPCO",
       "billSubtype": "electricity",
-      "domain": "www.kepco.co.kr"
+      "domain": "www.kepco.co.kr",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-tnb",
@@ -10102,7 +10195,8 @@
       ],
       "issuer": "TNB",
       "billSubtype": "electricity",
-      "domain": "www.tnb.com.my"
+      "domain": "www.tnb.com.my",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-state-grid",
@@ -10115,7 +10209,8 @@
       ],
       "issuer": "State Grid",
       "billSubtype": "electricity",
-      "domain": "www.sgcc.com.cn"
+      "domain": "www.sgcc.com.cn",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-allianz-global",
@@ -10127,7 +10222,8 @@
       ],
       "issuer": "Allianz",
       "billSubtype": "insurance",
-      "domain": "allianz.com"
+      "domain": "allianz.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-axa-global",
@@ -10139,7 +10235,8 @@
       ],
       "issuer": "AXA",
       "billSubtype": "insurance",
-      "domain": "axa.com"
+      "domain": "axa.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-cigna",
@@ -10152,7 +10249,8 @@
       ],
       "issuer": "Cigna",
       "billSubtype": "insurance",
-      "domain": "cigna.com"
+      "domain": "cigna.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-aetna",
@@ -10165,7 +10263,8 @@
       ],
       "issuer": "Aetna",
       "billSubtype": "insurance",
-      "domain": "aetna.com"
+      "domain": "aetna.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-uhc",
@@ -10179,7 +10278,8 @@
       ],
       "issuer": "UnitedHealth",
       "billSubtype": "insurance",
-      "domain": "uhc.com"
+      "domain": "uhc.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-progressive",
@@ -10191,7 +10291,8 @@
       ],
       "issuer": "Progressive",
       "billSubtype": "insurance",
-      "domain": "progressive.com"
+      "domain": "progressive.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-allstate",
@@ -10203,7 +10304,8 @@
       ],
       "issuer": "Allstate",
       "billSubtype": "insurance",
-      "domain": "www.allstate.com"
+      "domain": "www.allstate.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-aviva",
@@ -10215,7 +10317,8 @@
       ],
       "issuer": "Aviva",
       "billSubtype": "insurance",
-      "domain": "aviva.co.uk"
+      "domain": "aviva.co.uk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-admiral",
@@ -10227,7 +10330,8 @@
       ],
       "issuer": "Admiral",
       "billSubtype": "insurance",
-      "domain": "admiral.com"
+      "domain": "admiral.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-lemonade",
@@ -10239,7 +10343,8 @@
       ],
       "issuer": "Lemonade",
       "billSubtype": "insurance",
-      "domain": "lemonade.com"
+      "domain": "lemonade.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-sunlife",
@@ -10251,7 +10356,8 @@
       ],
       "issuer": "Sun Life",
       "billSubtype": "insurance",
-      "domain": "sunlife.com"
+      "domain": "sunlife.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-zurich-global",
@@ -10263,7 +10369,8 @@
       ],
       "issuer": "Zurich",
       "billSubtype": "insurance",
-      "domain": "www.zurich.com"
+      "domain": "www.zurich.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-generali-global",
@@ -10275,7 +10382,8 @@
       ],
       "issuer": "Generali",
       "billSubtype": "insurance",
-      "domain": "generali.com"
+      "domain": "generali.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-msig",
@@ -10287,7 +10395,8 @@
       ],
       "issuer": "MSIG",
       "billSubtype": "insurance",
-      "domain": "msig.com.hk"
+      "domain": "msig.com.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-tokiomarine",
@@ -10299,7 +10408,8 @@
       ],
       "issuer": "Tokio Marine",
       "billSubtype": "insurance",
-      "domain": "tokiomarine.com"
+      "domain": "tokiomarine.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-pingan",
@@ -10312,7 +10422,8 @@
       ],
       "issuer": "Ping An",
       "billSubtype": "insurance",
-      "domain": "pingan.com"
+      "domain": "pingan.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-cpic",
@@ -10325,7 +10436,8 @@
       ],
       "issuer": "CPIC",
       "billSubtype": "insurance",
-      "domain": "cpic.com.cn"
+      "domain": "cpic.com.cn",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-irs",
@@ -10338,7 +10450,8 @@
       ],
       "issuer": "IRS",
       "billSubtype": "tax",
-      "domain": "www.irs.gov"
+      "domain": "www.irs.gov",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-hmrc",
@@ -10351,7 +10464,8 @@
       ],
       "issuer": "HMRC",
       "billSubtype": "tax",
-      "domain": "gov.uk"
+      "domain": "gov.uk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-cra",
@@ -10364,7 +10478,8 @@
       ],
       "issuer": "CRA",
       "billSubtype": "tax",
-      "domain": "canada.ca"
+      "domain": "canada.ca",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-ato",
@@ -10377,7 +10492,8 @@
       ],
       "issuer": "ATO",
       "billSubtype": "tax",
-      "domain": "ato.gov.au"
+      "domain": "ato.gov.au",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-nta",
@@ -10391,7 +10507,8 @@
       ],
       "issuer": "NTA",
       "billSubtype": "tax",
-      "domain": "www.nta.go.jp"
+      "domain": "www.nta.go.jp",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-iras",
@@ -10405,7 +10522,8 @@
       ],
       "issuer": "IRAS",
       "billSubtype": "tax",
-      "domain": "iras.gov.sg"
+      "domain": "iras.gov.sg",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-twtax",
@@ -10418,7 +10536,8 @@
       ],
       "issuer": "MOF",
       "billSubtype": "tax",
-      "domain": "tax.nat.gov.tw"
+      "domain": "tax.nat.gov.tw",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-sat-cn",
@@ -10431,7 +10550,8 @@
       ],
       "issuer": "STA",
       "billSubtype": "tax",
-      "domain": "chinatax.gov.cn"
+      "domain": "chinatax.gov.cn",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-wellsfargo-mtg",
@@ -10444,7 +10564,8 @@
       ],
       "issuer": "Wells Fargo",
       "billSubtype": "rent",
-      "domain": "wellsfargo.com"
+      "domain": "wellsfargo.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-chase-mtg",
@@ -10457,7 +10578,8 @@
       ],
       "issuer": "Chase",
       "billSubtype": "rent",
-      "domain": "chase.com"
+      "domain": "chase.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-sallie-mae",
@@ -10469,7 +10591,8 @@
       ],
       "issuer": "Sallie Mae",
       "billSubtype": "other",
-      "domain": "salliemae.com"
+      "domain": "salliemae.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-nelnet",
@@ -10482,7 +10605,8 @@
       ],
       "issuer": "Nelnet",
       "billSubtype": "other",
-      "domain": "nelnet.com"
+      "domain": "nelnet.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-zillow",
@@ -10495,7 +10619,8 @@
       ],
       "issuer": "Zillow",
       "billSubtype": "rent",
-      "domain": "zillow.com"
+      "domain": "zillow.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-rightmove",
@@ -10508,7 +10633,8 @@
       ],
       "issuer": "Rightmove",
       "billSubtype": "rent",
-      "domain": "rightmove.co.uk"
+      "domain": "rightmove.co.uk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-suumo",
@@ -10522,7 +10648,8 @@
       "issuer": "SUUMO",
       "billSubtype": "rent",
       "domain": "suumo.jp",
-      "logo": "logos/bill-suumo.png"
+      "logo": "logos/bill-suumo.png",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-591",
@@ -10535,7 +10662,8 @@
       ],
       "issuer": "591",
       "billSubtype": "rent",
-      "domain": "591.com.tw"
+      "domain": "591.com.tw",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-28hse",
@@ -10549,7 +10677,8 @@
       ],
       "issuer": "28Hse",
       "billSubtype": "rent",
-      "domain": "28hse.com"
+      "domain": "28hse.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-oyster-tfl",
@@ -10563,7 +10692,8 @@
       ],
       "issuer": "TfL",
       "billSubtype": "other",
-      "domain": "tfl.gov.uk"
+      "domain": "tfl.gov.uk",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-mta-nyc",
@@ -10577,7 +10707,8 @@
       ],
       "issuer": "MTA",
       "billSubtype": "other",
-      "domain": "mta.info"
+      "domain": "mta.info",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-suica",
@@ -10591,7 +10722,8 @@
       ],
       "issuer": "JR East",
       "billSubtype": "other",
-      "domain": "www.jreast.co.jp"
+      "domain": "www.jreast.co.jp",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-tmoney",
@@ -10605,7 +10737,8 @@
       ],
       "issuer": "T-money",
       "billSubtype": "other",
-      "domain": "tmoney.co.kr"
+      "domain": "tmoney.co.kr",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-ezlink",
@@ -10619,7 +10752,8 @@
       ],
       "issuer": "EZ-Link",
       "billSubtype": "other",
-      "domain": "ezlink.simplygo.com.sg"
+      "domain": "ezlink.simplygo.com.sg",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-easycard",
@@ -10633,7 +10767,8 @@
       "issuer": "EasyCard",
       "billSubtype": "other",
       "domain": "easycard.com.tw",
-      "logo": "logos/bill-easycard.png"
+      "logo": "logos/bill-easycard.png",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-eurostar",
@@ -10646,7 +10781,8 @@
       ],
       "issuer": "Eurostar",
       "billSubtype": "other",
-      "domain": "eurostar.com"
+      "domain": "eurostar.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-jr-pass",
@@ -10659,7 +10795,8 @@
       ],
       "issuer": "JR",
       "billSubtype": "other",
-      "domain": "japanrailpass.net"
+      "domain": "japanrailpass.net",
+      "brandColor": "#10B981"
     },
     {
       "id": "bill-china-railway",
@@ -10672,7 +10809,8 @@
       ],
       "issuer": "China Railway",
       "billSubtype": "other",
-      "domain": "12306.cn"
+      "domain": "12306.cn",
+      "brandColor": "#10B981"
     }
   ],
   "subscriptions": [
@@ -11533,7 +11671,8 @@
       ],
       "issuer": "HKTVmall",
       "subSubtype": "saas",
-      "domain": "hktvmall.com"
+      "domain": "hktvmall.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-pandapro",
@@ -11547,7 +11686,8 @@
       ],
       "issuer": "foodpanda",
       "subSubtype": "saas",
-      "domain": "foodpanda.hk"
+      "domain": "foodpanda.hk",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-costco-tw",
@@ -11560,7 +11700,8 @@
       ],
       "issuer": "Costco",
       "subSubtype": "saas",
-      "domain": "costco.com.tw"
+      "domain": "costco.com.tw",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-office365",
@@ -11574,7 +11715,8 @@
       ],
       "issuer": "Microsoft",
       "subSubtype": "saas",
-      "domain": "microsoft.com"
+      "domain": "microsoft.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-google-workspace",
@@ -11587,7 +11729,8 @@
       ],
       "issuer": "Google",
       "subSubtype": "saas",
-      "domain": "workspace.google.com"
+      "domain": "workspace.google.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-adobe-cc",
@@ -11600,7 +11743,8 @@
       ],
       "issuer": "Adobe",
       "subSubtype": "saas",
-      "domain": "adobe.com"
+      "domain": "adobe.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-github-copilot",
@@ -11613,7 +11757,8 @@
       ],
       "issuer": "GitHub",
       "subSubtype": "ai",
-      "domain": "github.com"
+      "domain": "github.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-linkedin-prem",
@@ -11625,7 +11770,8 @@
       ],
       "issuer": "LinkedIn",
       "subSubtype": "saas",
-      "domain": "linkedin.com"
+      "domain": "linkedin.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-xbox-gamepass",
@@ -11638,7 +11784,8 @@
       ],
       "issuer": "Microsoft",
       "subSubtype": "media",
-      "domain": "xbox.com"
+      "domain": "xbox.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-ps-plus",
@@ -11651,7 +11798,8 @@
       ],
       "issuer": "Sony",
       "subSubtype": "media",
-      "domain": "playstation.com"
+      "domain": "playstation.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-nintendo-online",
@@ -11663,7 +11811,8 @@
       ],
       "issuer": "Nintendo",
       "subSubtype": "media",
-      "domain": "nintendo.com"
+      "domain": "nintendo.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-poe",
@@ -11675,7 +11824,8 @@
       ],
       "issuer": "Quora",
       "subSubtype": "ai",
-      "domain": "poe.com"
+      "domain": "poe.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-runway",
@@ -11687,7 +11837,8 @@
       ],
       "issuer": "Runway",
       "subSubtype": "ai",
-      "domain": "runwayml.com"
+      "domain": "runwayml.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-replit",
@@ -11699,7 +11850,8 @@
       ],
       "issuer": "Replit",
       "subSubtype": "ai",
-      "domain": "replit.com"
+      "domain": "replit.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-jetbrains",
@@ -11713,7 +11865,8 @@
       ],
       "issuer": "JetBrains",
       "subSubtype": "saas",
-      "domain": "jetbrains.com"
+      "domain": "jetbrains.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-netlify",
@@ -11725,7 +11878,8 @@
       ],
       "issuer": "Netlify",
       "subSubtype": "cloud",
-      "domain": "netlify.com"
+      "domain": "netlify.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-render",
@@ -11737,7 +11891,8 @@
       ],
       "issuer": "Render",
       "subSubtype": "cloud",
-      "domain": "render.com"
+      "domain": "render.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-railway",
@@ -11749,7 +11904,8 @@
       ],
       "issuer": "Railway",
       "subSubtype": "cloud",
-      "domain": "railway.com"
+      "domain": "railway.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-flyio",
@@ -11761,7 +11917,8 @@
       ],
       "issuer": "Fly.io",
       "subSubtype": "cloud",
-      "domain": "fly.io"
+      "domain": "fly.io",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-mongodb",
@@ -11774,7 +11931,8 @@
       ],
       "issuer": "MongoDB",
       "subSubtype": "cloud",
-      "domain": "mongodb.com"
+      "domain": "mongodb.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-sentry",
@@ -11786,7 +11944,8 @@
       ],
       "issuer": "Sentry",
       "subSubtype": "saas",
-      "domain": "sentry.io"
+      "domain": "sentry.io",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-postman",
@@ -11798,7 +11957,8 @@
       ],
       "issuer": "Postman",
       "subSubtype": "saas",
-      "domain": "postman.com"
+      "domain": "postman.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-obsidian",
@@ -11810,7 +11970,8 @@
       ],
       "issuer": "Obsidian",
       "subSubtype": "saas",
-      "domain": "obsidian.md"
+      "domain": "obsidian.md",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-evernote",
@@ -11822,7 +11983,8 @@
       ],
       "issuer": "Evernote",
       "subSubtype": "saas",
-      "domain": "evernote.com"
+      "domain": "evernote.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-todoist",
@@ -11834,7 +11996,8 @@
       ],
       "issuer": "Doist",
       "subSubtype": "saas",
-      "domain": "todoist.com"
+      "domain": "todoist.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-loom",
@@ -11846,7 +12009,8 @@
       ],
       "issuer": "Atlassian",
       "subSubtype": "saas",
-      "domain": "loom.com"
+      "domain": "loom.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-miro",
@@ -11858,7 +12022,8 @@
       ],
       "issuer": "Miro",
       "subSubtype": "saas",
-      "domain": "miro.com"
+      "domain": "miro.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-asana",
@@ -11870,7 +12035,8 @@
       ],
       "issuer": "Asana",
       "subSubtype": "saas",
-      "domain": "asana.com"
+      "domain": "asana.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-monday",
@@ -11882,7 +12048,8 @@
       ],
       "issuer": "monday.com",
       "subSubtype": "saas",
-      "domain": "monday.com"
+      "domain": "monday.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-clickup",
@@ -11894,7 +12061,8 @@
       ],
       "issuer": "ClickUp",
       "subSubtype": "saas",
-      "domain": "clickup.com"
+      "domain": "clickup.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-airtable",
@@ -11906,7 +12074,8 @@
       ],
       "issuer": "Airtable",
       "subSubtype": "saas",
-      "domain": "airtable.com"
+      "domain": "airtable.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-framer",
@@ -11918,7 +12087,8 @@
       ],
       "issuer": "Framer",
       "subSubtype": "saas",
-      "domain": "framer.com"
+      "domain": "framer.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-webflow",
@@ -11930,7 +12100,8 @@
       ],
       "issuer": "Webflow",
       "subSubtype": "saas",
-      "domain": "webflow.com"
+      "domain": "webflow.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-envato",
@@ -11943,7 +12114,8 @@
       ],
       "issuer": "Envato",
       "subSubtype": "saas",
-      "domain": "elements.envato.com"
+      "domain": "elements.envato.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-bitwarden",
@@ -11955,7 +12127,8 @@
       ],
       "issuer": "Bitwarden",
       "subSubtype": "saas",
-      "domain": "bitwarden.com"
+      "domain": "bitwarden.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-proton-unlimited",
@@ -11968,7 +12141,8 @@
       ],
       "issuer": "Proton",
       "subSubtype": "vpn",
-      "domain": "proton.me"
+      "domain": "proton.me",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-pia",
@@ -11979,7 +12153,8 @@
       ],
       "issuer": "PIA",
       "subSubtype": "vpn",
-      "domain": "privateinternetaccess.com"
+      "domain": "privateinternetaccess.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-norton",
@@ -11991,7 +12166,8 @@
       ],
       "issuer": "Norton",
       "subSubtype": "saas",
-      "domain": "norton.com"
+      "domain": "norton.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-bitdefender",
@@ -12003,7 +12179,8 @@
       ],
       "issuer": "Bitdefender",
       "subSubtype": "saas",
-      "domain": "bitdefender.com"
+      "domain": "bitdefender.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-patreon",
@@ -12015,7 +12192,8 @@
       ],
       "issuer": "Patreon",
       "subSubtype": "media",
-      "domain": "patreon.com"
+      "domain": "patreon.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-substack",
@@ -12027,7 +12205,8 @@
       ],
       "issuer": "Substack",
       "subSubtype": "media",
-      "domain": "substack.com"
+      "domain": "substack.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-medium",
@@ -12039,7 +12218,8 @@
       ],
       "issuer": "Medium",
       "subSubtype": "media",
-      "domain": "medium.com"
+      "domain": "medium.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-kindle",
@@ -12052,7 +12232,8 @@
       ],
       "issuer": "Amazon",
       "subSubtype": "media",
-      "domain": "amazon.com"
+      "domain": "amazon.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-ft",
@@ -12065,7 +12246,8 @@
       ],
       "issuer": "FT",
       "subSubtype": "media",
-      "domain": "ft.com"
+      "domain": "ft.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-economist",
@@ -12077,7 +12259,8 @@
       ],
       "issuer": "The Economist",
       "subSubtype": "media",
-      "domain": "economist.com"
+      "domain": "economist.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-bloomberg",
@@ -12089,7 +12272,8 @@
       ],
       "issuer": "Bloomberg",
       "subSubtype": "media",
-      "domain": "bloomberg.com"
+      "domain": "bloomberg.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-calm",
@@ -12101,7 +12285,8 @@
       ],
       "issuer": "Calm",
       "subSubtype": "saas",
-      "domain": "calm.com"
+      "domain": "calm.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-headspace",
@@ -12113,7 +12298,8 @@
       ],
       "issuer": "Headspace",
       "subSubtype": "saas",
-      "domain": "headspace.com"
+      "domain": "headspace.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-amazon-prime-video",
@@ -12126,7 +12312,8 @@
       ],
       "issuer": "Amazon",
       "subSubtype": "media",
-      "domain": "primevideo.com"
+      "domain": "primevideo.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-youtube-music",
@@ -12138,7 +12325,8 @@
       ],
       "issuer": "Google",
       "subSubtype": "media",
-      "domain": "music.youtube.com"
+      "domain": "music.youtube.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-tidal",
@@ -12150,7 +12338,8 @@
       ],
       "issuer": "TIDAL",
       "subSubtype": "media",
-      "domain": "tidal.com"
+      "domain": "tidal.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-deezer",
@@ -12162,7 +12351,8 @@
       ],
       "issuer": "Deezer",
       "subSubtype": "media",
-      "domain": "deezer.com"
+      "domain": "deezer.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-soundcloud",
@@ -12174,7 +12364,8 @@
       ],
       "issuer": "SoundCloud",
       "subSubtype": "media",
-      "domain": "soundcloud.com"
+      "domain": "soundcloud.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-appletv-mls",
@@ -12186,7 +12377,8 @@
       ],
       "issuer": "DAZN",
       "subSubtype": "media",
-      "domain": "dazn.com"
+      "domain": "dazn.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-sky",
@@ -12199,7 +12391,8 @@
       ],
       "issuer": "Sky",
       "subSubtype": "media",
-      "domain": "sky.com"
+      "domain": "sky.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-wetv",
@@ -12212,7 +12405,8 @@
       ],
       "issuer": "Tencent",
       "subSubtype": "media",
-      "domain": "wetv.vip"
+      "domain": "wetv.vip",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-line-music",
@@ -12224,7 +12418,8 @@
       ],
       "issuer": "LINE",
       "subSubtype": "media",
-      "domain": "music.line.me"
+      "domain": "music.line.me",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-unext",
@@ -12237,7 +12432,8 @@
       ],
       "issuer": "U-NEXT",
       "subSubtype": "media",
-      "domain": "video.unext.jp"
+      "domain": "video.unext.jp",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-abema",
@@ -12249,7 +12445,8 @@
       ],
       "issuer": "ABEMA",
       "subSubtype": "media",
-      "domain": "abema.tv"
+      "domain": "abema.tv",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-coupang-play",
@@ -12261,7 +12458,8 @@
       ],
       "issuer": "Coupang",
       "subSubtype": "media",
-      "domain": "coupangplay.com"
+      "domain": "coupangplay.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-box",
@@ -12273,7 +12471,8 @@
       ],
       "issuer": "Box",
       "subSubtype": "cloud",
-      "domain": "box.com"
+      "domain": "box.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-mega",
@@ -12285,7 +12484,8 @@
       ],
       "issuer": "MEGA",
       "subSubtype": "cloud",
-      "domain": "mega.io"
+      "domain": "mega.io",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-sync-com",
@@ -12297,7 +12497,8 @@
       ],
       "issuer": "Sync",
       "subSubtype": "cloud",
-      "domain": "sync.com"
+      "domain": "sync.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-backblaze",
@@ -12309,7 +12510,8 @@
       ],
       "issuer": "Backblaze",
       "subSubtype": "cloud",
-      "domain": "backblaze.com"
+      "domain": "backblaze.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-adobe-acrobat",
@@ -12321,7 +12523,8 @@
       ],
       "issuer": "Adobe",
       "subSubtype": "saas",
-      "domain": "acrobat.adobe.com"
+      "domain": "acrobat.adobe.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-microsoft-copilot",
@@ -12333,7 +12536,8 @@
       ],
       "issuer": "Microsoft",
       "subSubtype": "ai",
-      "domain": "copilot.microsoft.com"
+      "domain": "copilot.microsoft.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-chatgpt-team",
@@ -12346,7 +12550,8 @@
       ],
       "issuer": "OpenAI",
       "subSubtype": "ai",
-      "domain": "chatgpt.com"
+      "domain": "chatgpt.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-huggingface",
@@ -12358,7 +12563,8 @@
       ],
       "issuer": "Hugging Face",
       "subSubtype": "ai",
-      "domain": "huggingface.co"
+      "domain": "huggingface.co",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-openrouter",
@@ -12370,7 +12576,8 @@
       ],
       "issuer": "OpenRouter",
       "subSubtype": "ai",
-      "domain": "openrouter.ai"
+      "domain": "openrouter.ai",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-gitlab",
@@ -12381,7 +12588,8 @@
       ],
       "issuer": "GitLab",
       "subSubtype": "saas",
-      "domain": "gitlab.com"
+      "domain": "gitlab.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-docker",
@@ -12393,7 +12601,8 @@
       ],
       "issuer": "Docker",
       "subSubtype": "saas",
-      "domain": "docker.com"
+      "domain": "docker.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-vscode-gh",
@@ -12406,7 +12615,8 @@
       ],
       "issuer": "Microsoft",
       "subSubtype": "saas",
-      "domain": "visualstudio.microsoft.com"
+      "domain": "visualstudio.microsoft.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-datagrip",
@@ -12418,7 +12628,8 @@
       ],
       "issuer": "Fournova",
       "subSubtype": "saas",
-      "domain": "git-tower.com"
+      "domain": "git-tower.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-alfred",
@@ -12430,7 +12641,8 @@
       ],
       "issuer": "Running with Crayons",
       "subSubtype": "saas",
-      "domain": "alfredapp.com"
+      "domain": "alfredapp.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-zapier",
@@ -12441,7 +12653,8 @@
       ],
       "issuer": "Zapier",
       "subSubtype": "saas",
-      "domain": "zapier.com"
+      "domain": "zapier.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-make",
@@ -12453,7 +12666,8 @@
       ],
       "issuer": "Make",
       "subSubtype": "saas",
-      "domain": "make.com"
+      "domain": "make.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-n8n",
@@ -12464,7 +12678,8 @@
       ],
       "issuer": "n8n",
       "subSubtype": "saas",
-      "domain": "n8n.io"
+      "domain": "n8n.io",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-sketch",
@@ -12476,7 +12691,8 @@
       ],
       "issuer": "Sketch",
       "subSubtype": "saas",
-      "domain": "sketch.com"
+      "domain": "sketch.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-affinity",
@@ -12487,7 +12703,8 @@
       ],
       "issuer": "Canva",
       "subSubtype": "saas",
-      "domain": "affinity.studio"
+      "domain": "affinity.studio",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-procreate",
@@ -12499,7 +12716,8 @@
       ],
       "issuer": "Savage",
       "subSubtype": "saas",
-      "domain": "procreate.com"
+      "domain": "procreate.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-shutterstock",
@@ -12511,7 +12729,8 @@
       ],
       "issuer": "Shutterstock",
       "subSubtype": "saas",
-      "domain": "shutterstock.com"
+      "domain": "shutterstock.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-adobe-stock",
@@ -12523,7 +12742,8 @@
       ],
       "issuer": "Adobe",
       "subSubtype": "saas",
-      "domain": "stock.adobe.com"
+      "domain": "stock.adobe.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-vimeo",
@@ -12534,7 +12754,8 @@
       ],
       "issuer": "Vimeo",
       "subSubtype": "saas",
-      "domain": "vimeo.com"
+      "domain": "vimeo.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-capcut",
@@ -12546,7 +12767,8 @@
       ],
       "issuer": "ByteDance",
       "subSubtype": "saas",
-      "domain": "capcut.com"
+      "domain": "capcut.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-davinci",
@@ -12558,7 +12780,8 @@
       ],
       "issuer": "Blackmagic",
       "subSubtype": "saas",
-      "domain": "blackmagicdesign.com"
+      "domain": "blackmagicdesign.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-coursera",
@@ -12570,7 +12793,8 @@
       ],
       "issuer": "Coursera",
       "subSubtype": "saas",
-      "domain": "coursera.org"
+      "domain": "coursera.org",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-udemy",
@@ -12582,7 +12806,8 @@
       ],
       "issuer": "Udemy",
       "subSubtype": "saas",
-      "domain": "udemy.com"
+      "domain": "udemy.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-masterclass",
@@ -12594,7 +12819,8 @@
       ],
       "issuer": "MasterClass",
       "subSubtype": "saas",
-      "domain": "masterclass.com"
+      "domain": "masterclass.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-skillshare",
@@ -12606,7 +12832,8 @@
       ],
       "issuer": "Skillshare",
       "subSubtype": "saas",
-      "domain": "skillshare.com"
+      "domain": "skillshare.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-babbel",
@@ -12618,7 +12845,8 @@
       ],
       "issuer": "Babbel",
       "subSubtype": "saas",
-      "domain": "babbel.com"
+      "domain": "babbel.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-chatgpt-edu",
@@ -12630,7 +12858,8 @@
       ],
       "issuer": "Quizlet",
       "subSubtype": "saas",
-      "domain": "quizlet.com"
+      "domain": "quizlet.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-peloton",
@@ -12642,7 +12871,8 @@
       ],
       "issuer": "Peloton",
       "subSubtype": "saas",
-      "domain": "onepeloton.com"
+      "domain": "onepeloton.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-fitbit-premium",
@@ -12654,7 +12884,8 @@
       ],
       "issuer": "Google",
       "subSubtype": "saas",
-      "domain": "store.google.com"
+      "domain": "store.google.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-myfitnesspal",
@@ -12666,7 +12897,8 @@
       ],
       "issuer": "MyFitnessPal",
       "subSubtype": "saas",
-      "domain": "myfitnesspal.com"
+      "domain": "myfitnesspal.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-tinder",
@@ -12678,7 +12910,8 @@
       ],
       "issuer": "Match Group",
       "subSubtype": "saas",
-      "domain": "tinder.com"
+      "domain": "tinder.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-bumble",
@@ -12690,7 +12923,8 @@
       ],
       "issuer": "Bumble",
       "subSubtype": "saas",
-      "domain": "bumble.com"
+      "domain": "bumble.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-washington-post",
@@ -12702,7 +12936,8 @@
       ],
       "issuer": "WaPo",
       "subSubtype": "media",
-      "domain": "washingtonpost.com"
+      "domain": "washingtonpost.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-guardian",
@@ -12714,7 +12949,8 @@
       ],
       "issuer": "Guardian",
       "subSubtype": "media",
-      "domain": "theguardian.com"
+      "domain": "theguardian.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-times-uk",
@@ -12727,7 +12963,8 @@
       ],
       "issuer": "News UK",
       "subSubtype": "media",
-      "domain": "thetimes.com"
+      "domain": "thetimes.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-nikkei",
@@ -12739,7 +12976,8 @@
       ],
       "issuer": "Nikkei",
       "subSubtype": "media",
-      "domain": "nikkei.com"
+      "domain": "nikkei.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-hk01",
@@ -12753,7 +12991,8 @@
       ],
       "issuer": "HK Media",
       "subSubtype": "media",
-      "domain": "hk01.com"
+      "domain": "hk01.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-wired",
@@ -12765,7 +13004,8 @@
       ],
       "issuer": "Condé Nast",
       "subSubtype": "media",
-      "domain": "wired.com"
+      "domain": "wired.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-newyorker",
@@ -12777,7 +13017,8 @@
       ],
       "issuer": "Condé Nast",
       "subSubtype": "media",
-      "domain": "newyorker.com"
+      "domain": "newyorker.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-scribd",
@@ -12789,7 +13030,8 @@
       ],
       "issuer": "Scribd",
       "subSubtype": "media",
-      "domain": "scribd.com"
+      "domain": "scribd.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-blinkist",
@@ -12801,7 +13043,8 @@
       ],
       "issuer": "Blinkist",
       "subSubtype": "media",
-      "domain": "blinkist.com"
+      "domain": "blinkist.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-ea-play",
@@ -12813,7 +13056,8 @@
       ],
       "issuer": "EA",
       "subSubtype": "media",
-      "domain": "ea.com"
+      "domain": "ea.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-ubisoft-plus",
@@ -12824,7 +13068,8 @@
       ],
       "issuer": "Ubisoft",
       "subSubtype": "media",
-      "domain": "ubisoft.com"
+      "domain": "ubisoft.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-geforce-now",
@@ -12836,7 +13081,8 @@
       ],
       "issuer": "NVIDIA",
       "subSubtype": "media",
-      "domain": "nvidia.com"
+      "domain": "nvidia.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-steam-wallet",
@@ -12848,7 +13094,8 @@
       ],
       "issuer": "Valve",
       "subSubtype": "media",
-      "domain": "steampowered.com"
+      "domain": "steampowered.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-epic",
@@ -12860,7 +13107,8 @@
       "issuer": "Epic",
       "subSubtype": "media",
       "domain": "epicgames.com",
-      "logo": "logos/sub-epic.png"
+      "logo": "logos/sub-epic.png",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-wow",
@@ -12872,7 +13120,8 @@
       ],
       "issuer": "Blizzard",
       "subSubtype": "media",
-      "domain": "blizzard.com"
+      "domain": "blizzard.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-roblox",
@@ -12883,7 +13132,8 @@
       ],
       "issuer": "Roblox",
       "subSubtype": "media",
-      "domain": "roblox.com"
+      "domain": "roblox.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-telegram-premium",
@@ -12895,7 +13145,8 @@
       ],
       "issuer": "Telegram",
       "subSubtype": "saas",
-      "domain": "telegram.org"
+      "domain": "telegram.org",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-reddit-premium",
@@ -12906,7 +13157,8 @@
       ],
       "issuer": "Reddit",
       "subSubtype": "saas",
-      "domain": "reddit.com"
+      "domain": "reddit.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-amazon-prime-us",
@@ -12918,7 +13170,8 @@
       ],
       "issuer": "Amazon",
       "subSubtype": "saas",
-      "domain": "amazon.co.uk"
+      "domain": "amazon.co.uk",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-target-circle",
@@ -12931,7 +13184,8 @@
       ],
       "issuer": "Target",
       "subSubtype": "saas",
-      "domain": "target.com"
+      "domain": "target.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-instacart",
@@ -12943,7 +13197,8 @@
       ],
       "issuer": "Instacart",
       "subSubtype": "saas",
-      "domain": "instacart.com"
+      "domain": "instacart.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-doordash",
@@ -12955,7 +13210,8 @@
       ],
       "issuer": "DoorDash",
       "subSubtype": "saas",
-      "domain": "doordash.com"
+      "domain": "doordash.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-ubereats",
@@ -12967,7 +13223,8 @@
       ],
       "issuer": "Uber",
       "subSubtype": "saas",
-      "domain": "ubereats.com"
+      "domain": "ubereats.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-grubhub",
@@ -12979,7 +13236,8 @@
       ],
       "issuer": "Grubhub",
       "subSubtype": "saas",
-      "domain": "grubhub.com"
+      "domain": "grubhub.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-grab-unlimited",
@@ -12992,7 +13250,8 @@
       ],
       "issuer": "Grab",
       "subSubtype": "saas",
-      "domain": "grab.com"
+      "domain": "grab.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-gojek",
@@ -13004,7 +13263,8 @@
       ],
       "issuer": "Gojek",
       "subSubtype": "saas",
-      "domain": "gojek.com"
+      "domain": "gojek.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-line-premium",
@@ -13016,7 +13276,8 @@
       ],
       "issuer": "LINE",
       "subSubtype": "saas",
-      "domain": "line.me"
+      "domain": "line.me",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-kakao",
@@ -13028,7 +13289,8 @@
       ],
       "issuer": "Kakao",
       "subSubtype": "saas",
-      "domain": "kakao.com"
+      "domain": "kakao.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-naver-plus",
@@ -13040,7 +13302,8 @@
       ],
       "issuer": "Naver",
       "subSubtype": "saas",
-      "domain": "naver.com"
+      "domain": "naver.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-rakuten-prime",
@@ -13052,7 +13315,8 @@
       ],
       "issuer": "Rakuten",
       "subSubtype": "saas",
-      "domain": "rakuten.co.jp"
+      "domain": "rakuten.co.jp",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-jd-plus",
@@ -13066,7 +13330,8 @@
       "issuer": "JD",
       "subSubtype": "saas",
       "domain": "hk.jd.com",
-      "logo": "logos/sub-jd-plus.png"
+      "logo": "logos/sub-jd-plus.png",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-taobao-88vip",
@@ -13079,7 +13344,8 @@
       ],
       "issuer": "Alibaba",
       "subSubtype": "saas",
-      "domain": "taobao.com"
+      "domain": "taobao.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-pinduoduo",
@@ -13091,7 +13357,8 @@
       ],
       "issuer": "PDD",
       "subSubtype": "saas",
-      "domain": "pinduoduo.com"
+      "domain": "pinduoduo.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-wechat-pay",
@@ -13104,7 +13371,8 @@
       ],
       "issuer": "Tencent",
       "subSubtype": "saas",
-      "domain": "weixin.qq.com"
+      "domain": "weixin.qq.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-youku",
@@ -13117,7 +13385,8 @@
       ],
       "issuer": "Alibaba",
       "subSubtype": "media",
-      "domain": "youku.com"
+      "domain": "youku.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-mgtv",
@@ -13130,7 +13399,8 @@
       ],
       "issuer": "Hunan TV",
       "subSubtype": "media",
-      "domain": "mgtv.com"
+      "domain": "mgtv.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-dazn-jp",
@@ -13143,7 +13413,8 @@
       ],
       "issuer": "Hulu",
       "subSubtype": "media",
-      "domain": "hulu.jp"
+      "domain": "hulu.jp",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-jiohotstar",
@@ -13157,7 +13428,8 @@
       ],
       "issuer": "Reliance",
       "subSubtype": "media",
-      "domain": "jiohotstar.com"
+      "domain": "jiohotstar.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-viki",
@@ -13169,7 +13441,8 @@
       ],
       "issuer": "Rakuten",
       "subSubtype": "media",
-      "domain": "viki.com"
+      "domain": "viki.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-curiosity",
@@ -13181,7 +13454,8 @@
       ],
       "issuer": "CuriosityStream",
       "subSubtype": "media",
-      "domain": "curiositystream.com"
+      "domain": "curiositystream.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-mubi",
@@ -13193,7 +13467,8 @@
       ],
       "issuer": "MUBI",
       "subSubtype": "media",
-      "domain": "mubi.com"
+      "domain": "mubi.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-criterion",
@@ -13205,7 +13480,8 @@
       ],
       "issuer": "Criterion",
       "subSubtype": "media",
-      "domain": "criterionchannel.com"
+      "domain": "criterionchannel.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-britbox",
@@ -13217,7 +13493,8 @@
       ],
       "issuer": "BritBox",
       "subSubtype": "media",
-      "domain": "britbox.com"
+      "domain": "britbox.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-bbc-iplayer",
@@ -13230,7 +13507,8 @@
       ],
       "issuer": "BBC",
       "subSubtype": "media",
-      "domain": "bbc.co.uk"
+      "domain": "bbc.co.uk",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-hbo-go",
@@ -13243,7 +13521,8 @@
       ],
       "issuer": "HBO",
       "subSubtype": "media",
-      "domain": "hbomax.com"
+      "domain": "hbomax.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-catchplay",
@@ -13255,7 +13534,8 @@
       ],
       "issuer": "CATCHPLAY",
       "subSubtype": "media",
-      "domain": "catchplay.com"
+      "domain": "catchplay.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-friday",
@@ -13267,7 +13547,8 @@
       ],
       "issuer": "friDay",
       "subSubtype": "media",
-      "domain": "video.friday.tw"
+      "domain": "video.friday.tw",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-litv",
@@ -13279,7 +13560,8 @@
       ],
       "issuer": "LiTV",
       "subSubtype": "media",
-      "domain": "litv.tv"
+      "domain": "litv.tv",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-kktv",
@@ -13291,7 +13573,8 @@
       ],
       "issuer": "KKTV",
       "subSubtype": "media",
-      "domain": "kktv.me"
+      "domain": "kktv.me",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-gamer",
@@ -13304,7 +13587,8 @@
       ],
       "issuer": "Gamer",
       "subSubtype": "media",
-      "domain": "gamer.com.tw"
+      "domain": "gamer.com.tw",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-openai-api",
@@ -13316,7 +13600,8 @@
       ],
       "issuer": "OpenAI",
       "subSubtype": "ai",
-      "domain": "platform.openai.com"
+      "domain": "platform.openai.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-anthropic-api",
@@ -13328,7 +13613,8 @@
       ],
       "issuer": "Anthropic",
       "subSubtype": "ai",
-      "domain": "console.anthropic.com"
+      "domain": "console.anthropic.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-gemini-api",
@@ -13340,7 +13626,8 @@
       ],
       "issuer": "Google",
       "subSubtype": "ai",
-      "domain": "aistudio.google.com"
+      "domain": "aistudio.google.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-replicate",
@@ -13352,7 +13639,8 @@
       ],
       "issuer": "Replicate",
       "subSubtype": "ai",
-      "domain": "replicate.com"
+      "domain": "replicate.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-stability",
@@ -13364,7 +13652,8 @@
       ],
       "issuer": "Stability",
       "subSubtype": "ai",
-      "domain": "stability.ai"
+      "domain": "stability.ai",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-leonardo",
@@ -13376,7 +13665,8 @@
       ],
       "issuer": "Leonardo",
       "subSubtype": "ai",
-      "domain": "leonardo.ai"
+      "domain": "leonardo.ai",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-ideogram",
@@ -13388,7 +13678,8 @@
       ],
       "issuer": "Ideogram",
       "subSubtype": "ai",
-      "domain": "ideogram.ai"
+      "domain": "ideogram.ai",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-pika",
@@ -13402,7 +13693,8 @@
       ],
       "issuer": "Pika",
       "subSubtype": "ai",
-      "domain": "pika.art"
+      "domain": "pika.art",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-heygen",
@@ -13414,7 +13706,8 @@
       ],
       "issuer": "HeyGen",
       "subSubtype": "ai",
-      "domain": "heygen.com"
+      "domain": "heygen.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-descript",
@@ -13427,7 +13720,8 @@
       ],
       "issuer": "Descript",
       "subSubtype": "ai",
-      "domain": "descript.com"
+      "domain": "descript.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-otter",
@@ -13439,7 +13733,8 @@
       ],
       "issuer": "Otter",
       "subSubtype": "ai",
-      "domain": "otter.ai"
+      "domain": "otter.ai",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-notion-ai",
@@ -13450,7 +13745,8 @@
       ],
       "issuer": "Notion",
       "subSubtype": "ai",
-      "domain": "notion.com"
+      "domain": "notion.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-gamma",
@@ -13462,7 +13758,8 @@
       ],
       "issuer": "Gamma",
       "subSubtype": "ai",
-      "domain": "gamma.app"
+      "domain": "gamma.app",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-codeium",
@@ -13475,7 +13772,8 @@
       ],
       "issuer": "Codeium",
       "subSubtype": "ai",
-      "domain": "devin.ai"
+      "domain": "devin.ai",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-tabnine",
@@ -13487,7 +13785,8 @@
       ],
       "issuer": "Tabnine",
       "subSubtype": "ai",
-      "domain": "tabnine.com"
+      "domain": "tabnine.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-v0",
@@ -13501,7 +13800,8 @@
       ],
       "issuer": "Vercel",
       "subSubtype": "ai",
-      "domain": "v0.app"
+      "domain": "v0.app",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-aws-support",
@@ -13513,7 +13813,8 @@
       ],
       "issuer": "Amazon",
       "subSubtype": "cloud",
-      "domain": "aws.amazon.com"
+      "domain": "aws.amazon.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-planetscale",
@@ -13526,7 +13827,8 @@
       ],
       "issuer": "PlanetScale",
       "subSubtype": "cloud",
-      "domain": "planetscale.com"
+      "domain": "planetscale.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-upstash",
@@ -13538,7 +13840,8 @@
       ],
       "issuer": "Upstash",
       "subSubtype": "cloud",
-      "domain": "upstash.com"
+      "domain": "upstash.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-firebase",
@@ -13550,7 +13853,8 @@
       ],
       "issuer": "Google",
       "subSubtype": "cloud",
-      "domain": "firebase.google.com"
+      "domain": "firebase.google.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-clerk",
@@ -13562,7 +13866,8 @@
       ],
       "issuer": "Clerk",
       "subSubtype": "saas",
-      "domain": "clerk.com"
+      "domain": "clerk.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-posthog",
@@ -13573,7 +13878,8 @@
       ],
       "issuer": "PostHog",
       "subSubtype": "saas",
-      "domain": "posthog.com"
+      "domain": "posthog.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-mixpanel",
@@ -13585,7 +13891,8 @@
       ],
       "issuer": "Mixpanel",
       "subSubtype": "saas",
-      "domain": "mixpanel.com"
+      "domain": "mixpanel.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-intercom",
@@ -13596,7 +13903,8 @@
       ],
       "issuer": "Intercom",
       "subSubtype": "saas",
-      "domain": "intercom.com"
+      "domain": "intercom.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-mailchimp",
@@ -13608,7 +13916,8 @@
       ],
       "issuer": "Intuit",
       "subSubtype": "saas",
-      "domain": "mailchimp.com"
+      "domain": "mailchimp.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-convertkit",
@@ -13620,7 +13929,8 @@
       ],
       "issuer": "Kit",
       "subSubtype": "saas",
-      "domain": "kit.com"
+      "domain": "kit.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-quickbooks",
@@ -13632,7 +13942,8 @@
       ],
       "issuer": "Intuit",
       "subSubtype": "saas",
-      "domain": "quickbooks.intuit.com"
+      "domain": "quickbooks.intuit.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-xero",
@@ -13644,7 +13955,8 @@
       ],
       "issuer": "Xero",
       "subSubtype": "saas",
-      "domain": "xero.com"
+      "domain": "xero.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-freshbooks",
@@ -13656,7 +13968,8 @@
       ],
       "issuer": "FreshBooks",
       "subSubtype": "saas",
-      "domain": "freshbooks.com"
+      "domain": "freshbooks.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-turbotax",
@@ -13668,7 +13981,8 @@
       ],
       "issuer": "Intuit",
       "subSubtype": "saas",
-      "domain": "turbotax.intuit.com"
+      "domain": "turbotax.intuit.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-docusign",
@@ -13680,7 +13994,8 @@
       ],
       "issuer": "DocuSign",
       "subSubtype": "saas",
-      "domain": "docusign.com"
+      "domain": "docusign.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-calendly",
@@ -13691,7 +14006,8 @@
       ],
       "issuer": "Calendly",
       "subSubtype": "saas",
-      "domain": "calendly.com"
+      "domain": "calendly.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-typeform",
@@ -13703,7 +14019,8 @@
       ],
       "issuer": "Typeform",
       "subSubtype": "saas",
-      "domain": "typeform.com"
+      "domain": "typeform.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-lastpass",
@@ -13714,7 +14031,8 @@
       ],
       "issuer": "LastPass",
       "subSubtype": "saas",
-      "domain": "lastpass.com"
+      "domain": "lastpass.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-dashlane",
@@ -13725,7 +14043,8 @@
       ],
       "issuer": "Dashlane",
       "subSubtype": "saas",
-      "domain": "dashlane.com"
+      "domain": "dashlane.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-aura",
@@ -13737,7 +14056,8 @@
       ],
       "issuer": "Aura",
       "subSubtype": "saas",
-      "domain": "aura.com"
+      "domain": "aura.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-mcafee",
@@ -13749,7 +14069,8 @@
       ],
       "issuer": "McAfee",
       "subSubtype": "saas",
-      "domain": "mcafee.com"
+      "domain": "mcafee.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-kaspersky",
@@ -13761,7 +14082,8 @@
       ],
       "issuer": "Kaspersky",
       "subSubtype": "saas",
-      "domain": "kaspersky.com"
+      "domain": "kaspersky.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-malwarebytes",
@@ -13773,7 +14095,8 @@
       ],
       "issuer": "Malwarebytes",
       "subSubtype": "saas",
-      "domain": "malwarebytes.com"
+      "domain": "malwarebytes.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-windscribe",
@@ -13784,7 +14107,8 @@
       ],
       "issuer": "Windscribe",
       "subSubtype": "vpn",
-      "domain": "windscribe.com"
+      "domain": "windscribe.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-hotspot-shield",
@@ -13795,7 +14119,8 @@
       ],
       "issuer": "Aura",
       "subSubtype": "vpn",
-      "domain": "hotspotshield.com"
+      "domain": "hotspotshield.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-seekingalpha",
@@ -13806,7 +14131,8 @@
       ],
       "issuer": "Seeking Alpha",
       "subSubtype": "saas",
-      "domain": "seekingalpha.com"
+      "domain": "seekingalpha.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-morningstar",
@@ -13817,7 +14143,8 @@
       ],
       "issuer": "Morningstar",
       "subSubtype": "saas",
-      "domain": "morningstar.com"
+      "domain": "morningstar.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-motley-fool",
@@ -13828,7 +14155,8 @@
       ],
       "issuer": "Motley Fool",
       "subSubtype": "saas",
-      "domain": "fool.com"
+      "domain": "fool.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-koyfin",
@@ -13840,7 +14168,8 @@
       ],
       "issuer": "Koyfin",
       "subSubtype": "saas",
-      "domain": "koyfin.com"
+      "domain": "koyfin.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-glassnode",
@@ -13852,7 +14181,8 @@
       ],
       "issuer": "Glassnode",
       "subSubtype": "saas",
-      "domain": "glassnode.com"
+      "domain": "glassnode.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-coinmarketcap",
@@ -13864,7 +14194,8 @@
       ],
       "issuer": "CoinMarketCap",
       "subSubtype": "saas",
-      "domain": "coinmarketcap.com"
+      "domain": "coinmarketcap.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-ynab",
@@ -13876,7 +14207,8 @@
       ],
       "issuer": "YNAB",
       "subSubtype": "saas",
-      "domain": "ynab.com"
+      "domain": "ynab.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-monarch",
@@ -13888,7 +14220,8 @@
       ],
       "issuer": "Monarch",
       "subSubtype": "saas",
-      "domain": "monarchmoney.com"
+      "domain": "monarchmoney.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-copilot-money",
@@ -13900,7 +14233,8 @@
       ],
       "issuer": "Copilot",
       "subSubtype": "saas",
-      "domain": "copilot.money"
+      "domain": "copilot.money",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-moneyforward",
@@ -13913,7 +14247,8 @@
       ],
       "issuer": "Money Forward",
       "subSubtype": "saas",
-      "domain": "moneyforward.com"
+      "domain": "moneyforward.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-reuters",
@@ -13925,7 +14260,8 @@
       ],
       "issuer": "Reuters",
       "subSubtype": "media",
-      "domain": "reuters.com"
+      "domain": "reuters.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-barrons",
@@ -13937,7 +14273,8 @@
       ],
       "issuer": "Dow Jones",
       "subSubtype": "media",
-      "domain": "barrons.com"
+      "domain": "barrons.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-forbes",
@@ -13949,7 +14286,8 @@
       ],
       "issuer": "Forbes",
       "subSubtype": "media",
-      "domain": "forbes.com"
+      "domain": "forbes.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-hbr",
@@ -13961,7 +14299,8 @@
       ],
       "issuer": "HBR",
       "subSubtype": "media",
-      "domain": "hbr.org"
+      "domain": "hbr.org",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-nationalgeo",
@@ -13973,7 +14312,8 @@
       ],
       "issuer": "NatGeo",
       "subSubtype": "media",
-      "domain": "nationalgeographic.com"
+      "domain": "nationalgeographic.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-time",
@@ -13985,7 +14325,8 @@
       ],
       "issuer": "TIME",
       "subSubtype": "media",
-      "domain": "time.com"
+      "domain": "time.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-asahi",
@@ -13999,7 +14340,8 @@
       ],
       "issuer": "Asahi",
       "subSubtype": "media",
-      "domain": "asahi.com"
+      "domain": "asahi.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-chosun",
@@ -14012,7 +14354,8 @@
       ],
       "issuer": "Chosun",
       "subSubtype": "media",
-      "domain": "chosun.com"
+      "domain": "chosun.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-straitstimes",
@@ -14024,7 +14367,8 @@
       ],
       "issuer": "SPH",
       "subSubtype": "media",
-      "domain": "straitstimes.com"
+      "domain": "straitstimes.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-appledaily-tw",
@@ -14038,7 +14382,8 @@
       ],
       "issuer": "UDN",
       "subSubtype": "media",
-      "domain": "udn.com"
+      "domain": "udn.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-caixin",
@@ -14051,7 +14396,8 @@
       ],
       "issuer": "Caixin",
       "subSubtype": "media",
-      "domain": "caixin.com"
+      "domain": "caixin.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-zhihu",
@@ -14064,7 +14410,8 @@
       ],
       "issuer": "Zhihu",
       "subSubtype": "media",
-      "domain": "zhihu.com"
+      "domain": "zhihu.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-weread",
@@ -14077,7 +14424,8 @@
       ],
       "issuer": "Tencent",
       "subSubtype": "media",
-      "domain": "weread.qq.com"
+      "domain": "weread.qq.com",
+      "brandColor": "#10B981"
     },
     {
       "id": "sub-dedao",
@@ -14091,7 +14439,8 @@
       ],
       "issuer": "Dedao",
       "subSubtype": "media",
-      "domain": "dedao.cn"
+      "domain": "dedao.cn",
+      "brandColor": "#10B981"
     }
   ]
 }
