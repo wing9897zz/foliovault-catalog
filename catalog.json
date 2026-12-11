@@ -1,5 +1,5 @@
 {
-  "version": 48,
+  "version": 49,
   "updatedAt": "2026-12-11",
   "providers": [
     {
@@ -2536,7 +2536,8 @@
         "#45060c"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-vs",
@@ -2557,7 +2558,8 @@
         "#090d16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-everymile",
@@ -2578,7 +2580,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-premier",
@@ -2598,7 +2601,8 @@
         "#070b12"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-pulse",
@@ -2619,7 +2623,8 @@
         "#7f1d1d"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-scb-simplycash",
@@ -2640,7 +2645,8 @@
         "#031d30"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-scb-cathay",
@@ -2662,7 +2668,8 @@
         "#022b1f"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-cashback",
@@ -2682,7 +2689,8 @@
         "#071a38"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-premiermiles",
@@ -2702,7 +2710,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-mmpower",
@@ -2722,7 +2731,8 @@
         "#1e1b4b"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-enjoy",
@@ -2742,7 +2752,8 @@
         "#071429"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-cheers",
@@ -2763,7 +2774,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dbs-black",
@@ -2783,7 +2795,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bea-world",
@@ -2802,7 +2815,8 @@
         "#7f1d1d"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-mox",
@@ -2821,7 +2835,8 @@
         "#071429"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-za-card",
@@ -2841,7 +2856,8 @@
         "#022b1f"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-welab",
@@ -2860,7 +2876,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-airstar",
@@ -2879,7 +2896,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-chase-sapphire",
@@ -2899,7 +2917,8 @@
         "#071836"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-chase-reserve",
@@ -2919,7 +2938,8 @@
         "#060d15"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-chase-cfu",
@@ -2939,7 +2959,8 @@
         "#0a2342"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-platinum",
@@ -2959,7 +2980,8 @@
         "#8e97a4"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-gold",
@@ -2979,7 +3001,8 @@
         "#6e5013"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-rose",
@@ -2999,7 +3022,8 @@
         "#5e2b30"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-bcp",
@@ -3019,7 +3043,8 @@
         "#071d36"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-aspire",
@@ -3039,7 +3064,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-bonvoy",
@@ -3059,7 +3085,8 @@
         "#78350f"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-capitalone-venturex",
@@ -3079,7 +3106,8 @@
         "#070e17"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-capitalone-savor",
@@ -3098,7 +3126,8 @@
         "#38130a"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-doublecash",
@@ -3117,7 +3146,8 @@
         "#092642"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-strata",
@@ -3137,7 +3167,8 @@
         "#090d16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boa-cash",
@@ -3156,7 +3187,8 @@
         "#1e3a8a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-wf-autograph",
@@ -3175,7 +3207,8 @@
         "#2d060a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bilt",
@@ -3195,7 +3228,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-apple-card",
@@ -3215,7 +3249,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-discover-it",
@@ -3233,7 +3268,8 @@
         "#071429"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-schwab-debit",
@@ -3252,7 +3288,8 @@
         "#94a3b8"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-monzo-coral",
@@ -3271,7 +3308,8 @@
         "#4a0e1b"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-monzo-max",
@@ -3291,7 +3329,8 @@
         "#330610"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-starling",
@@ -3310,7 +3349,8 @@
         "#032224"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-chase-uk",
@@ -3329,7 +3369,8 @@
         "#061629"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-hsbc-uk-premier",
@@ -3349,7 +3390,8 @@
         "#7f1d1d"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-revolut-standard",
@@ -3369,7 +3411,8 @@
         "#be185d"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-revolut-metal",
@@ -3388,7 +3431,8 @@
         "#09090b"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-revolut-ultra",
@@ -3408,7 +3452,8 @@
         "#94a3b8"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-wise",
@@ -3427,7 +3472,8 @@
         "#0d2100"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-barclays-avios",
@@ -3448,7 +3494,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-lloyds-premier",
@@ -3467,7 +3514,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-n26-metal",
@@ -3487,7 +3535,8 @@
         "#0c0a09"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bunq-metal",
@@ -3507,7 +3556,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-trade-republic",
@@ -3527,7 +3577,8 @@
         "#94a3b8"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-curve-metal",
@@ -3547,7 +3598,8 @@
         "#33060f"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dbs-altitude",
@@ -3568,7 +3620,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-uob-one",
@@ -3589,7 +3642,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ocbc-365",
@@ -3610,7 +3664,8 @@
         "#450a0a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-smbc-olive",
@@ -3631,7 +3686,8 @@
         "#021f14"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-smbc-platinum",
@@ -3652,7 +3708,8 @@
         "#09090b"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-rakuten",
@@ -3672,7 +3729,8 @@
         "#9ca3af"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ana-jcb",
@@ -3692,7 +3750,8 @@
         "#081733"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ctbc-linepay",
@@ -3713,7 +3772,8 @@
         "#022b1f"
       ],
       "finish": "pearl",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cathay-cube",
@@ -3734,7 +3794,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-fubon-j",
@@ -3755,7 +3816,8 @@
         "#061d2e"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-macquarie-plat",
@@ -3774,7 +3836,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-bybit-black",
@@ -3794,7 +3857,8 @@
         "#09090b"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bybit-white",
@@ -3815,7 +3879,8 @@
         "#d4d4d8"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-redotpay",
@@ -3835,7 +3900,8 @@
         "#4c0519"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-etherfi-cash",
@@ -3856,7 +3922,8 @@
         "#17063b"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-okx",
@@ -3876,7 +3943,8 @@
         "#000000"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bitget-wallet",
@@ -3896,7 +3964,8 @@
         "#083344"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cryptocom-ruby",
@@ -3917,7 +3986,8 @@
         "#450a0a"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cryptocom-jade",
@@ -3938,7 +4008,8 @@
         "#022c22"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cryptocom-icy",
@@ -3959,7 +4030,8 @@
         "#b0bcc9"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cryptocom-obsidian",
@@ -3980,7 +4052,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-gnosis-pay",
@@ -4001,7 +4074,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-nexo",
@@ -4021,7 +4095,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-infini",
@@ -4041,7 +4116,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-onekey",
@@ -4061,7 +4137,8 @@
         "#031c0d"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-wirex",
@@ -4081,7 +4158,8 @@
         "#031e16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-metamask",
@@ -4101,7 +4179,8 @@
         "#3d1b02"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-coinbase",
@@ -4121,7 +4200,8 @@
         "#001a4d"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-kast",
@@ -4142,7 +4222,8 @@
         "#09090b"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-pokepay",
@@ -4162,7 +4243,8 @@
         "#1e1b4b"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dupay",
@@ -4183,7 +4265,8 @@
         "#061126"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ocbc-frank",
@@ -4204,7 +4287,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ocbc-90n",
@@ -4225,7 +4309,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ocbc-premier",
@@ -4246,7 +4331,8 @@
         "#0f172a"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-uob-prvi",
@@ -4267,7 +4353,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-trust-sg",
@@ -4287,7 +4374,8 @@
         "#0c4a6e"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-krisflyer",
@@ -4308,7 +4396,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hyundai-kr",
@@ -4328,7 +4417,8 @@
         "#071429"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-shinhan-kr",
@@ -4348,7 +4438,8 @@
         "#091529"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cba-au",
@@ -4368,7 +4459,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-anz-au",
@@ -4388,7 +4480,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-robinhood-gold",
@@ -4408,7 +4501,8 @@
         "#523b0a"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-fidelity-visa",
@@ -4427,7 +4521,8 @@
         "#022c22"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-usbank-altitude",
@@ -4447,7 +4542,8 @@
         "#090d16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-chase-ink",
@@ -4468,7 +4564,8 @@
         "#071124"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-customcash",
@@ -4488,7 +4585,8 @@
         "#1e1b4b"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-rbc-avion",
@@ -4508,7 +4606,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-cobalt-ca",
@@ -4528,7 +4627,8 @@
         "#041b2b"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-wealthsimple-ca",
@@ -4547,7 +4647,8 @@
         "#09090b"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bnp-fr",
@@ -4567,7 +4668,8 @@
         "#261b04"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boursobank-fr",
@@ -4587,7 +4689,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ing-orange",
@@ -4607,7 +4710,8 @@
         "#3d1b02"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ubs-ch",
@@ -4627,7 +4731,8 @@
         "#94a3b8"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-chill",
@@ -4648,7 +4753,8 @@
         "#090d16"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-go",
@@ -4669,7 +4775,8 @@
         "#261b04"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-sogo",
@@ -4690,7 +4797,8 @@
         "#071429"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-scb-smart",
@@ -4710,7 +4818,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-explorer-hk",
@@ -4730,7 +4839,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-aeon-wakuwaku",
@@ -4749,7 +4859,8 @@
         "#071429"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-aeon-purple",
@@ -4768,7 +4879,8 @@
         "#1e0533"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-wewa-unionpay",
@@ -4788,7 +4900,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-earnmore-unionpay",
@@ -4808,7 +4921,8 @@
         "#9a7424"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dahsing-one",
@@ -4828,7 +4942,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cncbi-motion",
@@ -4848,7 +4963,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-fubon-in",
@@ -4868,7 +4984,8 @@
         "#260617"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ccb-eye",
@@ -4888,7 +5005,8 @@
         "#061124"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbc-gba",
@@ -4908,7 +5026,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-octopus",
@@ -4927,7 +5046,8 @@
         "#3d1b02"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "transit"
     },
     {
       "id": "card-tapngo",
@@ -4947,7 +5067,8 @@
         "#3b0764"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-livi",
@@ -4966,7 +5087,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-fusion",
@@ -4985,7 +5107,8 @@
         "#0f172a"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-paobank",
@@ -5005,7 +5128,8 @@
         "#3d1b02"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-chase-cff",
@@ -5026,7 +5150,8 @@
         "#061629"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-chase-united",
@@ -5046,7 +5171,8 @@
         "#090d16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-delta-gold",
@@ -5066,7 +5192,8 @@
         "#0f172a"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-capone-quicksilver",
@@ -5086,7 +5213,8 @@
         "#64748b"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-aa",
@@ -5107,7 +5235,8 @@
         "#94a3b8"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-costco-citi",
@@ -5127,7 +5256,8 @@
         "#7f1d1d"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-sofi-cc",
@@ -5146,7 +5276,8 @@
         "#071429"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-paypal-mc",
@@ -5165,7 +5296,8 @@
         "#001a4d"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-cup",
@@ -5186,7 +5318,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-prestige",
@@ -5207,7 +5340,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-vi",
@@ -5227,7 +5361,8 @@
         "#78350f"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bocom-hk",
@@ -5247,7 +5382,8 @@
         "#061629"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cmbwinglung",
@@ -5267,7 +5403,8 @@
         "#2d060a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-chonghing",
@@ -5286,7 +5423,8 @@
         "#011c15"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-shacombank",
@@ -5305,7 +5443,8 @@
         "#26040d"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-mufg",
@@ -5318,7 +5457,8 @@
       "network": "mastercard",
       "region": "APAC",
       "theme": "crimson",
-      "finish": "metallic"
+      "finish": "metallic",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-saison",
@@ -5337,7 +5477,8 @@
         "#e2e8f0",
         "#cbd5e1"
       ],
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-paypay",
@@ -5350,7 +5491,8 @@
       "network": "visa",
       "region": "APAC",
       "theme": "obsidian",
-      "finish": "matte"
+      "finish": "matte",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-aplus",
@@ -5369,7 +5511,8 @@
         "#1e293b",
         "#090d16"
       ],
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-jal",
@@ -5388,7 +5531,8 @@
         "#d4d8df",
         "#5b626d"
       ],
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-gold-visa",
@@ -5410,7 +5554,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-easy",
@@ -5433,7 +5578,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-student",
@@ -5457,7 +5603,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-scb-priority",
@@ -5478,7 +5625,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-scb-unionpay",
@@ -5500,7 +5648,8 @@
         "#062449"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-rewards",
@@ -5521,7 +5670,8 @@
         "#00213f"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-prestige",
@@ -5542,7 +5692,8 @@
         "#030712"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-club",
@@ -5565,7 +5716,8 @@
         "#0f0d29"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-octopus",
@@ -5586,7 +5738,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-travelplus",
@@ -5607,7 +5760,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-platinum",
@@ -5628,7 +5782,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-unionpay",
@@ -5650,7 +5805,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-gba-youth",
@@ -5675,7 +5831,8 @@
         "#2d060a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-dual",
@@ -5698,7 +5855,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-visa-infinite",
@@ -5719,7 +5877,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-taobao",
@@ -5740,7 +5899,8 @@
         "#3d1b02"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dbs-eminent",
@@ -5760,7 +5920,8 @@
         "#120404"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dbs-livefresh",
@@ -5780,7 +5941,8 @@
         "#312e81"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dbs-compass",
@@ -5801,7 +5963,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bea-goal",
@@ -5821,7 +5984,8 @@
         "#4a0e1b"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bea-unionpay",
@@ -5842,7 +6006,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dahsing-myauto",
@@ -5864,7 +6029,8 @@
         "#030712"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dahsing-ba",
@@ -5886,7 +6052,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dahsing-unionpay",
@@ -5907,7 +6074,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cncbi-dual",
@@ -5930,7 +6098,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbc-dual",
@@ -5953,7 +6122,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbc-visa-signature",
@@ -5975,7 +6145,8 @@
         "#050505"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ccb-dual",
@@ -5997,7 +6168,8 @@
         "#002157"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bocom-dual",
@@ -6021,7 +6193,8 @@
         "#051a42"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-platinum-hk",
@@ -6043,7 +6216,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-platinum-credit-hk",
@@ -6065,7 +6239,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-amex-bluecash-hk",
@@ -6087,7 +6262,8 @@
         "#06224a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-sim-credit",
@@ -6107,7 +6283,8 @@
         "#3d1b02"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-mox-credit",
@@ -6127,7 +6304,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ocbc-hk",
@@ -6149,7 +6327,8 @@
         "#959eab"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-fubon-platinum",
@@ -6169,7 +6348,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-shacom-unionpay",
@@ -6190,7 +6370,8 @@
         "#051b40"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-primecredit-visa",
@@ -6210,7 +6391,8 @@
         "#031e16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-aeon-unionpay",
@@ -6231,7 +6413,8 @@
         "#2a0740"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-unionpay",
@@ -6253,7 +6436,8 @@
         "#00213f"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bocmo-dual",
@@ -6275,7 +6459,8 @@
         "#4a060c"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bnu-visa",
@@ -6297,7 +6482,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-taifung",
@@ -6320,7 +6506,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbcmo",
@@ -6342,7 +6529,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-luso",
@@ -6364,7 +6552,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-macaupass",
@@ -6385,7 +6574,8 @@
         "#031e16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "transit"
     },
     {
       "id": "card-ocbc-world",
@@ -6405,7 +6595,8 @@
         "#120203"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ocbc-unionpay",
@@ -6426,7 +6617,8 @@
         "#959eab"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbc-jointpublishing",
@@ -6449,7 +6641,8 @@
         "#052e16"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbc-wealth",
@@ -6471,7 +6664,8 @@
         "#8c7144"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-unionpay-platinum",
@@ -6492,7 +6686,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ccb-octopus",
@@ -6514,7 +6709,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cncbi-diamond",
@@ -6536,7 +6732,8 @@
         "#050505"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-taifung-ctm",
@@ -6558,7 +6755,8 @@
         "#00213f"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbcmo-airmacau",
@@ -6580,7 +6778,8 @@
         "#071429"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bnu-asiamiles",
@@ -6602,7 +6801,8 @@
         "#002a23"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bnu-visa-infinite",
@@ -6623,7 +6823,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-cheers-vs",
@@ -6646,7 +6847,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-icard",
@@ -6669,7 +6871,8 @@
         "#06244a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-esso",
@@ -6692,7 +6895,8 @@
         "#45050b"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-hkairlines",
@@ -6716,7 +6920,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-clear",
@@ -6738,7 +6943,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-citi-ultima",
@@ -6760,7 +6966,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bea-jcb",
@@ -6781,7 +6988,8 @@
         "#2d060a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dahsing-ana",
@@ -6805,7 +7013,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dahsing-vip-vi",
@@ -6827,7 +7036,8 @@
         "#050505"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cmbwinglung-luxe",
@@ -6850,7 +7060,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cmbwinglung-world",
@@ -6871,7 +7082,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-chonghing-visa",
@@ -6892,7 +7104,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-chonghing-mc",
@@ -6914,7 +7127,8 @@
         "#071a38"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-shacom-hashkey",
@@ -6936,7 +7150,8 @@
         "#0f0d29"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-shacom-world",
@@ -6957,7 +7172,8 @@
         "#051b40"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-cuhk",
@@ -6980,7 +7196,8 @@
         "#2e1065"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-cityu",
@@ -7003,7 +7220,8 @@
         "#450a0a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-hkbu",
@@ -7027,7 +7245,8 @@
         "#071a38"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-cuscs",
@@ -7049,7 +7268,8 @@
         "#3b0764"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hangseng-hsuhk",
@@ -7073,7 +7293,8 @@
         "#022c22"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-scb-cathay-priority",
@@ -7097,7 +7318,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-scb-cathay-private",
@@ -7121,7 +7343,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dbs-eminent-platinum",
@@ -7143,7 +7366,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dahsing-hellokitty",
@@ -7164,7 +7388,8 @@
         "#4a0e1b"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bea-supremegold",
@@ -7185,7 +7410,8 @@
         "#8c7144"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bea-unionpay-diamond",
@@ -7208,7 +7434,8 @@
         "#030712"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ccb-vi",
@@ -7231,7 +7458,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cncbi-jewel",
@@ -7253,7 +7481,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-cncbi-jewel-elite",
@@ -7276,7 +7505,8 @@
         "#1e0536"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-wewa-visa-signature",
@@ -7297,7 +7527,8 @@
         "#3d1b02"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-debit-mc",
@@ -7320,7 +7551,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-hsbc-premier-elite-debit",
@@ -7343,7 +7575,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-hangseng-prestige-debit",
@@ -7365,7 +7598,8 @@
         "#022c22"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-citi-debit",
@@ -7386,7 +7620,8 @@
         "#00213f"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-dbs-unionpay-debit",
@@ -7409,7 +7644,8 @@
         "#09090b"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "debit"
     },
     {
       "id": "card-ccb-world",
@@ -7431,7 +7667,8 @@
         "#002157"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ccb-travo",
@@ -7454,7 +7691,8 @@
         "#0c4a6e"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbc-jointpublishing-dual",
@@ -7478,7 +7716,8 @@
         "#052e16"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbc-wealth-gold",
@@ -7498,7 +7737,8 @@
         "#8c7144"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bocom-gogoal",
@@ -7521,7 +7761,8 @@
         "#051a42"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-hkmu",
@@ -7545,7 +7786,8 @@
         "#06244a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-hkust",
@@ -7569,7 +7811,8 @@
         "#3d2c0a"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-boc-hksyu",
@@ -7593,7 +7836,8 @@
         "#4a060c"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bea-visa-signature",
@@ -7614,7 +7858,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bea-polyu",
@@ -7637,7 +7882,8 @@
         "#4d050a"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bea-lingnan",
@@ -7661,7 +7907,8 @@
         "#45060b"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-bea-eduhk",
@@ -7684,7 +7931,8 @@
         "#022c22"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dahsing-tabo",
@@ -7707,7 +7955,8 @@
         "#0369a1"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dahsing-moomin",
@@ -7728,7 +7977,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dahsing-united",
@@ -7751,7 +8001,8 @@
         "#040b16"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbc-chimelong",
@@ -7773,7 +8024,8 @@
         "#3d1b02"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-icbc-chimelong-dual",
@@ -7796,7 +8048,8 @@
         "#4a060c"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-fubon-vi",
@@ -7817,7 +8070,8 @@
         "#111827"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-fubon-titanium",
@@ -7839,7 +8093,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dbs-black-amex",
@@ -7862,7 +8117,8 @@
         "#000000"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-esun-ubear",
@@ -7885,7 +8141,8 @@
         "#09090b"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-esun-unicard",
@@ -7906,7 +8163,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-esun-kumamon",
@@ -7929,7 +8187,8 @@
         "#071429"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-fubon-costco",
@@ -7951,7 +8210,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-taishin-gogo",
@@ -7974,7 +8234,8 @@
         "#09090b"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-sinopac-daway",
@@ -7996,7 +8257,8 @@
         "#5b626d"
       ],
       "finish": "metallic",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-sinopac-sport",
@@ -8018,7 +8280,8 @@
         "#071429"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-dbs-eco-tw",
@@ -8040,7 +8303,8 @@
         "#022c22"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-ubot-jihe",
@@ -8062,7 +8326,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-liveplus-tw",
@@ -8083,7 +8348,8 @@
         "#09090b"
       ],
       "finish": "metallic",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-hsbc-traveler-tw",
@@ -8105,7 +8371,8 @@
         "#090d16"
       ],
       "finish": "matte",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-mega-emall",
@@ -8127,7 +8394,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-huanan-ionline",
@@ -8148,7 +8416,8 @@
         "#cbd5e1"
       ],
       "finish": "pearl",
-      "textColor": "dark"
+      "textColor": "dark",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-first-ileo",
@@ -8170,7 +8439,8 @@
         "#4a0e1b"
       ],
       "finish": "gloss",
-      "textColor": "light"
+      "textColor": "light",
+      "cardSubtype": "credit"
     },
     {
       "id": "card-rakuten-pandaj",
@@ -8189,6 +8459,195 @@
         "#7f0d16",
         "#bf0000",
         "#4a060c"
+      ],
+      "finish": "gloss",
+      "textColor": "light",
+      "cardSubtype": "credit"
+    },
+    {
+      "id": "card-suica",
+      "name": "Suica 西瓜卡 (JR東日本)",
+      "aliases": [
+        "suica",
+        "西瓜卡",
+        "jr",
+        "japan",
+        "日本",
+        "交通卡"
+      ],
+      "issuer": "JR East",
+      "network": "other",
+      "cardSubtype": "transit",
+      "region": "APAC",
+      "theme": "jade",
+      "colors": [
+        "#054a36",
+        "#10b981",
+        "#022b1f"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-pasmo",
+      "name": "PASMO (東京交通卡)",
+      "aliases": [
+        "pasmo",
+        "japan",
+        "日本",
+        "東京",
+        "交通卡"
+      ],
+      "issuer": "PASMO",
+      "network": "other",
+      "cardSubtype": "transit",
+      "region": "APAC",
+      "theme": "coral",
+      "colors": [
+        "#7c1d32",
+        "#f43f5e",
+        "#4a0e1b"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-icoca",
+      "name": "ICOCA (JR西日本)",
+      "aliases": [
+        "icoca",
+        "jr",
+        "japan",
+        "日本",
+        "關西",
+        "大阪",
+        "交通卡"
+      ],
+      "issuer": "JR West",
+      "network": "other",
+      "cardSubtype": "transit",
+      "region": "APAC",
+      "theme": "sapphire",
+      "colors": [
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-easycard",
+      "name": "悠遊卡 EasyCard",
+      "aliases": [
+        "easycard",
+        "悠遊卡",
+        "taiwan",
+        "台灣",
+        "交通卡"
+      ],
+      "issuer": "EasyCard",
+      "network": "other",
+      "cardSubtype": "transit",
+      "region": "APAC",
+      "theme": "teal",
+      "colors": [
+        "#063b3f",
+        "#0d9488",
+        "#032224"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ipass",
+      "name": "一卡通 iPASS",
+      "aliases": [
+        "ipass",
+        "一卡通",
+        "taiwan",
+        "台灣",
+        "交通卡"
+      ],
+      "issuer": "iPASS",
+      "network": "other",
+      "cardSubtype": "transit",
+      "region": "APAC",
+      "theme": "jade",
+      "colors": [
+        "#054a36",
+        "#10b981",
+        "#022b1f"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-ezlink",
+      "name": "EZ-Link (新加坡)",
+      "aliases": [
+        "ezlink",
+        "ez-link",
+        "singapore",
+        "新加坡",
+        "交通卡"
+      ],
+      "issuer": "EZ-Link",
+      "network": "other",
+      "cardSubtype": "transit",
+      "region": "APAC",
+      "theme": "amber",
+      "colors": [
+        "#6b3105",
+        "#ea580c",
+        "#3d1b02"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-tmoney",
+      "name": "T-money (韓國交通卡)",
+      "aliases": [
+        "tmoney",
+        "t-money",
+        "korea",
+        "韓國",
+        "交通卡"
+      ],
+      "issuer": "T-money",
+      "network": "other",
+      "cardSubtype": "transit",
+      "region": "APAC",
+      "theme": "violet",
+      "colors": [
+        "#240b4c",
+        "#6d28d9",
+        "#15072e"
+      ],
+      "finish": "gloss",
+      "textColor": "light"
+    },
+    {
+      "id": "card-oyster",
+      "name": "Oyster Card (倫敦交通卡)",
+      "aliases": [
+        "oyster",
+        "tfl",
+        "london",
+        "uk",
+        "倫敦",
+        "交通卡"
+      ],
+      "issuer": "TfL",
+      "network": "other",
+      "cardSubtype": "transit",
+      "region": "UK/EU",
+      "theme": "sapphire",
+      "colors": [
+        "#0a1d3b",
+        "#1d4ed8",
+        "#071429"
       ],
       "finish": "gloss",
       "textColor": "light"
