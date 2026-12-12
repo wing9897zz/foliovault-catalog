@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "updatedAt": "2026-12-12",
   "providers": [
     {
@@ -5966,7 +5966,8 @@
       ],
       "kind": "physical",
       "quoteCurrency": "USD",
-      "domain": "chngc.net"
+      "domain": "chngc.net",
+      "logo": "logos/CHINESE-PANDA.png"
     },
     {
       "symbol": "CHOPARD-HAPPY-DIAMONDS",
