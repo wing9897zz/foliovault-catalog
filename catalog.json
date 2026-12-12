@@ -1,6 +1,6 @@
 {
-  "version": 59,
-  "updatedAt": "2026-12-11",
+  "version": 60,
+  "updatedAt": "2026-12-12",
   "providers": [
     {
       "id": "prov-alipay",
