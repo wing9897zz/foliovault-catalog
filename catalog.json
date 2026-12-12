@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "updatedAt": "2026-12-12",
   "providers": [
     {
@@ -1724,7 +1724,8 @@
         "強積金"
       ],
       "category": "insurance",
-      "domain": "boci-pru.com.hk"
+      "domain": "boci-pru.com.hk",
+      "logo": "logos/prov-bocipru-mpf.png"
     },
     {
       "id": "prov-hangseng-mpf",
@@ -1760,7 +1761,8 @@
         "macau"
       ],
       "category": "bank",
-      "domain": "bocmacau.com"
+      "domain": "bocmacau.com",
+      "logo": "logos/prov-bocmo.png"
     },
     {
       "id": "prov-bnu",
@@ -1783,7 +1785,8 @@
         "macau"
       ],
       "category": "bank",
-      "domain": "taifungbank.com"
+      "domain": "taifungbank.com",
+      "logo": "logos/prov-taifung.png"
     },
     {
       "id": "prov-icbcmo",
@@ -1831,7 +1834,8 @@
         "台灣"
       ],
       "category": "broker",
-      "domain": "fubon.com"
+      "domain": "fubon.com",
+      "logo": "logos/prov-fubon-sec.png"
     },
     {
       "id": "prov-sinotrade",
@@ -1857,7 +1861,8 @@
         "台灣"
       ],
       "category": "broker",
-      "domain": "win168.com.tw"
+      "domain": "win168.com.tw",
+      "logo": "logos/prov-ctbc-sec.png"
     },
     {
       "id": "prov-taishin-sec",
@@ -1868,7 +1873,8 @@
         "台灣"
       ],
       "category": "broker",
-      "domain": "tssco.com.tw"
+      "domain": "tssco.com.tw",
+      "logo": "logos/prov-taishin-sec.png"
     },
     {
       "id": "prov-htsc-hk",
@@ -1952,7 +1958,8 @@
         "American International Assurance"
       ],
       "category": "insurance",
-      "domain": "aia.com"
+      "domain": "aia.com",
+      "logo": "logos/prov-aia.png"
     },
     {
       "id": "prov-aig",
@@ -2081,7 +2088,8 @@
         "BBL"
       ],
       "category": "bank",
-      "domain": "bangkokbank.com"
+      "domain": "bangkokbank.com",
+      "logo": "logos/prov-bangkok-bank.png"
     },
     {
       "id": "prov-bank-of-america",
@@ -2374,7 +2382,8 @@
         "Cathay Life Insurance Taiwan"
       ],
       "category": "insurance",
-      "domain": "cathaylife.com.tw"
+      "domain": "cathaylife.com.tw",
+      "logo": "logos/prov-cathay-life.png"
     },
     {
       "id": "prov-cathay-united-bank",
@@ -2545,7 +2554,8 @@
         "CITICS"
       ],
       "category": "broker",
-      "domain": "citics.com"
+      "domain": "citics.com",
+      "logo": "logos/prov-citic-securities.png"
     },
     {
       "id": "prov-cme-group",
@@ -2647,7 +2657,8 @@
         "CTBC"
       ],
       "category": "bank",
-      "domain": "ctbcbank.com"
+      "domain": "ctbcbank.com",
+      "logo": "logos/prov-ctbc-bank.png"
     },
     {
       "id": "prov-currenxie",
@@ -2819,7 +2830,8 @@
         "HKICL FPS"
       ],
       "category": "pay",
-      "domain": "hkicl.com.hk"
+      "domain": "hkicl.com.hk",
+      "logo": "logos/prov-faster-payment-system.png"
     },
     {
       "id": "prov-fidelity-investments",
@@ -2858,7 +2870,8 @@
         "Fiserv Payments"
       ],
       "category": "pay",
-      "domain": "fiserv.com"
+      "domain": "fiserv.com",
+      "logo": "logos/prov-fiserv.png"
     },
     {
       "id": "prov-fitch-ratings",
@@ -3088,7 +3101,8 @@
         "HKEX"
       ],
       "category": "exchange",
-      "domain": "hkex.com.hk"
+      "domain": "hkex.com.hk",
+      "logo": "logos/prov-hong-kong-exchanges-and-clearing.png"
     },
     {
       "id": "prov-hsbc",
@@ -3119,7 +3133,8 @@
         "Huatai"
       ],
       "category": "broker",
-      "domain": "htsec.com"
+      "domain": "htsec.com",
+      "logo": "logos/prov-huatai-securities.png"
     },
     {
       "id": "prov-hudson-river-trading",
@@ -3331,7 +3346,8 @@
         "KBank"
       ],
       "category": "bank",
-      "domain": "kasikornbank.com"
+      "domain": "kasikornbank.com",
+      "logo": "logos/prov-kasikornbank.png"
     },
     {
       "id": "prov-kb-kookmin-bank",
@@ -3360,7 +3376,8 @@
         "KGI Securities Asia"
       ],
       "category": "broker",
-      "domain": "kgiasia.com"
+      "domain": "kgiasia.com",
+      "logo": "logos/prov-kgi-asia.png"
     },
     {
       "id": "prov-kingston-securities",
@@ -4262,7 +4279,8 @@
         "SZSE"
       ],
       "category": "exchange",
-      "domain": "szse.cn"
+      "domain": "szse.cn",
+      "logo": "logos/prov-shenzhen-stock-exchange.png"
     },
     {
       "id": "prov-shinhan-bank",
@@ -4322,7 +4340,8 @@
         "SocGen"
       ],
       "category": "bank",
-      "domain": "societegenerale.com"
+      "domain": "societegenerale.com",
+      "logo": "logos/prov-societe-generale.png"
     },
     {
       "id": "prov-solflare",
@@ -4341,7 +4360,8 @@
         "Sompo Holdings"
       ],
       "category": "insurance",
-      "domain": "sompo-hd.com"
+      "domain": "sompo-hd.com",
+      "logo": "logos/prov-sompo.png"
     },
     {
       "id": "prov-sparrow-wallet",
@@ -4838,7 +4858,8 @@
         "Yuanta"
       ],
       "category": "broker",
-      "domain": "yuanta.com.tw"
+      "domain": "yuanta.com.tw",
+      "logo": "logos/prov-yuanta-securities.png"
     },
     {
       "id": "prov-za-bank",
@@ -4898,7 +4919,8 @@
         "Zurich Insurance Group"
       ],
       "category": "insurance",
-      "domain": "zurich.com"
+      "domain": "zurich.com",
+      "logo": "logos/prov-zurich-insurance.png"
     }
   ],
   "assets": [
@@ -46407,7 +46429,8 @@
       "issuer": "WSD HK",
       "domain": "wsd.gov.hk",
       "billSubtype": "water",
-      "brandColor": "#0284c7"
+      "brandColor": "#0284c7",
+      "logo": "logos/bill-wsd-hk.png"
     },
     {
       "id": "bill-thameswater",
@@ -46810,7 +46833,8 @@
       "issuer": "IRD",
       "billSubtype": "tax",
       "domain": "ird.gov.hk",
-      "brandColor": "#10B981"
+      "brandColor": "#10B981",
+      "logo": "logos/bill-ird-hk.png"
     },
     {
       "id": "bill-td-hk",
@@ -46826,7 +46850,8 @@
       "issuer": "Transport Dept",
       "billSubtype": "tax",
       "domain": "td.gov.hk",
-      "brandColor": "#10B981"
+      "brandColor": "#10B981",
+      "logo": "logos/bill-td-hk.png"
     },
     {
       "id": "bill-ha-hk",
@@ -46841,7 +46866,8 @@
       "issuer": "Hospital Authority",
       "billSubtype": "other",
       "domain": "ha.org.hk",
-      "brandColor": "#10B981"
+      "brandColor": "#10B981",
+      "logo": "logos/bill-ha-hk.png"
     },
     {
       "id": "bill-housing-hk",
@@ -46975,7 +47001,8 @@
       "issuer": "Citybus",
       "billSubtype": "other",
       "domain": "citybus.com.hk",
-      "brandColor": "#10B981"
+      "brandColor": "#10B981",
+      "logo": "logos/bill-citybus-hk.png"
     },
     {
       "id": "bill-tw-water",
@@ -47055,7 +47082,8 @@
       "issuer": "FETC",
       "billSubtype": "other",
       "domain": "fetc.net.tw",
-      "brandColor": "#10B981"
+      "brandColor": "#10B981",
+      "logo": "logos/bill-etc-tw.png"
     },
     {
       "id": "bill-nhi-tw",
@@ -47829,7 +47857,8 @@
       "issuer": "TELUS",
       "billSubtype": "esim",
       "domain": "telus.com",
-      "brandColor": "#10B981"
+      "brandColor": "#10B981",
+      "logo": "logos/bill-telus.png"
     },
     {
       "id": "bill-softbank",
@@ -48188,7 +48217,8 @@
       "issuer": "State Grid",
       "billSubtype": "electricity",
       "domain": "www.sgcc.com.cn",
-      "brandColor": "#10B981"
+      "brandColor": "#10B981",
+      "logo": "logos/bill-state-grid.png"
     },
     {
       "id": "bill-allianz-global",
@@ -48553,7 +48583,8 @@
       "issuer": "STA",
       "billSubtype": "tax",
       "domain": "chinatax.gov.cn",
-      "brandColor": "#10B981"
+      "brandColor": "#10B981",
+      "logo": "logos/bill-sat-cn.png"
     },
     {
       "id": "bill-wellsfargo-mtg",
@@ -48767,7 +48798,8 @@
       "issuer": "EZ-Link",
       "billSubtype": "other",
       "domain": "ezlink.simplygo.com.sg",
-      "brandColor": "#10B981"
+      "brandColor": "#10B981",
+      "logo": "logos/bill-ezlink.png"
     },
     {
       "id": "bill-easycard",
@@ -49245,7 +49277,8 @@
       "issuer": "Autotoll Limited",
       "billSubtype": "other",
       "domain": "autotoll.com.hk",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-autotoll-bill.png"
     },
     {
       "id": "bill-avalonbay-rent",
@@ -49499,7 +49532,8 @@
       "issuer": "Cathay Life Insurance",
       "billSubtype": "insurance",
       "domain": "cathaylife.com.tw",
-      "brandColor": "#009A44"
+      "brandColor": "#009A44",
+      "logo": "logos/bill-cathay-life-insurance-premium.png"
     },
     {
       "id": "bill-celcomdigi-bill",
@@ -49571,7 +49605,8 @@
       "issuer": "China Telecom",
       "billSubtype": "internet",
       "domain": "189.cn",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-china-telecom-bill.png"
     },
     {
       "id": "bill-china-unicom-bill",
@@ -49582,7 +49617,8 @@
       "issuer": "China Unicom",
       "billSubtype": "internet",
       "domain": "10010.com",
-      "brandColor": "#E31837"
+      "brandColor": "#E31837",
+      "logo": "logos/bill-china-unicom-bill.png"
     },
     {
       "id": "bill-chubb-insurance-premium",
@@ -49658,7 +49694,8 @@
       "issuer": "City Energy",
       "billSubtype": "gas",
       "domain": "cityenergy.com.sg",
-      "brandColor": "#FF6600"
+      "brandColor": "#FF6600",
+      "logo": "logos/bill-city-energy-gas-bill.png"
     },
     {
       "id": "bill-clarion-housing-rent",
@@ -49836,7 +49873,8 @@
       "issuer": "Daito Kentaku",
       "billSubtype": "rent",
       "domain": "kentaku.co.jp",
-      "brandColor": "#E31837"
+      "brandColor": "#E31837",
+      "logo": "logos/bill-daito-kentaku-rent.png"
     },
     {
       "id": "bill-dallas-water-utilities-bill",
@@ -50392,7 +50430,8 @@
       "issuer": "Gas Malaysia",
       "billSubtype": "gas",
       "domain": "gasmalaysia.com",
-      "brandColor": "#009A44"
+      "brandColor": "#009A44",
+      "logo": "logos/bill-gas-malaysia-bill.png"
     },
     {
       "id": "bill-geico-insurance-premium",
@@ -50657,7 +50696,8 @@
       "issuer": "Inland Revenue Department Hong Kong",
       "billSubtype": "tax",
       "domain": "ird.gov.hk",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-hong-kong-profits-tax-bill.png"
     },
     {
       "id": "bill-hong-kong-salaries-tax-bill",
@@ -50669,7 +50709,8 @@
       "issuer": "Inland Revenue Department Hong Kong",
       "billSubtype": "tax",
       "domain": "ird.gov.hk",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-hong-kong-salaries-tax-bill.png"
     },
     {
       "id": "bill-houston-water-bill",
@@ -50960,7 +51001,8 @@
       "issuer": "Korea Electric Power Corporation",
       "billSubtype": "electricity",
       "domain": "kepco.co.kr",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-kepco-electricity-bill.png"
     },
     {
       "id": "bill-knowroaming-esim",
@@ -51009,7 +51051,8 @@
       "issuer": "Kyushu Electric Power",
       "billSubtype": "electricity",
       "domain": "kyuden.co.jp",
-      "brandColor": "#E60012"
+      "brandColor": "#E60012",
+      "logo": "logos/bill-kyushu-electric-bill.png"
     },
     {
       "id": "bill-l-q-housing-rent",
@@ -51072,7 +51115,8 @@
       "issuer": "Leopalace21",
       "billSubtype": "rent",
       "domain": "leopalace21.com",
-      "brandColor": "#009A44"
+      "brandColor": "#009A44",
+      "logo": "logos/bill-leopalace21-rent-21.png"
     },
     {
       "id": "bill-lg-uplus-bill",
@@ -51096,7 +51140,8 @@
       "issuer": "Lembaga Hasil Dalam Negeri Malaysia",
       "billSubtype": "tax",
       "domain": "hasil.gov.my",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-lhdn-tax-bill.png"
     },
     {
       "id": "bill-liberty-mutual-insurance-premium",
@@ -51652,7 +51697,8 @@
       "issuer": "Perbadanan Bekalan Air Pulau Pinang",
       "billSubtype": "water",
       "domain": "pbapp.com.my",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-pbapp-water-bill.png"
     },
     {
       "id": "bill-peabody-housing-rent",
@@ -51903,7 +51949,8 @@
       "issuer": "Ranhill SAJ",
       "billSubtype": "water",
       "domain": "ranhillsaj.com.my",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-ranhill-saj-water-bill.png"
     },
     {
       "id": "bill-receita-federal-tax-bill",
@@ -51990,7 +52037,8 @@
       "issuer": "Saibu Gas",
       "billSubtype": "gas",
       "domain": "saibugas.co.jp",
-      "brandColor": "#0072CE"
+      "brandColor": "#0072CE",
+      "logo": "logos/bill-saibu-gas-bill.png"
     },
     {
       "id": "bill-samsung-life-insurance-premium",
@@ -52190,7 +52238,8 @@
       "issuer": "Smart Communications",
       "billSubtype": "internet",
       "domain": "smart.com.ph",
-      "brandColor": "#009A44"
+      "brandColor": "#009A44",
+      "logo": "logos/bill-smart-communications-bill.png"
     },
     {
       "id": "bill-smartone-mobile-bill",
@@ -52491,7 +52540,8 @@
       "issuer": "Taiwan Power Company",
       "billSubtype": "electricity",
       "domain": "taipower.com.tw",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-taipower-electricity-bill.png"
     },
     {
       "id": "bill-taiwan-mobile-bill",
@@ -52515,7 +52565,8 @@
       "issuer": "Ministry of Finance Taiwan",
       "billSubtype": "tax",
       "domain": "etax.nat.gov.tw",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-taiwan-tax-bill.png"
     },
     {
       "id": "bill-taiwan-water-bill",
@@ -52527,7 +52578,8 @@
       "issuer": "Taiwan Water Corporation",
       "billSubtype": "water",
       "domain": "water.gov.tw",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-taiwan-water-bill.png"
     },
     {
       "id": "bill-talktalk-broadband-bill",
@@ -52614,7 +52666,8 @@
       "issuer": "TELUS",
       "billSubtype": "internet",
       "domain": "telus.com",
-      "brandColor": "#009A44"
+      "brandColor": "#009A44",
+      "logo": "logos/bill-telus-bill.png"
     },
     {
       "id": "bill-tenaga-nasional-electricity-bill",
@@ -52626,7 +52679,8 @@
       "issuer": "Tenaga Nasional Berhad",
       "billSubtype": "electricity",
       "domain": "tnb.com.my",
-      "brandColor": "#E31837"
+      "brandColor": "#E31837",
+      "logo": "logos/bill-tenaga-nasional-electricity-bill.png"
     },
     {
       "id": "bill-tepco-electricity-bill",
@@ -52712,7 +52766,8 @@
       "issuer": "Toho Gas",
       "billSubtype": "gas",
       "domain": "toho-gas.co.jp",
-      "brandColor": "#009A44"
+      "brandColor": "#009A44",
+      "logo": "logos/bill-toho-gas-bill.png"
     },
     {
       "id": "bill-tohoku-electric-bill",
@@ -52762,7 +52817,8 @@
       "issuer": "Tokyo Metropolitan Government Bureau of Taxation",
       "billSubtype": "tax",
       "domain": "tax.metro.tokyo.lg.jp",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-tokyo-metropolitan-tax-bill.png"
     },
     {
       "id": "bill-tokyo-water-bill",
@@ -52774,7 +52830,8 @@
       "issuer": "Bureau of Waterworks Tokyo Metropolitan Government",
       "billSubtype": "water",
       "domain": "waterworks.metro.tokyo.lg.jp",
-      "brandColor": "#0072CE"
+      "brandColor": "#0072CE",
+      "logo": "logos/bill-tokyo-water-bill.png"
     },
     {
       "id": "bill-toronto-hydro-electricity-bill",
@@ -53061,7 +53118,8 @@
       "issuer": "Water Supplies Department Hong Kong",
       "billSubtype": "water",
       "domain": "wsd.gov.hk",
-      "brandColor": "#0072CE"
+      "brandColor": "#0072CE",
+      "logo": "logos/bill-water-supplies-department-water-bill.png"
     },
     {
       "id": "bill-watercare-water-bill",
@@ -53111,7 +53169,8 @@
       "issuer": "Wilson Parking Hong Kong",
       "billSubtype": "other",
       "domain": "wilsonparking.com.hk",
-      "brandColor": "#FFCC00"
+      "brandColor": "#FFCC00",
+      "logo": "logos/bill-wilson-parking-hong-kong-bill.png"
     },
     {
       "id": "bill-worldsim-esim",
@@ -53235,7 +53294,8 @@
       "issuer": "Zurich Insurance Group",
       "billSubtype": "insurance",
       "domain": "zurich.com",
-      "brandColor": "#005EB8"
+      "brandColor": "#005EB8",
+      "logo": "logos/bill-zurich-insurance-premium.png"
     }
   ],
   "subscriptions": [
