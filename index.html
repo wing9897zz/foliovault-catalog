@@ -1,24 +1,50 @@
-<!doctype html>
-<html lang="zh-Hant">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FolioVault Catalog</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FolioVault — Private Multi-Asset Portfolio & Personal Vault</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #0b1116; color: #e2e8f0; display: grid; place-items: center; min-height: 100vh; margin: 0; padding: 16px; }
-    .card { background: #131c24; border: 1px solid #22303c; border-radius: 18px; padding: 24px 28px; max-width: 500px; line-height: 1.6; }
-    h2 { margin-top: 0; }
-    a { color: #34d399; }
-    code { background: #1c2833; padding: 2px 6px; border-radius: 6px; }
-    .meta { color: #94a3b8; font-size: 14px; }
+    :root { --bg:#090d10; --card:#11181e; --border:#1f2d38; --text:#f1f5f9; --muted:#94a3b8; --emerald:#10b981; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:860px; margin:0 auto; padding:48px 20px; }
+    .badge { display:inline-block; background:rgba(16,185,129,.15); color:var(--emerald); border:1px solid rgba(16,185,129,.35); padding:4px 12px; border-radius:999px; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-size:36px; font-weight:800; letter-spacing:-.02em; margin-bottom:12px; }
+    .lead { color:var(--muted); font-size:17px; margin-bottom:32px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-bottom:36px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; }
+    .card h3 { font-size:16px; margin-bottom:6px; color:var(--emerald); }
+    .card p { font-size:14px; color:var(--muted); }
+    footer { border-top:1px solid var(--border); padding-top:24px; display:flex; flex-wrap:wrap; gap:18px; font-size:13px; color:var(--muted); }
+    a { color:var(--emerald); text-decoration:none; }
+    a:hover { text-decoration:underline; }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h2>FolioVault 遠端機構目錄</h2>
-    <p>此網站為 FolioVault App 提供離線優先的遠端機構與實物資產目錄索引，並按需提供各機構 Logo。</p>
-    <p class="meta">目前收錄：104 間機構（銀行、錢包、交易所、券商、支付、保險／退休）與 14 項實物資產。</p>
-    <p>目錄 JSON：<a href="./catalog.json"><code>catalog.json</code></a></p>
+  <div class="wrap">
+    <span class="badge">Local-First · Privacy-Focused</span>
+    <h1>FolioVault</h1>
+    <p class="lead">A private, offline-capable multi-asset portfolio tracker and personal vault for Android. Track crypto, equities, fiat, physical assets, payment cards, IDs, bills, subscriptions, and accounts in one place — stored 100% locally on your device.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Multi-Asset Portfolio</h3>
+        <p>Track Crypto, Stocks, Fiat, Physical items, and Liabilities across accounts with multi-currency conversion and category allocation drill-down.</p>
+      </div>
+      <div class="card">
+        <h3>Personal Vault &amp; Alerts</h3>
+        <p>Organize Cards, IDs, Bills, Subscriptions, and Accounts with custom expiry schedules, local notifications, and recurring spend summaries.</p>
+      </div>
+      <div class="card">
+        <h3>100% Local Storage</h3>
+        <p>No user accounts, no cloud tracking, and no third-party analytics. Export and restore portable JSON backups anytime you choose.</p>
+      </div>
+    </div>
+    <footer>
+      <span>&copy; 2026 FolioVault</span>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </footer>
   </div>
 </body>
 </html>
